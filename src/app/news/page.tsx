@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { getNews, getModule } from "@/lib/content";
 import { PageHeader, Main } from "@/components/Shell";
 import { NewsFeed } from "@/components/client/NewsFeed";
@@ -16,6 +17,7 @@ export default function NewsPage() {
   const items = getNews().map((n) => ({ ...n, moduleTitle: n.moduleId ? getModule(n.moduleId)?.title : undefined }));
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: "Critical care news", description: "Guideline updates, landmark trials and Indian ICU news, linked to the original source.", path: "/news", trail: [{ name: "News", path: "/news" }] })} />
       <PageHeader back={false} eyebrow="Critical care updates" title="News" />
       <Main className="space-y-4">
         <Link href="/quiz" className="glass rounded-[22px] p-3.5 flex items-center gap-3">

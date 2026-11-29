@@ -10,8 +10,8 @@ import { CtaCard, FaqList, LinkGrid } from "@/components/LearnBlocks";
 const DESCRIPTION = "Free ICU learning for interns, junior doctors and ICU nurses: beginner guides to mechanical ventilation, ECG and ABG, interactive ventilator and ECG simulators, ICU calculators and a daily quiz. By critical care consultant Dr. Kenil Shah.";
 
 export const metadata: Metadata = pageMeta({
-  title: "ICU learning for interns and residents: free guides and simulators",
-  description: DESCRIPTION,
+  title: "ICU learning for interns: free guides and simulators",
+  description: "Free ICU learning for interns, residents and ICU nurses: ventilation, ECG and ABG guides, ventilator and ECG simulators, calculators and a daily quiz.",
   path: "/learn",
 });
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { calculatorJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { PageHeader, Main } from "@/components/Shell";
 import { Views, muted } from "@/components/ui";
@@ -17,6 +18,7 @@ export const metadata: Metadata = pageMeta({
 export default function AbgPage() {
   return (
     <>
+      <JsonLd data={calculatorJsonLd({ id: "abg", name: "ABG interpreter", description: "Stepwise arterial blood gas interpretation: primary disorder, compensation (Winter's), anion gap, albumin correction and delta ratio." })} />
       <ViewTracker keys={["tool:abg"]} />
       <PageHeader backHref="/tools" eyebrow="Interactive tool" title="ABG interpreter" right={<SavedButton item={{ href: "/tools/abg", title: "ABG interpreter", sub: "Interactive tool", icon: "droplets" }} />} meta={<div className="mt-3"><Views n={getViews().tools["abg"]} /></div>} />
       <Main className="space-y-5 max-w-[720px]">

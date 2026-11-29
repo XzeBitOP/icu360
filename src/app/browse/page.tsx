@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { ChevronRight, Search } from "lucide-react";
 import { getSections, sectionViews, getViews } from "@/lib/content";
 import { ROWS as ANTIMICROBIALS } from "@/lib/antimicrobials";
@@ -21,6 +22,7 @@ export default function Browse() {
   const total = sections.reduce((n, s) => n + s.modules.length, 0);
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: "Browse all ICU modules", description: "All ICU 360 modules, grouped into sections.", path: "/browse", trail: [{ name: "Browse", path: "/browse" }], items: sections.map((s) => ({ name: s.title, path: `/section/${s.slug}` })) })} />
       <PageHeader back={false} eyebrow={`${total} modules · ${sections.length} sections`} title="Browse" right={<CircleLink href="/search" label="Search"><Search className="w-[19px] h-[19px]" strokeWidth={2} aria-hidden="true" /></CircleLink>} />
       <Main className="space-y-7">
         <Link href="/antimicrobials" className="glass rounded-[24px] p-4 flex items-center gap-3.5">

@@ -15,7 +15,7 @@ const DESCRIPTION = "ECG OS is a free interactive ECG simulator: learn ECG onlin
 
 export const metadata: Metadata = pageMeta({
   title: "Free ECG simulator online: learn ECG interactively",
-  description: DESCRIPTION,
+  description: "Free ECG simulator: watch the impulse cross a 3D heart as the 12-lead builds. Sinus rhythms, AV blocks and bundle branch blocks, with PR, QRS and QTc.",
   path: "/tools/ecg-os",
 });
 

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { Eye, Search } from "lucide-react";
 import { getSections, getViews, sectionViews } from "@/lib/content";
 import { PageHeader, Main } from "@/components/Shell";
@@ -20,9 +21,21 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!s) return {};
   return pageMeta({
     title: s.title,
-    description: s.tagline,
+    description: sectionDescription(s),
     path: `/section/${s.slug}`,
   });
+}
+
+function sectionDescription(s: { tagline: string; modules: { title: string }[] }): string {
+  // Name as many modules as fit in a search snippet (~158 characters).
+  const head = `${s.tagline}. ${s.modules.length} free ICU modules: `;
+  const names: string[] = [];
+  for (const m of s.modules) {
+    if (`${head}${[...names, m.title].join("; ")}, and more.`.length > 158) break;
+    names.push(m.title);
+  }
+  const rest = names.length < s.modules.length ? "; and more." : ".";
+  return `${head}${names.join("; ")}${rest}`;
 }
 
 export default async function SectionPage({ params }: { params: Promise<Params> }) {
@@ -33,6 +46,7 @@ export default async function SectionPage({ params }: { params: Promise<Params> 
   const sv = fmtViews(sectionViews(s));
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: s.title, description: sectionDescription(s), path: `/section/${s.slug}`, trail: [{ name: "Browse", path: "/browse" }, { name: s.title, path: `/section/${s.slug}` }], items: s.modules.map((m) => ({ name: m.title, path: `/m/${m.id}` })) })} />
       <PageHeader backHref="/browse" eyebrow={`Section ${s.letter}`} title={s.title} right={<CircleLink href="/search" label="Search"><Search className="w-[19px] h-[19px]" strokeWidth={2} aria-hidden="true" /></CircleLink>} />
       <Main className="space-y-4">
         <div className="glass-hero rounded-[26px] p-4 flex items-center gap-3.5">

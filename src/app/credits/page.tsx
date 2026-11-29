@@ -1,16 +1,17 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ExternalLink, Clapperboard, ChevronRight, Info } from "lucide-react";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader, Main } from "@/components/Shell";
 import { Chip, muted, gradBtn } from "@/components/ui";
 import { getArmando, freeVideoChannels, getFreeVideos, VIDEO_LIBRARY_LABEL, VIDEO_LIBRARY_PATH } from "@/lib/embedded-videos";
 import { getModules } from "@/lib/content";
 
 export const metadata: Metadata = pageMeta({
-  title: "Video credits: embedded YouTube videos and their creators",
+  title: "Video credits: embedded YouTube videos and creators",
   description:
-    "ICU 360 embeds Armando Hasudungan's YouTube videos and free YouTube videos from other educators. We do not own these videos; all rights belong to their creators. armandoh.org has complete free-to-use videos, diagrams and PDFs.",
+    "ICU 360 embeds YouTube videos by Armando Hasudungan and other educators; we do not own them. armandoh.org has complete free-to-use videos, diagrams and PDFs.",
   path: "/credits",
 });
 
@@ -27,6 +28,7 @@ export default function CreditsPage() {
 
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: "Video credits", description: "Creators of the YouTube videos embedded on ICU 360.", path: "/credits", trail: [{ name: "Video credits", path: "/credits" }] })} />
       <PageHeader eyebrow="Embedded videos" title="Video credits" />
       <Main className="space-y-6 max-w-[760px]">
         <section className="glass rounded-[26px] p-4 lg:p-5" data-testid="credit-armando">

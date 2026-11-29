@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ExternalLink, ChevronRight, Info, Search } from "lucide-react";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader, Main } from "@/components/Shell";
 import { Chip, CircleLink, IconTile, muted, gradBtn } from "@/components/ui";
 import { ArmandoCredit } from "@/components/VisualExplanation";
@@ -10,9 +11,9 @@ import { getModules } from "@/lib/content";
 import { ARMANDO_RESOURCE_LABEL, ARMANDO_RESOURCE_PATH, armandoResourceGroups, getArmando, videoAnchor, ytEmbed, ytThumb } from "@/lib/embedded-videos";
 
 export const metadata: Metadata = pageMeta({
-  title: `${ARMANDO_RESOURCE_LABEL}: embedded videos by Armando Hasudungan`,
+  title: `${ARMANDO_RESOURCE_LABEL}: Armando Hasudungan videos`,
   description:
-    "All Armando Hasudungan videos embedded on ICU 360, grouped by ICU module, each linked to its ICU 360 topic. We do not own these videos; all rights belong to Armando Hasudungan. armandoh.org has complete free-to-use videos, diagrams and PDFs.",
+    "Armando Hasudungan's videos embedded on ICU 360 by ICU module. We do not own them. armandoh.org has complete free-to-use videos, diagrams and PDFs.",
   path: ARMANDO_RESOURCE_PATH,
 });
 
@@ -27,6 +28,7 @@ export default function ArmandoVideosPage() {
 
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: ARMANDO_RESOURCE_LABEL, description: "Armando Hasudungan videos embedded on ICU 360, grouped by ICU module.", path: ARMANDO_RESOURCE_PATH, trail: [{ name: ARMANDO_RESOURCE_LABEL, path: ARMANDO_RESOURCE_PATH }] })} />
       <PageHeader
         backHref="/browse"
         eyebrow={`Embedded videos · ${total} videos`}

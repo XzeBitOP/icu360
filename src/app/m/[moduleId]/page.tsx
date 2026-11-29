@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { moduleJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { ChevronRight, Clapperboard, GitBranch, GraduationCap, Pill } from "lucide-react";
 import { topicVideoCreators } from "@/lib/embedded-videos";
 import { getModules, getModule, getViews, getSections } from "@/lib/content";
@@ -46,6 +47,7 @@ export default async function ModulePage({ params }: { params: Promise<Params> }
 
   return (
     <>
+      <JsonLd data={moduleJsonLd(m, section)} />
       <ViewTracker keys={[m.viewKey]} />
       <PageHeader
         backHref={`/section/${section.slug}`}

@@ -26,7 +26,7 @@ export function NewsFeed({ items }: { items: (NewsItem & { moduleTitle?: string 
       {!items.length ? (
         <article className="glass-strong rounded-[24px] p-5">
           <span className="w-11 h-11 rounded-[14px] grid place-items-center text-white" style={{ background: "linear-gradient(160deg,#1A8A9A,#1B4FA0)" }}><Newspaper className="w-5 h-5" aria-hidden="true" /></span>
-          <h3 className="display font-semibold text-[19px] leading-snug mt-3">Welcome to the ICU 360 news desk</h3>
+          <h2 className="display font-semibold text-[19px] leading-snug mt-3">Welcome to the ICU 360 news desk</h2>
           <p className={`text-[14px] ${muted} leading-[1.55] mt-1.5`}>Guideline changes, landmark trials and Indian ICU news will appear here. Every item is picked by a critical care consultant and links to the original source. The first updates land soon.</p>
         </article>
       ) : null}
@@ -38,7 +38,7 @@ export function NewsFeed({ items }: { items: (NewsItem & { moduleTitle?: string 
             <span className="truncate">{n.source}</span>
             <span className="ml-auto font-mono whitespace-nowrap">{prettyDate(n.date)}</span>
           </div>
-          <h3 className="display font-semibold text-[18px] leading-snug mt-2.5"><a href={n.url} target="_blank" rel="noopener noreferrer">{n.title}</a></h3>
+          <h2 className="display font-semibold text-[18px] leading-snug mt-2.5"><a href={n.url} target="_blank" rel="noopener noreferrer">{n.title}</a></h2>
           <p className={`text-[13.5px] ${muted} leading-[1.5] mt-1.5`}>{n.summary}</p>
           <div className="flex items-center justify-between mt-3 pt-3 border-t border-ink-200/60 dark:border-white/10 text-[12.5px]">
             {n.moduleId && n.moduleTitle ? (

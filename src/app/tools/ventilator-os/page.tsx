@@ -15,8 +15,8 @@ import { FaqList, GuideSections, LinkGrid } from "@/components/LearnBlocks";
 const DESCRIPTION = "Ventilator OS is a free online ventilator simulator for learning mechanical ventilation: change modes and settings and watch pressure, flow and volume waveforms, plateau and driving pressure, auto-PEEP and a 3D lung respond. ARDS, COPD and pneumothorax cases.";
 
 export const metadata: Metadata = pageMeta({
-  title: "Free ventilator simulator online: learn mechanical ventilation",
-  description: DESCRIPTION,
+  title: "Free ventilator simulator online: learn ventilation",
+  description: "Free online ventilator simulator: change modes and settings and watch waveforms, plateau and driving pressure, auto-PEEP and a 3D lung. ARDS and COPD cases.",
   path: "/tools/ventilator-os",
 });
 

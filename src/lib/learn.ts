@@ -123,8 +123,8 @@ export const GUIDES: Guide[] = [
   {
     slug: "ventilator",
     path: "/learn/ventilator",
-    metaTitle: "Learn mechanical ventilation: basics and a free ventilator simulator",
-    description: "Learn mechanical ventilation basics for beginners: modes, initial ventilator settings, plateau and driving pressure, and reading waveforms. Then practise in Ventilator OS, a free interactive ventilator simulator.",
+    metaTitle: "Learn mechanical ventilation: basics and a free simulator",
+    description: "Mechanical ventilation basics for beginners: modes, initial settings, plateau and driving pressure, waveforms. Then practise in a free ventilator simulator.",
     eyebrow: "Free guide · Ventilator basics",
     h1: "Learn mechanical ventilation",
     intro: "A plain-language guide to mechanical ventilation for interns, residents and ICU nurses: how a ventilator breath works, the main modes, safe starting settings, the pressures to check and how to read the waveforms. Then try every idea in **Ventilator OS**, a free interactive ventilator simulator that runs in your browser.",
@@ -177,8 +177,8 @@ export const GUIDES: Guide[] = [
   {
     slug: "ecg",
     path: "/learn/ecg",
-    metaTitle: "Learn ECG online free: interactive ECG basics and simulator",
-    description: "Learn ECG interpretation online, free: what each wave means, a systematic ECG read, normal intervals and conduction blocks. Then see them happen in ECG OS, an interactive ECG simulator with a 3D heart and a live 12-lead.",
+    metaTitle: "Learn ECG online free: ECG basics and interactive simulator",
+    description: "Learn ECG interpretation free: what each wave means, a systematic read, normal intervals and blocks. Then watch them in an interactive 3D ECG simulator.",
     eyebrow: "Free guide · ECG basics",
     h1: "Learn ECG interpretation",
     intro: "A free, step-by-step way to learn the ECG: what each wave means, a systematic read, normal intervals and the conduction blocks you will meet on the ward. Then watch the same ideas happen in **ECG OS**, an interactive ECG simulator with a 3D heart and a live 12-lead.",
@@ -224,8 +224,8 @@ export const GUIDES: Guide[] = [
   {
     slug: "abg",
     path: "/learn/abg",
-    metaTitle: "ABG interpretation made easy: 5 steps and a free ABG calculator",
-    description: "ABG interpretation step by step: acidaemia or alkalaemia, primary disorder, compensation (Winter's formula), anion gap and delta ratio, with a free ABG interpretation calculator.",
+    metaTitle: "ABG interpretation made easy: 5 steps and free calculator",
+    description: "ABG interpretation step by step: acidaemia or alkalaemia, primary disorder, compensation (Winter's formula), anion gap, delta ratio, and a free calculator.",
     eyebrow: "Free guide · Acid–base",
     h1: "ABG interpretation, step by step",
     intro: "Five steps that work on every arterial blood gas, with the formulas you need and a free **ABG interpretation calculator** that walks through them for you.",

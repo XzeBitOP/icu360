@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { calcSeoDescription, calcSeoTitle, pageMeta } from "@/lib/seo";
+import { calcSeoDescription, calcSeoTitle, calculatorJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { getCalculators, getCalculator, getViews, getModules } from "@/lib/content";
 import { PageHeader, Main } from "@/components/Shell";
 import { Views, muted } from "@/components/ui";
@@ -34,6 +35,7 @@ export default async function CalcPage({ params }: { params: Promise<Params> }) 
   const usedIn = getModules().flatMap((m) => m.topics.filter((t) => t.calculatorIds.includes(c.id) || (t.bedside.doseCards ?? []).some((d) => d.calculatorId === c.id)).map((t) => ({ m, t }))).slice(0, 6);
   return (
     <>
+      <JsonLd data={calculatorJsonLd(c)} />
       <ViewTracker keys={[`tool:${c.id}`]} />
       <PageHeader
         backHref="/tools"

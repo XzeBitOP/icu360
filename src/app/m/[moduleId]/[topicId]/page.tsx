@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { pageMeta, topicJsonLd } from "@/lib/seo";
+import { breadcrumbDoc, pageMeta, topicJsonLd, topicSeoTitle } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { ShieldCheck, ChevronLeft, ChevronRight, GraduationCap, Clapperboard } from "lucide-react";
 import { getModules, getTopic, refsById, getViews, getCalculator, getSections } from "@/lib/content";
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const r = getTopic(moduleId, topicId);
   if (!r) return {};
   return pageMeta({
-    title: r.topic.title,
+    title: topicSeoTitle(r.module.id, r.topic),
     description: r.topic.summary,
     path: `/m/${r.module.id}/${r.topic.id}`,
   });
@@ -153,6 +153,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
 
   return (
     <>
+      <JsonLd data={breadcrumbDoc([{ name: "ICU 360", path: "/" }, { name: section.title, path: `/section/${section.slug}` }, { name: module.title, path: `/m/${module.id}` }, { name: topic.title, path: `/m/${module.id}/${topic.id}` }])} />
       <JsonLd data={topicJsonLd(module, topic)} />
       <ViewTracker keys={[topic.viewKey, module.viewKey]} />
       <TopicOpened moduleId={module.id} topicId={topic.id} />

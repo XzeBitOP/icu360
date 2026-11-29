@@ -73,6 +73,6 @@ describe("simulator and home SEO", () => {
     expect(calcSeoTitle(getCalculator("sofa")!)).toBe("SOFA score calculator");
     const all = getCalculators().map((c) => calcSeoTitle(c));
     expect(new Set(all).size).toBe(all.length);
-    for (const c of getCalculators()) expect(calcSeoDescription(c)).toMatch(/\.\s.*ICU 360/);
+    for (const c of getCalculators()) expect(calcSeoDescription(c)).toMatch(/[.?!…]\s.*ICU 360/);
   });
 });

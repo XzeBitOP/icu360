@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader, Main } from "@/components/Shell";
 import { Callout } from "@/components/ui";
 import { AntimicrobialList } from "@/components/client/AntimicrobialList";
@@ -14,6 +15,7 @@ export const metadata: Metadata = pageMeta({
 export default function AntimicrobialsPage() {
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: "ICU antimicrobials", description: "ICU antimicrobial reference with doses and Indian brands.", path: "/antimicrobials", trail: [{ name: "Antimicrobials", path: "/antimicrobials" }] })} />
       <PageHeader backHref="/browse" eyebrow={`${ROWS.length} drugs · 4 groups`} title="Antimicrobials" />
       <Main className="space-y-5 max-w-[760px]">
         <Callout kind="warn" title="Verify before prescribing" text="Verify doses against local formulary and current labels." />

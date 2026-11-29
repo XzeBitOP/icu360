@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ChevronRight, Info, Search } from "lucide-react";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHeader, Main } from "@/components/Shell";
 import { Chip, CircleLink, IconTile, muted } from "@/components/ui";
 import { FreeVideoCredit, FreeVideoLinks } from "@/components/VisualExplanation";
@@ -11,9 +12,9 @@ import { getModules } from "@/lib/content";
 import { VIDEO_LIBRARY_LABEL, VIDEO_LIBRARY_PATH, freeVideoChannels, freeVideoGroups, videoAnchor, ytEmbed, ytThumb } from "@/lib/embedded-videos";
 
 export const metadata: Metadata = pageMeta({
-  title: `${VIDEO_LIBRARY_LABEL}: free YouTube videos for every ICU module`,
+  title: `${VIDEO_LIBRARY_LABEL}: free YouTube videos for ICU topics`,
   description:
-    "Free YouTube teaching videos embedded on ICU 360, grouped by ICU module and linked to the topic each one explains. Each video is credited to its channel. ICU 360 does not own these videos; all rights belong to the creators.",
+    "Free YouTube teaching videos embedded on ICU 360, grouped by ICU module and credited to each channel. ICU 360 does not own these videos.",
   path: VIDEO_LIBRARY_PATH,
 });
 
@@ -28,6 +29,7 @@ export default function VideoLibraryPage() {
 
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: VIDEO_LIBRARY_LABEL, description: "Free YouTube teaching videos embedded on ICU 360, grouped by ICU module.", path: VIDEO_LIBRARY_PATH, trail: [{ name: VIDEO_LIBRARY_LABEL, path: VIDEO_LIBRARY_PATH }] })} />
       <PageHeader
         backHref="/browse"
         eyebrow={`Embedded videos · ${total} videos`}

@@ -122,3 +122,73 @@ describe("JSON-LD", () => {
     expect(drug.drugClass).toBeTruthy();
   });
 });
+
+describe("snippet lengths (OpenSEO audit, Nov 2026)", () => {
+  it("fitDescription keeps short text and trims long text to a sentence or a word", async () => {
+    const { fitDescription, MAX_DESCRIPTION } = await import("../src/lib/seo");
+    expect(fitDescription("Short and sweet.")).toBe("Short and sweet.");
+    const long = "First sentence explains the topic in plenty of words for a reader to follow along easily. Second sentence adds a lot more detail that will not fit into the snippet at all, however hard we try.";
+    const a = fitDescription(long);
+    expect(a.length).toBeLessThanOrEqual(MAX_DESCRIPTION);
+    expect(a.endsWith(".")).toBe(true);
+    const noStops = "word ".repeat(60).trim();
+    const b = fitDescription(noStops);
+    expect(b.length).toBeLessThanOrEqual(MAX_DESCRIPTION);
+    expect(b.endsWith("…")).toBe(true);
+  });
+
+  it("drops the brand suffix only when the full title would run past 60 characters", () => {
+    const short = pageMeta({ title: "Septic shock", description: "d", path: "/x" });
+    expect(short.title).toBe("Septic shock");
+    const long = pageMeta({ title: "Ventilator modes explained: AC, SIMV, PSV, PRVC, APRV", description: "d", path: "/x" });
+    expect(long.title).toEqual({ absolute: "Ventilator modes explained: AC, SIMV, PSV, PRVC, APRV" });
+    expect(long.openGraph?.title).toBe("Ventilator modes explained: AC, SIMV, PSV, PRVC, APRV");
+  });
+
+  it("every calculator description fits a search snippet and still names ICU 360", async () => {
+    const { calcSeoDescription, MAX_DESCRIPTION } = await import("../src/lib/seo");
+    const { getCalculators } = await import("../src/lib/content");
+    for (const c of getCalculators()) {
+      const d = calcSeoDescription(c);
+      expect(d.length, c.id).toBeLessThanOrEqual(MAX_DESCRIPTION);
+      expect(d).toMatch(/ICU 360/);
+      expect(d).not.toMatch(/\?\./);
+    }
+  });
+
+  it("every topic page's meta description fits after trimming", async () => {
+    const { getModules } = await import("../src/lib/content");
+    for (const m of getModules()) for (const t of m.topics) {
+      const meta = pageMeta({ title: t.title, description: t.summary, path: `/m/${m.id}/${t.id}` });
+      expect(String(meta.description).length, t.id).toBeLessThanOrEqual(160);
+    }
+  });
+});
+
+describe("structured data added by the SEO pass", () => {
+  it("calculator pages get a free WebApplication and a breadcrumb", async () => {
+    const { calculatorJsonLd } = await import("../src/lib/seo");
+    const { getCalculator } = await import("../src/lib/content");
+    const d = JSON.parse(safeJsonLd(calculatorJsonLd(getCalculator("sofa")!)));
+    const types = d["@graph"].map((n: { "@type": string }) => n["@type"]);
+    expect(types).toEqual(["WebApplication", "BreadcrumbList"]);
+    expect(d["@graph"][0].isAccessibleForFree).toBe(true);
+    expect(d["@graph"][1].itemListElement.at(-1).item).toBe(`${SITE_ORIGIN}/tools/sofa`);
+  });
+
+  it("module pages list their topics as parts of a free course", async () => {
+    const { moduleJsonLd } = await import("../src/lib/seo");
+    const { getModule } = await import("../src/lib/content");
+    const m = getModule("sepsis-septic-shock")!;
+    const d = JSON.parse(safeJsonLd(moduleJsonLd(m, { title: "Resuscitation", slug: "a" })));
+    expect(d["@graph"][0]["@type"]).toEqual(["Course", "LearningResource"]);
+    expect(d["@graph"][0].hasPart.length).toBe(m.topics.length);
+    expect(d["@graph"][1]["@type"]).toBe("BreadcrumbList");
+  });
+
+  it("search titles for high-demand topics stay unique and leave other topics alone", async () => {
+    const { topicSeoTitle } = await import("../src/lib/seo");
+    expect(topicSeoTitle("mechanical-ventilation", { id: "modes", title: "Ventilator modes made simple" })).toMatch(/^Ventilator modes explained/);
+    expect(topicSeoTitle("x", { id: "y", title: "Untouched" })).toBe("Untouched");
+  });
+});

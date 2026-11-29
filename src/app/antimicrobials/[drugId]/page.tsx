@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { drugJsonLd, pageMeta } from "@/lib/seo";
+import { breadcrumbDoc, drugJsonLd, pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { Syringe } from "lucide-react";
 import type { ReactNode } from "react";
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!a) return {};
   return pageMeta({
     title: a.name,
-    description: `${a.name} (${a.drugClass}): spectrum, indications, adult and ICU dose, renal and hepatic adjustment, Indian brands.`,
+    description: `${a.name} (${a.drugClass}): spectrum, indications, ICU dose, renal and hepatic adjustment, Indian brands.`,
     path: `/antimicrobials/${a.id}`,
   });
 }
@@ -65,6 +65,7 @@ export default async function AntimicrobialPage({ params }: { params: Promise<Pa
   const gen = generationOf(a.subclass);
   return (
     <>
+      <JsonLd data={breadcrumbDoc([{ name: "ICU 360", path: "/" }, { name: "Antimicrobials", path: "/antimicrobials" }, { name: a.name, path: `/antimicrobials/${a.id}` }])} />
       <JsonLd data={drugJsonLd(a)} />
       <PageHeader
         backHref="/antimicrobials"

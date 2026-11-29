@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { collectionJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import { ChevronRight } from "lucide-react";
 import { getCalculators, getViews } from "@/lib/content";
 import { PageHeader, Main } from "@/components/Shell";
@@ -8,8 +9,8 @@ import { IconTile, Views, muted } from "@/components/ui";
 import { Icon } from "@/components/Icon";
 
 export const metadata: Metadata = pageMeta({
-  title: "ICU calculators online: P/F ratio, driving pressure, SOFA, GCS and more",
-  description: "Free ICU calculators for interns and junior doctors: infusion rates, P/F ratio, driving pressure, tidal volume, anion gap, SOFA, GCS, NEWS2 and more, plus an ABG interpreter and ventilator and ECG simulators.",
+  title: "ICU calculators online: P/F ratio, SOFA, GCS and more",
+  description: "Free ICU calculators for interns and junior doctors: infusion rates, P/F ratio, driving pressure, SOFA, GCS, NEWS2, plus an ABG interpreter and simulators.",
   path: "/tools",
 });
 
@@ -34,6 +35,7 @@ export default function Tools() {
   const cats = [...new Set(calcs.map((c) => c.category))];
   return (
     <>
+      <JsonLd data={collectionJsonLd({ name: "ICU calculators", description: "Free ICU calculators, scores and simulators.", path: "/tools", trail: [{ name: "Tools", path: "/tools" }], items: [{ name: "ABG interpreter", path: "/tools/abg" }, { name: "ECG OS", path: "/tools/ecg-os" }, { name: "Ventilator OS", path: "/tools/ventilator-os" }, ...calcs.map((c) => ({ name: c.name, path: `/tools/${c.id}` }))] })} />
       <PageHeader back={false} eyebrow={`${calcs.length} calculators · 5 interactive tools`} title="Tools" />
       <Main className="space-y-7">
         <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">

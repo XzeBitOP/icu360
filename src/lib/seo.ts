@@ -12,8 +12,8 @@ export const SITE_ORIGIN = SITE.url.replace(/\/$/, "");
 export const TITLE_TEMPLATE = `%s — ${SITE.name}`;
 export const DEFAULT_TITLE = `${SITE.name} — ${SITE.tagline}`;
 /** Home <title>: brand + the intents people search for ("ICU learning", "ventilator simulator", "ECG"). */
-export const HOME_TITLE = `${SITE.name}: free ICU learning app with ventilator and ECG simulators`;
-export const HOME_DESCRIPTION = "ICU 360 (icu360.in) by critical care consultant Dr. Kenil Shah: a free ICU learning app for interns and junior doctors. Bedside ICU guides, ICU calculators, an ABG interpreter, and interactive ventilator and ECG simulators.";
+export const HOME_TITLE = `${SITE.name}: free ICU learning, ventilator and ECG simulators`;
+export const HOME_DESCRIPTION = "Free ICU learning app by critical care consultant Dr. Kenil Shah: bedside ICU guides, calculators, an ABG interpreter, and ventilator and ECG simulators.";
 /** Other names people use for the site; "ICU 360" alone collides with an infusion pump brand. */
 export const ALT_NAMES = ["ICU360", "icu360.in", "ICU 360 by Dr. Kenil Shah"];
 
@@ -28,6 +28,34 @@ export function googleVerification(): Metadata["verification"] {
   return token ? { google: token } : undefined;
 }
 
+/** Search results show roughly 60 characters of a title and 155-160 of a description. */
+export const MAX_TITLE = 60;
+export const MAX_DESCRIPTION = 158;
+
+/**
+ * Trim a meta description to fit a search snippet: end on a full sentence when one fits,
+ * otherwise cut at a word and add an ellipsis. Text that already fits is returned as is.
+ */
+export function fitDescription(text: string, max = MAX_DESCRIPTION): string {
+  const t = text.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  let best = -1;
+  const re = /[.!?](?=\s+[A-Z0-9])/g;
+  for (let m = re.exec(t); m && m.index < max; m = re.exec(t)) best = m.index;
+  if (best >= 70) return t.slice(0, best + 1);
+  let cut = t.slice(0, max - 1);
+  const sp = cut.lastIndexOf(" ");
+  if (sp > 60) cut = cut.slice(0, sp);
+  // Never leave a bracket open: end the list early and close it, or cut before the bracket.
+  const open = cut.lastIndexOf("(");
+  if (open > cut.lastIndexOf(")")) {
+    const comma = cut.lastIndexOf(", ");
+    if (comma > open + 1) return `${cut.slice(0, comma)}).`;
+    if (open > 40) cut = cut.slice(0, open);
+  }
+  return `${cut.replace(/[\s,;:—–(-]+$/, "")}…`;
+}
+
 export function pageMeta(opts: {
   title: string;
   description: string;
@@ -35,11 +63,16 @@ export function pageMeta(opts: {
   index?: boolean;
   follow?: boolean;
 }): Metadata {
-  const { title, description, path, index = true, follow = true } = opts;
+  const { path, index = true, follow = true } = opts;
+  const title = opts.title.trim();
+  const description = fitDescription(opts.description);
   const url = path === "/" ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${path}`;
-  const fullTitle = title === SITE.name || title.includes(SITE.name) ? title : `${title} — ${SITE.name}`;
+  const branded = title === SITE.name || title.includes(SITE.name) ? title : `${title} — ${SITE.name}`;
+  // Keep the brand suffix only while the whole <title> still fits in a search result (~60 chars).
+  const fits = branded.length <= MAX_TITLE;
+  const fullTitle = fits ? branded : title;
   return {
-    title,
+    title: fits || branded === title ? title : { absolute: title },
     description,
     alternates: { canonical: path, languages: { "en-IN": path, "x-default": path } },
     robots: { index, follow },
@@ -217,7 +250,32 @@ const CALC_TITLES: Record<string, string> = {
   "wells-pe": "Wells score for PE calculator",
   rass: "RASS (Richmond Agitation-Sedation Scale)",
   "pop-scale": "POP scale calculator (organophosphorus poisoning)",
+  "infusion-rate-fixed": "Infusion rate calculator (fixed dose per hour or minute)",
+  "infusion-rate-weight-hour": "Infusion rate calculator (per kg per hour dose)",
+  "infusion-dose-from-rate": "Dose from pump rate calculator (mcg/kg/min)",
+  "serum-osmolality": "Serum osmolality calculator (Indian units)",
+  "sodium-change-per-litre": "Sodium change per litre calculator (Adrogué-Madias)",
+  bmi: "BMI calculator (Asian Indian cut-offs)",
 };
+
+/**
+ * Search-facing <title> for topics with clear search demand in India (OpenSEO, Nov 2026).
+ * Only the <title> changes; the on-page H1 stays the topic title.
+ */
+const TOPIC_TITLES: Record<string, string> = {
+  "mechanical-ventilation/modes": "Ventilator modes explained: AC, SIMV, PSV, PRVC, APRV",
+  "agrochemical-household-poisons/organophosphate-carbamate": "Organophosphate poisoning management and atropine dosing",
+  "snakebite-scorpion-envenomation/scorpion-sting": "Scorpion sting treatment: prazosin and antivenom (India)",
+  "snakebite-scorpion-envenomation/asv-dosing-reactions": "Snake bite treatment protocol: ASV dosing and reactions",
+  "neuro-emergencies/status-epilepticus": "Status epilepticus management: step-by-step drug ladder",
+  "fluids-electrolytes/hyperkalaemia": "Hyperkalaemia (hyperkalemia) management in the ICU",
+  "acid-base-abg/stepwise-interpretation": "ABG analysis: five-step blood gas interpretation",
+  "sepsis-septic-shock/hour-1-bundle": "Septic shock management: hour-1 bundle and resuscitation",
+};
+
+export function topicSeoTitle(moduleId: string, topic: Pick<Topic, "id" | "title">): string {
+  return TOPIC_TITLES[`${moduleId}/${topic.id}`] ?? topic.title;
+}
 
 export function calcSeoTitle(c: Pick<Calculator, "id" | "name">): string {
   if (CALC_TITLES[c.id]) return CALC_TITLES[c.id];
@@ -225,8 +283,94 @@ export function calcSeoTitle(c: Pick<Calculator, "id" | "name">): string {
 }
 
 export function calcSeoDescription(c: Pick<Calculator, "name" | "description">): string {
-  const d = c.description.trim().replace(/\.?$/, ".");
-  return `${d} Free online ICU calculator on ${SITE.name}, for interns and junior doctors.`;
+  const raw = c.description.trim();
+  const d = /[.!?]$/.test(raw) ? raw : `${raw}.`;
+  const long = ` Free online ICU calculator on ${SITE.name}, for interns and junior doctors.`;
+  if (d.length + long.length <= MAX_DESCRIPTION) return `${d}${long}`;
+  const short = ` Free ICU calculator on ${SITE.name}.`;
+  return `${fitDescription(d, MAX_DESCRIPTION - short.length)}${short}`;
+}
+
+/** Breadcrumb trail as a standalone JSON-LD document. */
+export function breadcrumbDoc(items: { name: string; path: string }[]) {
+  return { "@context": "https://schema.org", ...breadcrumbJsonLd(items) };
+}
+
+/** A calculator or score page: a free web app plus its breadcrumb trail. */
+export function calculatorJsonLd(c: Pick<Calculator, "id" | "name" | "description">) {
+  const path = `/tools/${c.id}`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        name: calcSeoTitle(c),
+        alternateName: c.name,
+        description: calcSeoDescription(c),
+        url: `${SITE_ORIGIN}${path}`,
+        applicationCategory: "MedicalApplication",
+        operatingSystem: "Any (web browser)",
+        offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+        isAccessibleForFree: true,
+        inLanguage: "en-IN",
+        audience: { "@type": "MedicalAudience", audienceType: "Clinician" },
+        author: { "@id": `${SITE_ORIGIN}/#kenil-shah` },
+        publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+        isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+      },
+      breadcrumbJsonLd([{ name: SITE.name, path: "/" }, { name: "Tools", path: "/tools" }, { name: c.name, path }]),
+    ],
+  };
+}
+
+/** A module: a free self-paced course made of its topic pages. */
+export function moduleJsonLd(m: Module, section: { title: string; slug: string }) {
+  const path = `/m/${m.id}`;
+  const course: Record<string, unknown> = {
+    "@type": ["Course", "LearningResource"],
+    "@id": `${SITE_ORIGIN}${path}#course`,
+    name: m.title,
+    description: m.summary,
+    url: `${SITE_ORIGIN}${path}`,
+    inLanguage: "en-IN",
+    isAccessibleForFree: true,
+    educationalLevel: "Intern, resident, ICU nurse",
+    learningResourceType: "Course module",
+    audience: { "@type": "MedicalAudience", audienceType: "Clinician" },
+    provider: { "@id": `${SITE_ORIGIN}/#organization` },
+    author: { "@id": `${SITE_ORIGIN}/#kenil-shah` },
+    isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+    hasPart: m.topics.map((t) => ({ "@type": "MedicalWebPage", name: t.title, url: `${SITE_ORIGIN}${path}/${t.id}` })),
+  };
+  if (m.lastReviewed) course.dateModified = m.lastReviewed;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      course,
+      breadcrumbJsonLd([{ name: SITE.name, path: "/" }, { name: section.title, path: `/section/${section.slug}` }, { name: m.title, path }]),
+    ],
+  };
+}
+
+/** A listing page (section, browse, tools, news, quiz, videos): CollectionPage plus breadcrumb. */
+export function collectionJsonLd(o: { name: string; description: string; path: string; trail: { name: string; path: string }[]; items?: { name: string; path: string }[] }) {
+  const page: Record<string, unknown> = {
+    "@type": "CollectionPage",
+    name: o.name,
+    description: fitDescription(o.description),
+    url: `${SITE_ORIGIN}${o.path}`,
+    inLanguage: "en-IN",
+    isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+    publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+  };
+  if (o.items?.length) {
+    page.mainEntity = {
+      "@type": "ItemList",
+      numberOfItems: o.items.length,
+      itemListElement: o.items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, url: `${SITE_ORIGIN}${it.path}` })),
+    };
+  }
+  return { "@context": "https://schema.org", "@graph": [page, breadcrumbJsonLd([{ name: SITE.name, path: "/" }, ...o.trail])] };
 }
 
 export function topicJsonLd(module: Module, topic: Topic) {

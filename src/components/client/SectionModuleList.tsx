@@ -40,7 +40,7 @@ export function SectionModuleList({ modules }: { modules: Row[] }) {
                   <span className="font-mono text-[12px] font-semibold text-ink-400 dark:text-night-faint w-6 pt-1">{String(m.n).padStart(2, "0")}</span>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-start justify-between gap-2">
-                      <h3 className="font-semibold text-[16px] leading-snug">{m.title}</h3>
+                      <h2 className="font-semibold text-[16px] leading-snug">{m.title}</h2>
                       <span className="flex items-center gap-2 mt-0.5">
                         {st?.complete ? <CircleCheck className="w-[19px] h-[19px] text-ok dark:text-ok-bright" strokeWidth={2} aria-label="Completed" /> : null}
                         <SavedButton variant="inline" item={{ href: `/m/${m.id}`, title: m.title, sub: `Module ${m.n}`, icon: "book-open" }} />

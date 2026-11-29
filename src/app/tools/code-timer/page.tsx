@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { calculatorJsonLd, pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { PageHeader, Main } from "@/components/Shell";
 import { Callout, Views, muted } from "@/components/ui";
@@ -16,6 +17,7 @@ export const metadata: Metadata = pageMeta({
 export default function CodeTimerPage() {
   return (
     <>
+      <JsonLd data={calculatorJsonLd({ id: "code-timer", name: "Code timer", description: "Cardiac arrest timer: 2-minute CPR cycles, adrenaline and shock log, 4 Hs and 4 Ts." })} />
       <ViewTracker keys={["tool:code-timer"]} />
       <PageHeader backHref="/tools" eyebrow="Cardiac arrest" title="Code timer" meta={<div className="mt-3"><Views n={getViews().tools["code-timer"]} /></div>} />
       <Main className="space-y-5 max-w-[640px]">
