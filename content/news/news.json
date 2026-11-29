@@ -2,6 +2,16 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-11-30-coimbatore-h5n1-herons",
+      "date": "2026-11-28",
+      "tag": "India",
+      "source": "The Times of India (28 Nov 2026)",
+      "title": "Coimbatore: bird flu (H5N1) confirmed in dead pond herons",
+      "summary": "ICAR-NIHSAD Bhopal confirmed H5N1 in a sample from pond herons found dead near the Sanganoor canal in Coimbatore (14 found on 18 Nov, one more on 28 Nov). This follows bird flu in poultry farms in Cuddalore. No human case has been reported. Poultry farms are under surveillance, and a health team will look for fever and cough cases in the area. In a patient with severe pneumonia from these areas, ask about contact with sick or dead birds or poultry, isolate early and send an influenza test.",
+      "url": "https://timesofindia.indiatimes.com/city/coimbatore/deaths-of-herons-near-coimbatore-waterbody-tests-confirm-bird-flu/articleshow/136247927.cms",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
       "id": "2026-11-27-prague-26",
       "date": "2026-11-26",
       "tag": "Trial",
@@ -60,6 +70,16 @@
       "summary": "After a sudden drop in temperature, Kolkata hospitals reported a rush of respiratory admissions. One hospital's pulmonology ITU was at 100% occupancy, and others set aside extra ICU beds. Influenza A, metapneumovirus and rhinovirus are driving severe COPD exacerbations. Expect more viral COPD and pneumonia admissions as winter sets in.",
       "url": "https://timesofindia.indiatimes.com/city/kolkata/mercury-dip-leaves-kol-gasping-hospitals-add-beds/articleshow/136140136.cms",
       "moduleId": "oxygen-hfnc-niv"
+    },
+    {
+      "id": "2026-11-30-fda-intersurgical-smoothbore",
+      "date": "2026-11-25",
+      "tag": "Drug safety",
+      "source": "FDA (Class I recall, listed 25 Nov 2026)",
+      "title": "FDA Class I recall: some Intersurgical 22 mm Smoothbore breathing circuits can come apart",
+      "summary": "Some lots of Intersurgical 22 mm Smoothbore tubes and circuits were made with too little bonding solvent, so the soft end connector can detach from the tube. That can stop or reduce ventilation until someone notices and reconnects. The affected products include heated-wire ventilator circuits and bilevel (NIV) circuits. The issue was first reported from markets outside the US, and no injuries had been reported as of 3 Nov. FDA has now made it a Class I recall (the most serious type). Check the REF and lot numbers on the FDA page against your stock. Keep ventilator disconnect alarms on and a bag-valve-mask at every ventilated bed. It is not confirmed whether these lots reached India.",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
+      "moduleId": "mechanical-ventilation"
     },
     {
       "id": "2026-11-27-fissh",
@@ -280,6 +300,26 @@
       "summary": "The Innate Immunity Score (5 cohorts, 1,267 patients) tracked severity and mortality. Hydrocortisone looked harmful when the score was low (69% of patients) and helpful when it was high. Hypothesis-generating only; it doesn't change practice yet.",
       "url": "https://link.springer.com/article/10.1186/s13054-026-06467-y",
       "moduleId": "sepsis-septic-shock"
+    },
+    {
+      "id": "2026-11-30-hfnc-vs-cot-meta",
+      "date": "2026-11-18",
+      "tag": "Review",
+      "source": "Critical Care Medicine (18 Nov 2026)",
+      "title": "High-flow nasal oxygen may avoid some intubations, but doesn't change survival",
+      "summary": "This meta-analysis pooled 13 RCTs (4,294 adults) with new-onset acute hypoxaemic respiratory failure (not COPD or heart failure). Compared with standard oxygen, HFNC lowered intubation slightly (RR 0.88, 0.78–0.99; low certainty) but did not change mortality (RR 0.96; moderate certainty). Trial sequential analysis says the evidence is still not conclusive. HFNC is a reasonable first step for hypoxaemic patients, but don't let it delay intubation when the patient is tiring.",
+      "url": "https://doi.org/10.1097/CCM.0000000000007451",
+      "moduleId": "oxygen-hfnc-niv"
+    },
+    {
+      "id": "2026-11-30-ugib-icu-mortality",
+      "date": "2026-11-18",
+      "tag": "Trial",
+      "source": "Critical Care Medicine (18 Nov 2026)",
+      "title": "Ventilated patients who had a significant upper GI bleed were more likely to die in ICU",
+      "summary": "This used data from 4,821 ventilated adults in an international stress-ulcer prophylaxis trial. Only 2.2% had a clinically important upper GI bleed. Those who bled stayed longer in ICU (median 19 vs 9 days), and after a bleed the hazard of ICU death was about 1.6 times higher (HR 1.56, 1.13–2.15), after correcting for immortal-time bias. It is observational, but it shows these bleeds matter. Consider stress-ulcer prophylaxis for ventilated patients at risk, and act quickly on melaena, a fall in Hb or coffee-ground aspirates.",
+      "url": "https://doi.org/10.1097/CCM.0000000000007452",
+      "moduleId": "gi-bleeding-abdominal-emergencies"
     },
     {
       "id": "2026-11-20-obstetric-icu-meta",

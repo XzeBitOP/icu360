@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-01",
+      "title": "Daily Quiz: 1 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-01-1",
+          "stem": "A farm worker has fever, jaundice, oliguria and calf tenderness after the monsoon. Severe leptospirosis is likely. Which IV antibiotic is as effective as penicillin G?",
+          "options": [
+            "Vancomycin",
+            "Ceftriaxone 1 g daily",
+            "Metronidazole",
+            "Gentamicin alone"
+          ],
+          "answerIndex": 1,
+          "explanation": "In a randomised trial in severe leptospirosis, ceftriaxone 1 g IV once daily was as effective as IV penicillin G 1.5 MU 6-hourly, and it is easier to give. Doxycycline is the oral option for milder disease.",
+          "reference": {
+            "label": "Panaphut T, Domrongkitchaiporn S, Vibhagool A, et al. Ceftriaxone compared with sodium penicillin G for treatment of severe leptospirosis. Clin Infect Dis 2003;36:1507-1513",
+            "url": "https://doi.org/10.1086/375226"
+          },
+          "moduleId": "tropical-monsoon-fevers"
+        },
+        {
+          "id": "2026-12-01-2",
+          "stem": "A 70 kg man has 40% TBSA burns. Using the Parkland formula, how much crystalloid should he get in the first 8 hours after the burn?",
+          "options": [
+            "2,800 mL",
+            "11,200 mL",
+            "5,600 mL",
+            "8,400 mL"
+          ],
+          "answerIndex": 2,
+          "explanation": "Parkland: 4 mL × 70 kg × 40% = 11,200 mL in 24 h. Half (5,600 mL) goes in the first 8 h, counted from the time of the burn, not from arrival. Then titrate to urine output, because over-resuscitation is harmful.",
+          "reference": {
+            "label": "ISBI Practice Guidelines Committee. ISBI Practice Guidelines for Burn Care. Burns 2016;42:953-1021",
+            "url": "https://doi.org/10.1016/j.burns.2016.05.013"
+          },
+          "moduleId": "trauma-burns-environmental"
+        },
+        {
+          "id": "2026-12-01-3",
+          "stem": "A man with chest pain has 2 mm horizontal ST depression in V1–V3 with upright T waves. What should you do next?",
+          "options": [
+            "Treat it as NSTEMI and plan angiography in 72 hours",
+            "Repeat troponin in 6 hours only",
+            "Give thrombolysis immediately",
+            "Record posterior leads V7–V9 to look for a posterior STEMI"
+          ],
+          "answerIndex": 3,
+          "explanation": "ST depression in V1–V3 can mean a posterior (inferobasal) STEMI. ESC 2023 advises posterior leads: ST elevation ≥ 0.5 mm in V7–V9 confirms it, and the patient then needs the STEMI reperfusion pathway.",
+          "reference": {
+            "label": "Byrne RA, Rossello X, Coughlan JJ, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44:3720-3826",
+            "url": "https://doi.org/10.1093/eurheartj/ehad191"
+          },
+          "moduleId": "bedside-interpretation-ecg-cxr-ct-labs"
+        },
+        {
+          "id": "2026-12-01-4",
+          "stem": "A 35-year-old with severe TBI (GCS 6) is in the ICU. Which systolic BP target do the Brain Trauma Foundation guidelines recommend for him?",
+          "options": [
+            "At least 110 mmHg",
+            "At least 90 mmHg",
+            "At least 100 mmHg",
+            "Above 140 mmHg"
+          ],
+          "answerIndex": 0,
+          "explanation": "BTF 4th edition: keep SBP ≥ 110 mmHg for ages 15–49 or over 70 years, and ≥ 100 mmHg for ages 50–69. Even one hypotensive episode worsens outcome after TBI.",
+          "reference": {
+            "label": "Carney N, Totten AM, O'Reilly C, et al. Guidelines for the management of severe traumatic brain injury, fourth edition. Neurosurgery 2017;80:6-15",
+            "url": "https://doi.org/10.1227/NEU.0000000000001432"
+          },
+          "moduleId": "raised-icp-neurotrauma-brain-death"
+        },
+        {
+          "id": "2026-12-01-5",
+          "stem": "Which change to resident handovers was shown to cut medical errors and preventable adverse events?",
+          "options": [
+            "A longer, free-text verbal handover",
+            "A structured handover (I-PASS) with a written summary and read-back",
+            "Handover by text message only",
+            "Handing over only the sickest patients"
+          ],
+          "answerIndex": 1,
+          "explanation": "In a multicentre study, the I-PASS bundle (illness severity, patient summary, action list, situation awareness, synthesis by the receiver) cut medical errors by 23% and preventable adverse events by 30%, without making handovers longer.",
+          "reference": {
+            "label": "Starmer AJ, Spector ND, Srivastava R, et al. Changes in medical errors after implementation of a handoff program. N Engl J Med 2014;371:1803-1812",
+            "url": "https://doi.org/10.1056/NEJMsa1405556"
+          },
+          "moduleId": "handover-transport-icu-safety"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Daily Quiz: 30 November 2026",
+      "questions": [
+        {
+          "id": "2026-11-30-1",
+          "stem": "A 19-year-old took a paracetamol overdose 3 days ago. After fluid resuscitation, the arterial pH is 7.25. She has grade 1 encephalopathy. What does this mean?",
+          "options": [
+            "It meets King's College criteria, so refer her urgently to a liver transplant centre",
+            "It is only relevant if she also has grade 3–4 encephalopathy",
+            "Restart NAC and recheck in 48 hours before deciding",
+            "pH is not used in paracetamol-induced liver failure"
+          ],
+          "answerIndex": 0,
+          "explanation": "In paracetamol-induced acute liver failure, an arterial pH < 7.30 after adequate fluid resuscitation meets King's College criteria on its own, whatever the encephalopathy grade. Otherwise all three of INR > 6.5, creatinine > 3.4 mg/dL and grade 3–4 encephalopathy are needed.",
+          "reference": {
+            "label": "O'Grady JG, Alexander GJ, Hayllar KM, Williams R. Early indicators of prognosis in fulminant hepatic failure. Gastroenterology 1989;97:439-445",
+            "url": "https://doi.org/10.1016/0016-5085(89)90081-4"
+          },
+          "moduleId": "liver-failure"
+        },
+        {
+          "id": "2026-11-30-2",
+          "stem": "A patient with acute pancreatitis is admitted. There is no hypotension or organ failure. Which fluid strategy is supported by the WATERFALL trial?",
+          "options": [
+            "A 20 mL/kg bolus, then 3 mL/kg/h for everyone",
+            "No IV fluids, oral intake only",
+            "Moderate fluids (about 1.5 mL/kg/h, with a 10 mL/kg bolus only if hypovolaemic), reassessed often",
+            "Colloid rather than Ringer's lactate"
+          ],
+          "answerIndex": 2,
+          "explanation": "WATERFALL was stopped early. Aggressive fluids caused more fluid overload (20.5% vs 6.3%) and did not reduce moderately severe or severe pancreatitis. Moderate, goal-directed Ringer's lactate is preferred.",
+          "reference": {
+            "label": "de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or moderate fluid resuscitation in acute pancreatitis. N Engl J Med 2022;387:989-1000",
+            "url": "https://doi.org/10.1056/NEJMoa2202884"
+          },
+          "moduleId": "gi-bleeding-abdominal-emergencies"
+        },
+        {
+          "id": "2026-11-30-3",
+          "stem": "A ventilated patient passes the daily screen for weaning. Which spontaneous breathing trial led to more successful extubations in a large RCT?",
+          "options": [
+            "2-hour T-piece trial",
+            "30-minute trial on pressure support 8 cmH₂O",
+            "24 hours of CPAP 10 cmH₂O",
+            "Trial only after the RSBI is below 50"
+          ],
+          "answerIndex": 1,
+          "explanation": "In Subirà et al. (n = 1,153), a 30-min SBT on PSV 8 cmH₂O led to more successful extubations than a 2-h T-piece trial (82.3% vs 74.0%), with no rise in reintubation.",
+          "reference": {
+            "label": "Subirà C, Hernández G, Vázquez A, et al. Effect of pressure support vs T-piece ventilation strategies during spontaneous breathing trials on successful extubation among patients receiving mechanical ventilation: a randomized clinical trial. JAMA 2019;321:2175-2182",
+            "url": "https://doi.org/10.1001/jama.2019.7234"
+          },
+          "moduleId": "mechanical-ventilation"
+        },
+        {
+          "id": "2026-11-30-4",
+          "stem": "An in-hospital cardiac arrest is in VF. It persists after the third shock. Adrenaline has been given. Which antiarrhythmic and dose come next?",
+          "options": [
+            "Lidocaine 3 mg/kg",
+            "Magnesium 2 g for everyone",
+            "Adenosine 6 mg",
+            "Amiodarone 300 mg IV"
+          ],
+          "answerIndex": 3,
+          "explanation": "ERC 2025: after 3 shocks, give amiodarone 300 mg IV (a further 150 mg after 5 shocks). Lidocaine 100 mg is an alternative if amiodarone is not available. Magnesium is only for torsades.",
+          "reference": {
+            "label": "Soar J, et al. European Resuscitation Council Guidelines 2025: Adult Advanced Life Support. Resuscitation 2025;215:110769",
+            "url": "https://doi.org/10.1016/j.resuscitation.2025.110769"
+          },
+          "moduleId": "cardiac-arrest-post-rosc"
+        },
+        {
+          "id": "2026-11-30-5",
+          "stem": "A 32-year-old woman is confused. She has schistocytes on the smear, platelets of 12 ×10⁹/L, high LDH and a normal INR. TTP is strongly suspected. What's the best next step?",
+          "options": [
+            "Start plasma exchange and steroids now, without waiting for the ADAMTS13 result",
+            "Transfuse platelets to above 50 ×10⁹/L first",
+            "Wait for the ADAMTS13 result before treating",
+            "Start IV heparin for DIC"
+          ],
+          "answerIndex": 0,
+          "explanation": "If immune TTP is likely (for example, a high PLASMIC score), start plasma exchange and corticosteroids straight away, because untreated TTP kills quickly. Send ADAMTS13 before the first exchange. Avoid platelet transfusion unless she has life-threatening bleeding.",
+          "reference": {
+            "label": "Zheng XL, Vesely SK, Cataland SR, et al. ISTH guidelines for treatment of thrombotic thrombocytopenic purpura. J Thromb Haemost 2020;18:2496-2502",
+            "url": "https://doi.org/10.1111/jth.15010"
+          },
+          "moduleId": "haematology-coagulation-transfusion"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "title": "Daily Quiz: 29 November 2026",
       "questions": [
