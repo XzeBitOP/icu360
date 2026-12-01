@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-03",
+      "title": "Daily Quiz: 3 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-03-1",
+          "stem": "A man with a known COPD history is breathless with an exacerbation. Before any ABG, what SpO₂ target does the BTS guideline recommend?",
+          "options": [
+            "94–98%",
+            "88–92%",
+            "Above 98%",
+            "80–85%"
+          ],
+          "answerIndex": 1,
+          "explanation": "For patients at risk of hypercapnic respiratory failure (COPD, morbid obesity, neuromuscular or chest-wall disease), BTS advises a target of 88–92%, using controlled oxygen such as a Venturi mask. Over-oxygenation can worsen hypercapnia and acidosis. Recheck the ABG and adjust.",
+          "reference": {
+            "label": "O'Driscoll BR, Howard LS, Earis J, Mak V. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax 2017;72(Suppl 1):ii1-ii90",
+            "url": "https://doi.org/10.1136/thoraxjnl-2016-209729"
+          },
+          "moduleId": "oxygen-hfnc-niv"
+        },
+        {
+          "id": "2026-12-03-2",
+          "stem": "A euvolaemic ICU patient with early AKI, who has not had furosemide before, gets a furosemide stress test (1 mg/kg IV). Which result predicts progression to severe AKI (stage 3)?",
+          "options": [
+            "Urine output below 200 mL in the first 2 hours",
+            "Urine output above 500 mL in 2 hours",
+            "A rise in serum sodium",
+            "Any urine output in the first hour"
+          ],
+          "answerIndex": 0,
+          "explanation": "In the standardised furosemide stress test (1.0 mg/kg, or 1.5 mg/kg if furosemide-exposed), a 2-hour urine output under 200 mL predicted progression to AKIN stage 3 (AUC 0.87). Replace urine losses to avoid hypovolaemia.",
+          "reference": {
+            "label": "Chawla LS, Davison DL, Brasha-Mitchell E, et al. Development and standardization of a furosemide stress test to predict the severity of acute kidney injury. Crit Care 2013;17:R207",
+            "url": "https://doi.org/10.1186/cc13015"
+          },
+          "moduleId": "aki-renal-drug-dosing"
+        },
+        {
+          "id": "2026-12-03-3",
+          "stem": "After an amitriptyline overdose, a patient has a QRS of 140 ms and BP 85/50. What is the first-line treatment?",
+          "options": [
+            "IV amiodarone",
+            "IV flumazenil",
+            "IV physostigmine",
+            "IV sodium bicarbonate (8.4%) boluses, aiming for an arterial pH of about 7.45–7.55"
+          ],
+          "answerIndex": 3,
+          "explanation": "Tricyclics block cardiac sodium channels. Hypertonic sodium bicarbonate (sodium load plus alkalinisation) narrows the QRS and treats arrhythmias and hypotension. Avoid flumazenil and physostigmine, and avoid class IA/IC antiarrhythmics.",
+          "reference": {
+            "label": "Body R, Bartram T, Azam F, Mackway-Jones K. Guidelines in Emergency Medicine Network (GEMNet): guideline for the management of tricyclic antidepressant overdose. Emerg Med J 2011;28:347-368",
+            "url": "https://doi.org/10.1136/emj.2010.091553"
+          },
+          "moduleId": "poisoning-approach-drug-overdoses"
+        },
+        {
+          "id": "2026-12-03-4",
+          "stem": "A mechanically ventilated medical ICU patient needs ongoing sedation. Which choice do the SCCM PADIS 2018 guidelines suggest?",
+          "options": [
+            "A midazolam infusion targeting deep sedation",
+            "Lorazepam boluses as needed",
+            "Propofol or dexmedetomidine rather than a benzodiazepine, aiming for light sedation",
+            "Neuromuscular blockade in place of sedation"
+          ],
+          "answerIndex": 2,
+          "explanation": "PADIS suggests light rather than deep sedation, and propofol or dexmedetomidine over benzodiazepines (conditional recommendations), because these are linked to shorter time to extubation and possibly less delirium. Treat pain first (analgesia-first).",
+          "reference": {
+            "label": "Devlin JW, Skrobik Y, Gélinas C, et al. Clinical practice guidelines for the prevention and management of pain, agitation/sedation, delirium, immobility, and sleep disruption in adult patients in the ICU. Crit Care Med 2018;46:e825-e873",
+            "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          },
+          "moduleId": "analgesia-sedation-delirium"
+        },
+        {
+          "id": "2026-12-03-5",
+          "stem": "A man with an acute type B aortic dissection has BP 180/100 and HR 105. What is the right first step to lower the pressure?",
+          "options": [
+            "IV beta-blocker (e.g. labetalol or esmolol) first, aiming for HR ≤ 60/min and SBP < 120 mmHg; add a vasodilator only after rate control",
+            "IV nitroglycerin alone first",
+            "Sublingual nifedipine",
+            "IV hydralazine bolus"
+          ],
+          "answerIndex": 0,
+          "explanation": "The 2024 ESC guidelines recommend immediate anti-impulse therapy (SBP < 120 mmHg, HR ≤ 60/min) with an IV beta-blocker first-line. Starting a vasodilator alone causes reflex tachycardia, which raises aortic wall stress (dP/dt).",
+          "reference": {
+            "label": "Mazzolai L, Teixido-Tura G, Lanzi S, et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45:3538-3700",
+            "url": "https://doi.org/10.1093/eurheartj/ehae179"
+          },
+          "moduleId": "pe-tamponade-aortic-emergencies"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Daily Quiz: 2 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-02-1",
+          "stem": "Six hours after CABG, a monitored patient in the ICU suddenly goes into VF. A defibrillator is at the bedside. What should you do first?",
+          "options": [
+            "Start external chest compressions and give adrenaline 1 mg",
+            "Give up to three quick successive shocks before starting external compressions",
+            "Give amiodarone 300 mg, then shock",
+            "Proceed straight to emergency resternotomy without shocking"
+          ],
+          "answerIndex": 1,
+          "explanation": "After cardiac surgery, the STS consensus advises up to three rapid shocks before external compressions, because compressions can damage the fresh sternotomy and grafts. If those fail, start CPR and plan resternotomy within 5 minutes. Adrenaline 1 mg is not routinely given in this setting.",
+          "reference": {
+            "label": "Society of Thoracic Surgeons Task Force on Resuscitation After Cardiac Surgery. The Society of Thoracic Surgeons expert consensus for the resuscitation of patients who arrest after cardiac surgery. Ann Thorac Surg 2017;103:1005-1020",
+            "url": "https://doi.org/10.1016/j.athoracsur.2016.10.033"
+          },
+          "moduleId": "perioperative-cardiac-surgical-icu"
+        },
+        {
+          "id": "2026-12-02-2",
+          "stem": "A patient's labs show Na⁺ 138, Cl⁻ 110, HCO₃⁻ 16 mmol/L and albumin 2.0 g/dL. What does the anion gap show?",
+          "options": [
+            "A normal anion gap (12), so the acidosis is purely hyperchloraemic",
+            "The anion gap cannot be used when albumin is low",
+            "A low anion gap, which suggests myeloma",
+            "A hidden high anion gap: corrected for albumin, it is about 17"
+          ],
+          "answerIndex": 3,
+          "explanation": "AG = 138 − (110 + 16) = 12, which looks normal. Albumin is the main unmeasured anion, and the AG falls about 2.5 mmol/L for each 1 g/dL drop in albumin. Corrected AG ≈ 12 + 2.5 × 2 = 17, so look for lactate, ketones, renal failure or toxins.",
+          "reference": {
+            "label": "Figge J, Jabor A, Kazda A, Fencl V. Anion gap and hypoalbuminemia. Crit Care Med 1998;26:1807-1810",
+            "url": "https://doi.org/10.1097/00003246-199811000-00019"
+          },
+          "moduleId": "acid-base-abg"
+        },
+        {
+          "id": "2026-12-02-3",
+          "stem": "In the SOAP II trial in shock, which first-line vasopressor caused more arrhythmias than noradrenaline and was linked to higher mortality in cardiogenic shock?",
+          "options": [
+            "Dopamine",
+            "Vasopressin",
+            "Phenylephrine",
+            "Adrenaline"
+          ],
+          "answerIndex": 0,
+          "explanation": "In SOAP II (1,679 patients), dopamine and noradrenaline had similar overall 28-day mortality. Dopamine caused about twice as many arrhythmic events (24.1% vs 12.4%), and in the cardiogenic shock subgroup it was linked to higher mortality. Noradrenaline is the first-line vasopressor.",
+          "reference": {
+            "label": "De Backer D, Biston P, Devriendt J, et al. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med 2010;362:779-789",
+            "url": "https://doi.org/10.1056/NEJMoa0907118"
+          },
+          "moduleId": "shock-vasoactive-support"
+        },
+        {
+          "id": "2026-12-02-4",
+          "stem": "A patient's K⁺ stays at 2.9 mmol/L despite 3 days of IV potassium replacement. Serum magnesium is 0.5 mmol/L. What is the best next step?",
+          "options": [
+            "Double the potassium infusion rate through a peripheral line",
+            "Start a potassium-sparing diuretic",
+            "Correct the magnesium; potassium replacement keeps failing until Mg is replaced",
+            "Give insulin-dextrose"
+          ],
+          "answerIndex": 2,
+          "explanation": "Low intracellular magnesium releases the brake on renal ROMK potassium channels, so the kidney keeps wasting K⁺. Hypokalaemia often stays refractory until magnesium is corrected, so check and replace Mg alongside K⁺.",
+          "reference": {
+            "label": "Huang CL, Kuo E. Mechanism of hypokalemia in magnesium deficiency. J Am Soc Nephrol 2007;18:2649-2652",
+            "url": "https://doi.org/10.1681/ASN.2007070792"
+          },
+          "moduleId": "fluids-electrolytes"
+        },
+        {
+          "id": "2026-12-02-5",
+          "stem": "A patient is dying in the ICU and the team is moving to comfort care. Which approach was shown in a randomised trial to reduce PTSD, anxiety and depression symptoms in relatives at 90 days?",
+          "options": [
+            "A short update by the bedside nurse only",
+            "A proactive end-of-life family conference (the VALUE approach) plus a bereavement brochure",
+            "Limiting family visits to protect relatives",
+            "Waiting for the family to ask for a meeting"
+          ],
+          "answerIndex": 1,
+          "explanation": "Lautrette et al. (22 French ICUs): a proactive conference using VALUE (Value what the family says, Acknowledge emotions, Listen, Understand the patient as a person, Elicit questions), plus a bereavement leaflet, cut PTSD-related symptoms, anxiety and depression in relatives. Families also spoke more and the clinicians less in these meetings.",
+          "reference": {
+            "label": "Lautrette A, Darmon M, Megarbane B, et al. A communication strategy and brochure for relatives of patients dying in the ICU. N Engl J Med 2007;356:469-478",
+            "url": "https://doi.org/10.1056/NEJMoa063446"
+          },
+          "moduleId": "ethics-communication-palliative-care"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "Daily Quiz: 1 December 2026",
       "questions": [

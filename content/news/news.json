@@ -2,6 +2,26 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-02-fda-arrow-guidewires-picc-class1",
+      "date": "2026-11-30",
+      "tag": "Drug safety",
+      "source": "FDA (Class I recall, updated 30 Nov 2026)",
+      "title": "FDA Class I recall: Arrow coated guidewires and PICC kits, and India received some",
+      "summary": "The FDA has now classed Arrow International's (Teleflex) removal of products with hydrophilic-coated spring wire guides as a Class I recall, the most serious type. The coating can swell unevenly with saline, clump and come off, sending particles into the bloodstream (risk of emboli, thrombosis, stroke). Affected products include Arrow Marked hydrophilic-coated guidewires (nitinol and stainless steel) and several pressure-injectable PICC and JACC kits, including Arrowg+ard Blue Advance, that ship with these wires. No serious injuries or deaths had been reported as of 5 Nov. This is the same coating problem as the Heraeus guidewire alert (live since 22 Nov), but the list is wider. FDA's recall database lists India among the countries that received the affected guidewires. Check the lot numbers in your line and PICC stock, then quarantine and return affected items.",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-arrow-international-removes-products-containing-spring-wire-guide-components",
+      "moduleId": "procedures"
+    },
+    {
+      "id": "2026-12-02-enhance1-cefepime-zidebactam",
+      "date": "2026-11-30",
+      "tag": "Trial",
+      "source": "JAMA (ENHANCE-1, 30 Nov 2026)",
+      "title": "ENHANCE-1: cefepime-zidebactam matched meropenem in complicated UTI",
+      "summary": "In this phase 3 double-blind trial (530 hospitalised adults with complicated UTI or pyelonephritis, 44 centres in 9 countries), cefepime-zidebactam 3 g IV 8-hourly was non-inferior to meropenem 1 g 8-hourly. Overall success (clinical cure plus microbiological eradication) was 89.0% vs 68.4%. Clinical cure was similar (96.8% vs 94.9%); the gap came from eradication (91.1% vs 70.6%). Adverse events were similar (31.8% vs 28.2%). The drug was developed in India (Wockhardt, Zaynich), and CDSCO approved it in May 2026 for complicated UTI, including cases with gram-negative bacteraemia. It was not tested here in pneumonia or ICU sepsis, so keep it for culture-proven resistant gram-negative infections with ID or stewardship input, not as an empirical meropenem swap.",
+      "url": "https://doi.org/10.1001/jama.2026.22301",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
       "id": "2026-11-30-nse-haemolysis-ecmo",
       "date": "2026-11-29",
       "tag": "Trial",
@@ -30,6 +50,16 @@
       "summary": "After its third Emergency Committee meeting, WHO kept the Bundibugyo virus Ebola epidemic in the Democratic Republic of the Congo as a Public Health Emergency of International Concern and issued updated recommendations on 25 Nov. More than 12,000 cases and 5,900 deaths had been reported by 24 Nov. WHO stressed preventing spread inside health facilities, including from unsafe injections, and asked other countries to identify and assess exposed travellers. No case has been reported in India. In a febrile or bleeding patient who was in DR Congo in the past 21 days, isolate, use full PPE and call the state surveillance officer before sending routine samples.",
       "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-02-sepsis-india-gram-negative",
+      "date": "2026-11-27",
+      "tag": "India",
+      "source": "Indian Journal of Critical Care Medicine (SEPSIS-INDIA, online 27 Nov 2026)",
+      "title": "SEPSIS-INDIA: one in three patients with gram-negative sepsis died in hospital",
+      "summary": "This prospective registry covered 506 adults with gram-negative sepsis in 19 level-3 Indian ICUs (Aug 2022 to Jul 2023, mostly metro hospitals). In-hospital mortality was 34%. The commonest organisms were Klebsiella pneumoniae (38.9%), E. coli (35.8%), Acinetobacter baumannii (16.6%) and Pseudomonas (11.3%). Carbapenem resistance was more common in those who died (56.4% vs 43.7%), and only 55.4% achieved microbiological cure. Septic shock at admission (aOR 3.68), mechanical ventilation (aOR 9.39) and renal support (aOR 2.46) independently predicted death. Send cultures before antibiotics, know your unit's antibiogram, and reassess early with culture results, especially when Acinetobacter or carbapenem resistance is likely.",
+      "url": "https://doi.org/10.5005/jp-journals-10071-25315",
+      "moduleId": "sepsis-septic-shock"
     },
     {
       "id": "2026-11-27-prague-26",
