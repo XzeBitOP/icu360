@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-05",
+      "title": "Daily Quiz: 5 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-05-1",
+          "stem": "During an emergency intubation, you can't intubate, and SpO₂ keeps falling despite a supraglottic airway and two-person facemask ventilation. Neuromuscular block is complete. What is the next step?",
+          "options": [
+            "Another laryngoscopy attempt with a different blade",
+            "Wake the patient up",
+            "Declare 'can't intubate, can't oxygenate' and do a scalpel cricothyroidotomy",
+            "Insert a nasopharyngeal airway and wait"
+          ],
+          "answerIndex": 2,
+          "explanation": "DAS 2015 Plan D: once CICO is declared, do emergency front-of-neck access straight away. The recommended technique is scalpel cricothyroidotomy (scalpel, bougie, size 6.0 cuffed tube), while continuing to give oxygen from above. Repeated laryngoscopy only wastes time.",
+          "reference": {
+            "label": "Frerk C, Mitchell VS, McNarry AF, et al. Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults. Br J Anaesth 2015;115:827-848",
+            "url": "https://doi.org/10.1093/bja/aev371"
+          },
+          "moduleId": "airway-management"
+        },
+        {
+          "id": "2026-12-05-2",
+          "stem": "You start CRRT for AKI in a patient with no liver failure and no shock-related lactic acidosis. The filter keeps clotting. Which anticoagulant does KDIGO suggest?",
+          "options": [
+            "Regional citrate anticoagulation",
+            "Systemic unfractionated heparin",
+            "No anticoagulation, with more frequent filter changes",
+            "LMWH at a treatment dose"
+          ],
+          "answerIndex": 0,
+          "explanation": "KDIGO 2012 (5.3.2.1) suggests regional citrate rather than heparin for CRRT in patients without contraindications to citrate. It gives longer filter life with less bleeding. Watch ionised calcium and the total-to-ionised calcium ratio, which rises when citrate accumulates (for example in liver failure).",
+          "reference": {
+            "label": "Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury: summary of recommendation statements. Kidney Int Suppl 2012;2:8-12",
+            "url": "https://doi.org/10.1038/kisup.2012.7"
+          },
+          "moduleId": "renal-replacement-therapy"
+        },
+        {
+          "id": "2026-12-05-3",
+          "stem": "A man with melaena (likely peptic ulcer, no cirrhosis) has been resuscitated and is now haemodynamically stable. When should upper GI endoscopy be done?",
+          "options": [
+            "Within 2 hours, even if he is still unstable",
+            "Only if he bleeds again",
+            "After 72 hours of PPI",
+            "Within 24 hours of presentation"
+          ],
+          "answerIndex": 3,
+          "explanation": "ESGE 2021 recommends early endoscopy (within 24 h) after haemodynamic resuscitation in non-variceal upper GI bleeding. Urgent endoscopy (within 12 h) didn't improve outcomes compared with early endoscopy (Lau, NEJM 2020). Give a high-dose PPI before endoscopy.",
+          "reference": {
+            "label": "Gralnek IM, Stanley AJ, Morris AJ, et al. Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage (NVUGIH): ESGE Guideline – Update 2021. Endoscopy 2021;53:300-332",
+            "url": "https://doi.org/10.1055/a-1369-5274"
+          },
+          "moduleId": "gi-bleeding-abdominal-emergencies"
+        },
+        {
+          "id": "2026-12-05-4",
+          "stem": "An elderly patient has hyperosmolar hyperglycaemic state: glucose 900 mg/dL (50 mmol/L), osmolality 370 mOsm/kg, blood ketones 0.4 mmol/L. What is the first step?",
+          "options": [
+            "Insulin infusion at 0.1 units/kg/h immediately",
+            "IV 0.9% saline first; add fixed-rate insulin at 0.05 units/kg/h only when glucose stops falling on fluids alone",
+            "Hypotonic 0.45% saline boluses to bring sodium down fast",
+            "Subcutaneous insulin and oral fluids"
+          ],
+          "answerIndex": 1,
+          "explanation": "In HHS without significant ketonaemia, the JBDS guideline starts with 0.9% saline. Fluid alone lowers glucose. Insulin (0.05 units/kg/h) is added only once glucose stops falling, or straight away if ketones are above 1 mmol/L. Aim for a steady glucose fall of about 4–6 mmol/L (70–110 mg/dL) per hour, and for sodium, no more than 10 mmol/L in 24 h.",
+          "reference": {
+            "label": "Mustafa OG, Haq M, Dashora U, et al. Management of hyperosmolar hyperglycaemic state (HHS) in adults: an updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group. Diabet Med 2023;40:e15005",
+            "url": "https://doi.org/10.1111/dme.15005"
+          },
+          "moduleId": "endocrine-metabolic-emergencies"
+        },
+        {
+          "id": "2026-12-05-5",
+          "stem": "A hypotensive ICU patient in atrial fibrillation is on pressure support, breathing on his own at a tidal volume of 6 mL/kg. His pulse pressure variation (PPV) is 18%. What should you conclude?",
+          "options": [
+            "PPV isn't reliable here; use a passive leg raise with a cardiac output measure instead",
+            "He is fluid-responsive; give a 500 mL bolus",
+            "He is not fluid-responsive",
+            "PPV is reliable as long as it is above 13%"
+          ],
+          "answerIndex": 0,
+          "explanation": "PPV only predicts fluid responsiveness in fully controlled ventilation with sinus rhythm, tidal volume ≥ 8 mL/kg and a closed chest. Arrhythmia, spontaneous breaths and low tidal volume all make it unreliable. A passive leg raise (a rise of 10% or more in cardiac output) works in these patients.",
+          "reference": {
+            "label": "Monnet X, Marik PE, Teboul JL. Prediction of fluid responsiveness: an update. Ann Intensive Care 2016;6:111",
+            "url": "https://doi.org/10.1186/s13613-016-0216-7"
+          },
+          "moduleId": "haemodynamic-monitoring"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Daily Quiz: 4 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-04-1",
+          "stem": "An adult with falciparum malaria is drowsy, jaundiced and has a parasitaemia of 8%. What is the first-line treatment?",
+          "options": [
+            "IV quinine with a loading dose",
+            "IV artesunate 2.4 mg/kg at 0, 12 and 24 h, then daily",
+            "Oral artemether-lumefantrine",
+            "IV chloroquine"
+          ],
+          "answerIndex": 1,
+          "explanation": "Severe falciparum malaria needs IV (or IM) artesunate. In SEAQUAMAT (1,461 patients, mostly adults, in Bangladesh, India, Indonesia and Myanmar), artesunate cut mortality from 22% with quinine to 15%. Switch to a full oral ACT course once the patient can take it.",
+          "reference": {
+            "label": "South East Asian Quinine Artesunate Malaria Trial (SEAQUAMAT) group. Artesunate versus quinine for treatment of severe falciparum malaria: a randomised trial. Lancet 2005;366:717-725",
+            "url": "https://doi.org/10.1016/S0140-6736(05)67176-0"
+          },
+          "moduleId": "tropical-monsoon-fevers"
+        },
+        {
+          "id": "2026-12-04-2",
+          "stem": "A ventilated patient with ARDS has a plateau pressure of 28 cmH₂O on a PEEP of 10. What is the driving pressure, and why does it matter?",
+          "options": [
+            "38 cmH₂O; it is a measure of lung recruitment",
+            "10 cmH₂O; it equals the PEEP",
+            "28 cmH₂O; it is the same as the plateau pressure",
+            "18 cmH₂O; of the ventilator variables, it had the strongest link to survival"
+          ],
+          "answerIndex": 3,
+          "explanation": "Driving pressure = plateau pressure − PEEP (28 − 10 = 18 cmH₂O). In Amato's analysis of 3,562 ARDS patients from 9 trials, it was the ventilator variable most strongly linked to survival, more than tidal volume or plateau pressure. Many clinicians aim to keep it at or below about 15 cmH₂O.",
+          "reference": {
+            "label": "Amato MBP, Meade MO, Slutsky AS, et al. Driving pressure and survival in the acute respiratory distress syndrome. N Engl J Med 2015;372:747-755",
+            "url": "https://doi.org/10.1056/NEJMsa1410639"
+          },
+          "moduleId": "ards-refractory-hypoxaemia"
+        },
+        {
+          "id": "2026-12-04-3",
+          "stem": "A patient on dabigatran has a life-threatening GI bleed. What is the specific reversal agent?",
+          "options": [
+            "Idarucizumab 5 g IV",
+            "Protamine sulphate",
+            "Andexanet alfa",
+            "Vitamin K 10 mg IV"
+          ],
+          "answerIndex": 0,
+          "explanation": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran. In RE-VERSE AD, 5 g IV (two 2.5 g doses) reversed dabigatran's anticoagulant effect within minutes in most patients. Andexanet is for factor Xa inhibitors. Protamine and vitamin K don't work on dabigatran.",
+          "reference": {
+            "label": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for dabigatran reversal: full cohort analysis. N Engl J Med 2017;377:431-441",
+            "url": "https://doi.org/10.1056/NEJMoa1707278"
+          },
+          "moduleId": "haematology-coagulation-transfusion"
+        },
+        {
+          "id": "2026-12-04-4",
+          "stem": "A ventilated patient suddenly desaturates. Lung ultrasound on the right shows no lung sliding and only A-lines. Which finding confirms a pneumothorax?",
+          "options": [
+            "Many B-lines",
+            "A pleural effusion",
+            "A lung point",
+            "A lung pulse"
+          ],
+          "answerIndex": 2,
+          "explanation": "In the BLUE protocol, absent lung sliding with A-lines suggests pneumothorax. A lung point (the place where normal sliding meets non-sliding lung) confirms it, with about 100% specificity. B-lines or a lung pulse at that spot argue against pneumothorax.",
+          "reference": {
+            "label": "Lichtenstein DA, Mezière GA. Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol. Chest 2008;134:117-125",
+            "url": "https://doi.org/10.1378/chest.07-2800"
+          },
+          "moduleId": "pocus-critical-care-echo"
+        },
+        {
+          "id": "2026-12-04-5",
+          "stem": "A ventilated patient on day 1 of septic shock is now haemodynamically stable on a low noradrenaline dose. He can't eat. What do the ESPEN ICU guidelines recommend for feeding?",
+          "options": [
+            "Start parenteral nutrition at full calorie goal today",
+            "Start enteral feeding within 48 h, building up gradually and staying below full energy needs early on",
+            "Wait 7 days, then start full enteral feeding",
+            "Give IV dextrose only until extubation"
+          ],
+          "answerIndex": 1,
+          "explanation": "ESPEN advises early enteral nutrition (within 48 h) in critically ill adults who can't eat, rather than delaying it or starting early PN. Build up gradually: in the early phase, give hypocaloric feeding (no more than 70% of energy expenditure), and reach 80–100% after day 3. Delay feeding if shock is uncontrolled.",
+          "reference": {
+            "label": "Singer P, Blaser AR, Berger MM, et al. ESPEN practical and partially revised guideline: clinical nutrition in the intensive care unit. Clin Nutr 2023;42:1671-1689",
+            "url": "https://doi.org/10.1016/j.clnu.2023.07.011"
+          },
+          "moduleId": "nutrition-metabolic-support"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "title": "Daily Quiz: 3 December 2026",
       "questions": [

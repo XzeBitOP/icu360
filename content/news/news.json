@@ -2,6 +2,46 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-04-fda-butterflybvm-class1",
+      "date": "2026-12-03",
+      "tag": "Drug safety",
+      "source": "FDA (Class I recall, updated 3 Dec 2026)",
+      "title": "FDA Class I recall: some ButterflyBVM bag-valve-mask resuscitators can leak",
+      "summary": "The FDA has classed Compact Medical's action on ButterflyBVM single-use bag-valve-mask resuscitators as a Class I recall, the most serious type. A hole can form in the bellows, so part of each breath leaks out instead of reaching the patient, causing under-ventilation and hypoxia. Lots 000109 to 000117 are being removed; other listed lots need a pre-use test before every use, with a backup BVM at hand. No serious injuries or deaths had been reported as of 2 Nov. The recall is in the US, but the lesson applies to every crash cart: test any BVM before you use it (squeeze with the patient port blocked and check that it holds pressure), and keep a spare.",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+      "moduleId": "airway-management"
+    },
+    {
+      "id": "2026-12-04-cefmec-cefmetazole-esbl",
+      "date": "2026-12-03",
+      "tag": "Trial",
+      "source": "Lancet Infectious Diseases (CEFMEC, online 3 Dec 2026)",
+      "title": "CEFMEC: cefmetazole matched meropenem for ESBL E. coli bloodstream infection",
+      "summary": "In this open-label, non-inferiority RCT from 27 Japanese hospitals (206 patients enrolled), definitive therapy with cefmetazole, a cephamycin, was compared with meropenem for bloodstream infection caused by ESBL-producing E. coli. 30-day mortality was 2.0% (2/102) with cefmetazole and 5.2% (5/97) with meropenem, which met both the 10 and the stricter 5 percentage-point non-inferiority margins. Most infections came from the urinary tract, overall mortality was low, and microbiological failures happened only in the cefmetazole group. So this supports a carbapenem-sparing step-down for stable, source-controlled ESBL E. coli bacteraemia, mainly urinary. It doesn't cover Klebsiella, AmpC or carbapenemase producers, or the sickest septic shock patients. (Results as reported by the trial team; full paper behind the Lancet paywall.)",
+      "url": "https://doi.org/10.1016/S1473-3099(26)00532-3",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-04-chikungunya-icu-reunion",
+      "date": "2026-12-03",
+      "tag": "Trial",
+      "source": "Critical Care (3 Dec 2026)",
+      "title": "Severe chikungunya in ICU: kidney and circulatory failure, and 29% died",
+      "summary": "This observational study covers all 3 adult ICUs on Réunion Island during the 2024–25 outbreak. Of 55,545 confirmed cases, 554 were admitted to hospital and 44 needed ICU. Their median age was 69, and 91% had at least one comorbidity. The main organ failures were kidney (59%), circulatory (43%), respiratory (41%) and neurological (14%). Half needed catecholamines, 32% were intubated and 30% needed dialysis. In-hospital mortality was 29%, and pre-existing diabetes was the only independent predictor of death (OR 4.9). Chikungunya circulates in India too, so don't write it off as 'just joint pain' in elderly or diabetic patients: watch kidney function, perfusion and mental status.",
+      "url": "https://doi.org/10.1186/s13054-026-06488-7",
+      "moduleId": "tropical-monsoon-fevers"
+    },
+    {
+      "id": "2026-12-04-gbd-dengue-burden",
+      "date": "2026-12-01",
+      "tag": "India",
+      "source": "Lancet Infectious Diseases (GBD 2023 dengue, 1 Dec 2026); The Indian Express (2 Dec 2026)",
+      "title": "Global dengue cases are up about 12-fold since 1990, and India carries a large share",
+      "summary": "The Global Burden of Disease 2023 analysis estimates 37.5 million symptomatic dengue infections and 52,700 deaths worldwide in 2023, with about 2 million severe cases. From 1990 to 2023, infections rose by about 1,200% and deaths by about 260%. South Asia had about 33,100 deaths. India, Indonesia and Brazil together accounted for about 78% of healthy years of life lost. For India, the model estimates 187.6 cases and 2.1 deaths per 100,000 people. That is far above the reported NCVBDC counts (for example 289,000 cases and 485 deaths in 2023), but the two use different methods. The chance of meeting the WHO 2030 dengue death target is put at only 6%. In practice: expect year-round severe dengue, and spot warning signs and plasma leakage early.",
+      "url": "https://doi.org/10.1016/S1473-3099(26)00528-1",
+      "moduleId": "tropical-monsoon-fevers"
+    },
+    {
       "id": "2026-12-02-fda-arrow-guidewires-picc-class1",
       "date": "2026-11-30",
       "tag": "Drug safety",
