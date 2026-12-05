@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-07",
+      "title": "Daily Quiz: 7 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-07-1",
+          "stem": "A woman at 36 weeks with pre-eclampsia has a BP of 168/112 mmHg on two readings 15 minutes apart. What is the right management?",
+          "options": [
+            "Recheck BP in 4 hours",
+            "Give IV furosemide",
+            "Start a first-line antihypertensive (IV labetalol, IV hydralazine or oral immediate-release nifedipine), aiming to treat within 30–60 minutes",
+            "Give sublingual captopril"
+          ],
+          "answerIndex": 2,
+          "explanation": "ACOG: acute-onset severe hypertension (≥160 systolic or ≥110 diastolic, lasting 15 minutes or more) is an emergency. Treat with IV labetalol, IV hydralazine or immediate-release oral nifedipine, ideally within 30–60 minutes, to prevent stroke. Give magnesium sulphate for seizure prophylaxis as well.",
+          "reference": {
+            "label": "American College of Obstetricians and Gynecologists. Gestational hypertension and preeclampsia: ACOG Practice Bulletin No. 222. Obstet Gynecol 2020;135:e237-e260",
+            "url": "https://doi.org/10.1097/AOG.0000000000003891"
+          },
+          "moduleId": "obstetric-critical-care"
+        },
+        {
+          "id": "2026-12-07-2",
+          "stem": "A 20 kg child is in pulseless electrical activity (PEA) arrest. IV access is in place. What is the correct adrenaline dose?",
+          "options": [
+            "0.2 mg IV (0.01 mg/kg), that is 2 mL of 0.1 mg/mL (1:10,000), repeated every 3–5 minutes",
+            "1 mg IV, the adult dose",
+            "2 mg IV (0.1 mg/kg)",
+            "0.2 mg of 1 mg/mL (1:1,000) intramuscularly"
+          ],
+          "answerIndex": 0,
+          "explanation": "AHA 2020 PALS: adrenaline 0.01 mg/kg IV/IO (0.1 mL/kg of 0.1 mg/mL), up to 1 mg per dose, every 3–5 minutes. In non-shockable rhythms, give it as early as possible. IM 1:1,000 is the anaphylaxis route, not the cardiac arrest route.",
+          "reference": {
+            "label": "Topjian AA, Raymond TT, Atkins D, et al. Part 4: Pediatric basic and advanced life support: 2020 American Heart Association guidelines for cardiopulmonary resuscitation and emergency cardiovascular care. Circulation 2020;142(16 Suppl 2):S469-S523",
+            "url": "https://doi.org/10.1161/CIR.0000000000000901"
+          },
+          "moduleId": "paediatric-emergencies-essentials"
+        },
+        {
+          "id": "2026-12-07-3",
+          "stem": "A ventilated patient has been on a high-dose propofol infusion (about 5 mg/kg/h) for 3 days. He now has unexplained metabolic acidosis, a rising CK, hyperkalaemia, high triglycerides and new bradyarrhythmias. What is the most important step?",
+          "options": [
+            "Increase the propofol to deepen sedation",
+            "Give IV sodium bicarbonate and carry on as before",
+            "Add a second lipid infusion",
+            "Stop propofol straight away, switch to another sedative and give supportive care"
+          ],
+          "answerIndex": 3,
+          "explanation": "This is propofol infusion syndrome. The risk is higher with doses above about 4 mg/kg/h for more than 48 hours, especially with catecholamines or steroids. Stop propofol at once and support the organs; haemodialysis or ECMO may be needed. Check triglycerides and CK during long propofol infusions.",
+          "reference": {
+            "label": "Kam PCA, Cardone D. Propofol infusion syndrome. Anaesthesia 2007;62:690-701",
+            "url": "https://doi.org/10.1111/j.1365-2044.2007.05055.x"
+          },
+          "moduleId": "icu-pharmacology-drug-infusions"
+        },
+        {
+          "id": "2026-12-07-4",
+          "stem": "A woman with metastatic breast cancer is confused and dehydrated. Her corrected calcium is 15 mg/dL (3.75 mmol/L). What is the best initial treatment?",
+          "options": [
+            "IV furosemide straight away to make her pass calcium",
+            "IV isotonic saline to rehydrate, then an IV bisphosphonate (e.g. zoledronic acid) or denosumab, with calcitonin as a short-term bridge if severe",
+            "Oral calcium restriction alone",
+            "Calcium gluconate IV"
+          ],
+          "answerIndex": 1,
+          "explanation": "Severe hypercalcaemia of malignancy causes volume depletion, so rehydrate first with IV saline. The 2022 Endocrine Society guideline then recommends IV bisphosphonate (zoledronic acid preferred) or denosumab; calcitonin acts within hours but wears off in 48 h. Loop diuretics aren't routine; use them only for fluid overload.",
+          "reference": {
+            "label": "El-Hajj Fuleihan G, Clines GA, Hu MI, et al. Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2023;108:507-528",
+            "url": "https://doi.org/10.1210/clinem/dgac621"
+          },
+          "moduleId": "fluids-electrolytes"
+        },
+        {
+          "id": "2026-12-07-5",
+          "stem": "Which of these is an essential practice to prevent ventilator-associated pneumonia, according to the SHEA/IDSA/APIC 2022 update?",
+          "options": [
+            "Elevate the head of the bed to 30–45°",
+            "Change the ventilator circuit routinely every 48 hours",
+            "Give stress ulcer prophylaxis to every ventilated patient to prevent VAP",
+            "Give routine probiotics"
+          ],
+          "answerIndex": 0,
+          "explanation": "SHEA 2022 lists head-of-bed elevation to 30–45° as an essential practice, along with avoiding intubation where possible, minimising sedation, daily awakening and breathing trials, and early mobility. Change circuits only when visibly soiled or malfunctioning. Stress ulcer prophylaxis and probiotics are not recommended for VAP prevention.",
+          "reference": {
+            "label": "Klompas M, Branson R, Cawcutt K, et al. Strategies to prevent ventilator-associated pneumonia, ventilator-associated events, and nonventilator hospital-acquired pneumonia in acute-care hospitals: 2022 update. Infect Control Hosp Epidemiol 2022;43:687-713",
+            "url": "https://doi.org/10.1017/ice.2022.88"
+          },
+          "moduleId": "icu-care-bundles-infection-prevention"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Daily Quiz: 6 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-06-1",
+          "stem": "In the APROCCHSS trial in septic shock, which corticosteroid regimen lowered 90-day all-cause mortality compared with placebo?",
+          "options": [
+            "Dexamethasone 6 mg IV daily for 10 days",
+            "Hydrocortisone 50 mg IV every 6 hours plus fludrocortisone 50 µg enterally once daily, for 7 days",
+            "Methylprednisolone 1 g IV daily for 3 days",
+            "Hydrocortisone 100 mg IV as a single dose"
+          ],
+          "answerIndex": 1,
+          "explanation": "APROCCHSS (1,241 patients) gave hydrocortisone 50 mg IV 6-hourly plus fludrocortisone 50 µg once daily via the gut for 7 days. 90-day mortality was 43.0% vs 49.1% with placebo. Steroids are for shock that needs ongoing vasopressors, not for sepsis without shock.",
+          "reference": {
+            "label": "Annane D, Renault A, Brun-Buisson C, et al. Hydrocortisone plus fludrocortisone for adults with septic shock. N Engl J Med 2018;378:809-818",
+            "url": "https://doi.org/10.1056/NEJMoa1705716"
+          },
+          "moduleId": "sepsis-septic-shock"
+        },
+        {
+          "id": "2026-12-06-2",
+          "stem": "A 30-year-old has a regular narrow-complex tachycardia at 190/min. BP is 118/76 and he is alert, with no chest pain. What should you try first?",
+          "options": [
+            "Adenosine 18 mg IV as the first dose",
+            "IV verapamil 5 mg",
+            "Synchronised DC cardioversion",
+            "A modified Valsalva: strain for 15 s while semi-recumbent, then lie flat straight away with legs raised to 45° for 15 s"
+          ],
+          "answerIndex": 3,
+          "explanation": "In the REVERT trial (433 patients with SVT), the modified Valsalva restored sinus rhythm in 43% vs 17% with the standard Valsalva, and fewer patients needed adenosine. Try it first in stable SVT; give adenosine (6 mg, then 12 mg) if it fails. Cardioversion is for unstable patients.",
+          "reference": {
+            "label": "Appelboam A, Reuben A, Mann C, et al. Postural modification to the standard Valsalva manoeuvre for emergency treatment of supraventricular tachycardias (REVERT): a randomised controlled trial. Lancet 2015;386:1747-1753",
+            "url": "https://doi.org/10.1016/S0140-6736(15)61485-4"
+          },
+          "moduleId": "cardiac-emergencies-arrhythmias"
+        },
+        {
+          "id": "2026-12-06-3",
+          "stem": "A patient with acute ischaemic stroke is eligible for IV thrombolysis, but his BP is 200/115 mmHg. What do the AHA/ASA guidelines say?",
+          "options": [
+            "Lower BP to below 185/110 before thrombolysis, then keep it below 180/105 for at least 24 hours",
+            "Give thrombolysis now; BP doesn't matter",
+            "Lower BP to below 120/80 before thrombolysis",
+            "He can never have thrombolysis, because BP was above 185/110 at presentation"
+          ],
+          "answerIndex": 0,
+          "explanation": "AHA/ASA 2019: BP must be brought below 185/110 mmHg (for example with IV labetalol or nicardipine) before alteplase, and kept below 180/105 mmHg for at least 24 hours afterwards, because higher BP raises the risk of haemorrhage. A high initial BP that comes down is not a contraindication.",
+          "reference": {
+            "label": "Powers WJ, Rabinstein AA, Ackerson T, et al. Guidelines for the early management of patients with acute ischemic stroke: 2019 update to the 2018 guidelines. Stroke 2019;50:e344-e418",
+            "url": "https://doi.org/10.1161/STR.0000000000000211"
+          },
+          "moduleId": "neuro-emergencies"
+        },
+        {
+          "id": "2026-12-06-4",
+          "stem": "A ventilated patient with ventilator-associated pneumonia is improving on culture-directed antibiotics. What total course length do the IDSA/ATS guidelines recommend?",
+          "options": [
+            "3 days",
+            "14 days",
+            "7 days",
+            "21 days"
+          ],
+          "answerIndex": 2,
+          "explanation": "IDSA/ATS 2016 recommends 7 days of antibiotics for VAP rather than longer courses. Short courses had similar outcomes and less antibiotic exposure and resistance. Go longer only if the patient is clinically slow to improve or has a complication.",
+          "reference": {
+            "label": "Kalil AC, Metersky ML, Klompas M, et al. Management of adults with hospital-acquired and ventilator-associated pneumonia: 2016 clinical practice guidelines by the IDSA and the ATS. Clin Infect Dis 2016;63:e61-e111",
+            "url": "https://doi.org/10.1093/cid/ciw353"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-06-5",
+          "stem": "On a post-intubation chest X-ray with the head in neutral, the tip of the endotracheal tube is 1 cm above the carina. What should you do?",
+          "options": [
+            "Leave it; that is the ideal position",
+            "Pull it back so the tip sits about 5 cm (range 3–7 cm) above the carina",
+            "Advance it 2 cm",
+            "Replace the tube with a smaller size"
+          ],
+          "answerIndex": 1,
+          "explanation": "With the head neutral, the ideal ETT tip position is about 5 ± 2 cm above the carina. A tip 1 cm above the carina is too low: neck flexion moves the tip down by about 2 cm, which risks right main bronchus intubation. Pull it back a few cm and check that air entry is equal on both sides.",
+          "reference": {
+            "label": "Goodman LR, Conrardy PA, Laing F, Singer MM. Radiographic evaluation of endotracheal tube position. AJR Am J Roentgenol 1976;127:433-434",
+            "url": "https://doi.org/10.2214/ajr.127.3.433"
+          },
+          "moduleId": "bedside-interpretation-ecg-cxr-ct-labs"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "title": "Daily Quiz: 5 December 2026",
       "questions": [

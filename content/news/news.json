@@ -2,6 +2,26 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-05-odisha-balasore-methanol",
+      "date": "2026-12-04",
+      "tag": "India",
+      "source": "The Times of India (4 Dec 2026)",
+      "title": "Odisha: suspected methanol hooch tragedy in Balasore, with 28 dead and more than 15 critical",
+      "summary": "Illicit liquor drunk in Balasore district's Simulia block on the night of 2 Dec had killed 28 people by Friday 4 Dec, with more than 15 still critical. Some outlets report a higher toll. About 65 people fell ill and were treated at SCB Medical College, Cuttack, and Bhadrak district hospital. The ICU in-charge at SCB said patients had blurred vision, breathlessness, severe acidosis and liver and kidney involvement, all consistent with methanol poisoning. Forensic results are awaited. At the bedside, after a cluster of illness from illicit liquor, check an ABG and the anion and osmolar gaps early, and start fomepizole (or ethanol). Arrange early haemodialysis for severe acidosis or any visual signs.",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/balasore-hooch-tragedy-toll-climbs-to-28-methanol-poisoning-suspected/articleshow/136459087.cms",
+      "moduleId": "poisoning-approach-drug-overdoses"
+    },
+    {
+      "id": "2026-12-05-who-arbovirus-don",
+      "date": "2026-12-03",
+      "tag": "Review",
+      "source": "WHO Disease Outbreak News (3 Dec 2026)",
+      "title": "WHO: global risk from dengue, chikungunya and Zika is moderate, and El Niño may push it up",
+      "summary": "WHO's 3 Dec global update rates the risk from dengue, chikungunya and Zika as moderate overall, and moderate to high where outbreaks are active. It warns that the current El Niño may boost mosquito breeding. From 1 Jan to 30 Sep 2026, about 2.5 million dengue cases (10,884 severe, 1,503 deaths) were reported worldwide, which is below the big 2024 and 2025 epidemics. There were also 327,086 chikungunya cases (98 deaths) from 38 countries and territories. Several countries have more than one of these viruses circulating at once. They look alike clinically (fever, headache, rash, myalgia, joint pain), and dengue and Zika serology cross-react. In practice: in a febrile patient in India, don't assume it is only one arbovirus. Send the tests you have, and keep watching for dengue warning signs and plasma leakage.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "moduleId": "tropical-monsoon-fevers"
+    },
+    {
       "id": "2026-12-04-fda-butterflybvm-class1",
       "date": "2026-12-03",
       "tag": "Drug safety",
