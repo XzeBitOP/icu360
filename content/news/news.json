@@ -3,13 +3,23 @@
   "items": [
     {
       "id": "2026-12-05-odisha-balasore-methanol",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "tag": "India",
-      "source": "The Times of India (4 Dec 2026)",
-      "title": "Odisha: suspected methanol hooch tragedy in Balasore, with 28 dead and more than 15 critical",
-      "summary": "Illicit liquor drunk in Balasore district's Simulia block on the night of 2 Dec had killed 28 people by Friday 4 Dec, with more than 15 still critical. Some outlets report a higher toll. About 65 people fell ill and were treated at SCB Medical College, Cuttack, and Bhadrak district hospital. The ICU in-charge at SCB said patients had blurred vision, breathlessness, severe acidosis and liver and kidney involvement, all consistent with methanol poisoning. Forensic results are awaited. At the bedside, after a cluster of illness from illicit liquor, check an ABG and the anion and osmolar gaps early, and start fomepizole (or ethanol). Arrange early haemodialysis for severe acidosis or any visual signs.",
-      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/balasore-hooch-tragedy-toll-climbs-to-28-methanol-poisoning-suspected/articleshow/136459087.cms",
+      "source": "The Hindu (5 Dec 2026); The Times of India (5 Dec 2026)",
+      "title": "Odisha hooch tragedy: 34 to 37 dead, 96 in hospital and 17 on dialysis; fomepizole brought in from outside the state",
+      "summary": "Illicit liquor drunk in Balasore district's Simulia block on the night of 2 Dec had killed 34 to 37 people by Saturday 5 Dec (figures differ between outlets). The Hindu reports 96 still in hospital (54 at SCB Medical College, Cuttack, and 42 in Bhadrak), 17 of them on dialysis and some in the ICU. Methanol is suspected and forensic results are awaited. SCB's ICU has started fomepizole, which the state had to procure from outside Odisha because it was not available locally. At the bedside, after a cluster of illness from illicit liquor, check an ABG and the anion and osmolar gaps early, start fomepizole (or ethanol if fomepizole is not available), and arrange early haemodialysis for severe acidosis or any visual signs. Find out in advance where your hospital would get fomepizole.",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece",
       "moduleId": "poisoning-approach-drug-overdoses"
+    },
+    {
+      "id": "2026-12-06-nature-us-candidiasis-failure",
+      "date": "2026-12-04",
+      "tag": "Trial",
+      "source": "Clinical Infectious Diseases (NATURE-US, online 4 Dec 2026)",
+      "title": "When antifungals fail in invasive candidiasis, resistance is usually not the reason (NATURE-US)",
+      "summary": "This US observational cohort (five centres, 1,627 patients with culture-proven invasive candidiasis, two-thirds candidaemia) found antifungal therapy failure in 6.9% (112 patients, all refractory disease). Of those, 77.7% were in the ICU, 30-day mortality was 30.4% and only about half had a complete or partial response by the end of treatment. The commonest species were C. glabrata, C. albicans and C. parapsilosis, and micafungin was the main drug used. The authors conclude that failure was not mainly driven by antifungal resistance. In practice: if a patient with candidaemia is not getting better, don't just switch the antifungal. Repeat blood cultures, remove or change central lines, and look hard for an undrained source (abscess, collection, endocarditis, endophthalmitis).",
+      "url": "https://doi.org/10.1093/cid/ciag769",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
     },
     {
       "id": "2026-12-05-who-arbovirus-don",
