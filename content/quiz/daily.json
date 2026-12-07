@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-09",
+      "title": "Daily Quiz: 9 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-09-1",
+          "stem": "A ventilated septic patient has severe AKI (creatinine tripled, oliguric) but no refractory hyperkalaemia, acidosis or fluid overload. Based on STARRT-AKI, what is the best approach to starting renal replacement therapy?",
+          "options": [
+            "Start RRT within 12 hours, because early RRT lowers mortality",
+            "Start RRT only once creatinine reaches 10 mg/dL",
+            "Watch closely and start RRT when a conventional indication develops or the AKI persists, rather than starting it pre-emptively",
+            "Never start RRT in septic shock"
+          ],
+          "answerIndex": 2,
+          "explanation": "STARRT-AKI (3,019 patients): accelerated RRT (within 12 h) vs standard (wait for an indication or persistent AKI > 72 h) gave the same 90-day mortality (43.9% vs 43.7%). The accelerated group had more RRT dependence among survivors (10.4% vs 6.0%) and more adverse events; 38% of the standard group never needed RRT.",
+          "reference": {
+            "label": "STARRT-AKI Investigators. Timing of initiation of renal-replacement therapy in acute kidney injury. N Engl J Med 2020;383:240-251",
+            "url": "https://doi.org/10.1056/NEJMoa2000741"
+          },
+          "moduleId": "renal-replacement-therapy"
+        },
+        {
+          "id": "2026-12-09-2",
+          "stem": "An ICU patient has a first, non-fulminant episode of Clostridioides difficile infection. Which treatment does the 2021 IDSA/SHEA focused update prefer?",
+          "options": [
+            "Oral fidaxomicin 200 mg twice daily for 10 days (oral vancomycin 125 mg four times daily is an acceptable alternative)",
+            "IV vancomycin",
+            "Oral metronidazole as first choice for all episodes",
+            "Probiotics alone"
+          ],
+          "answerIndex": 0,
+          "explanation": "The 2021 IDSA/SHEA update prefers fidaxomicin over standard vancomycin for an initial episode, because it lowers recurrence; oral vancomycin remains acceptable. Metronidazole is only for non-severe disease when neither is available. IV vancomycin does not reach the colon. Stop unnecessary antibiotics and PPIs where possible.",
+          "reference": {
+            "label": "Johnson S, Lavergne V, Skinner AM, et al. Clinical practice guideline by the IDSA and SHEA: 2021 focused update guidelines on management of Clostridioides difficile infection in adults. Clin Infect Dis 2021;73:e1029-e1044",
+            "url": "https://doi.org/10.1093/cid/ciab549"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-09-3",
+          "stem": "A 2-year-old has a barking cough, stridor at rest and chest recession, but is alert with SpO₂ 95%. What is the best initial treatment?",
+          "options": [
+            "Immediate intubation",
+            "IV antibiotics and observation",
+            "Salbutamol nebuliser only",
+            "A single dose of dexamethasone (0.15–0.6 mg/kg) plus nebulised adrenaline for the stridor at rest"
+          ],
+          "answerIndex": 3,
+          "explanation": "This is moderate–severe croup. In the 2018 Cochrane review, glucocorticoids (dexamethasone most studied) improved symptoms within hours and cut return visits, admissions and length of stay. Nebulised adrenaline gives fast but short-lived relief, so observe for a few hours after it. Keep the child calm; avoid distressing procedures.",
+          "reference": {
+            "label": "Gates A, Gates M, Vandermeer B, et al. Glucocorticoids for croup in children. Cochrane Database Syst Rev 2018;8:CD001955",
+            "url": "https://doi.org/10.1002/14651858.CD001955.pub4"
+          },
+          "moduleId": "paediatric-emergencies-essentials"
+        },
+        {
+          "id": "2026-12-09-4",
+          "stem": "You need to insert an intercostal chest drain for a pneumothorax in an adult. Where does the BTS recommend inserting it?",
+          "options": [
+            "2nd intercostal space, mid-clavicular line, just below the rib",
+            "In the 'safe triangle' (anterior border of latissimus dorsi, lateral border of pectoralis major, line at nipple level, apex below the axilla), just above the upper border of the rib below",
+            "Posteriorly, at the 8th intercostal space near the spine",
+            "Anywhere the chest wall is thinnest"
+          ],
+          "answerIndex": 1,
+          "explanation": "BTS: insert in the safe triangle, bordered by latissimus dorsi, pectoralis major, a line at the nipple level and an apex below the axilla. This avoids the internal mammary artery and abdominal organs. Go over the top of the rib below, because the neurovascular bundle runs under each rib. Image-guide drains for fluid.",
+          "reference": {
+            "label": "Havelock T, Teoh R, Laws D, Gleeson F; BTS Pleural Disease Guideline Group. Pleural procedures and thoracic ultrasound: British Thoracic Society pleural disease guideline 2010. Thorax 2010;65(Suppl 2):ii61-ii76",
+            "url": "https://doi.org/10.1136/thx.2010.137026"
+          },
+          "moduleId": "procedures"
+        },
+        {
+          "id": "2026-12-09-5",
+          "stem": "A man rescued from a house fire has a headache and is confused. His pulse oximeter reads SpO₂ 99% on room air. What is the correct next step?",
+          "options": [
+            "Reassure him; SpO₂ 99% rules out significant hypoxia",
+            "Give oxygen only if SpO₂ falls below 94%",
+            "Measure carboxyhaemoglobin by co-oximetry (blood gas) and give 100% oxygen by non-rebreather mask straight away",
+            "Wait for a chest X-ray before giving oxygen"
+          ],
+          "answerIndex": 2,
+          "explanation": "Standard pulse oximeters read carboxyhaemoglobin as oxyhaemoglobin, so SpO₂ looks falsely normal in CO poisoning. Check COHb on a co-oximeter and give 100% oxygen at once (it greatly shortens the COHb half-life). Consider hyperbaric oxygen in severe cases if available, and think of cyanide in smoke inhalation.",
+          "reference": {
+            "label": "Hampson NB, Piantadosi CA, Thom SR, Weaver LK. Practice recommendations in the diagnosis, management, and prevention of carbon monoxide poisoning. Am J Respir Crit Care Med 2012;186:1095-1101",
+            "url": "https://doi.org/10.1164/rccm.201207-1284CI"
+          },
+          "moduleId": "poisoning-approach-drug-overdoses"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Daily Quiz: 8 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-08-1",
+          "stem": "A man with pneumonia has been on high-flow nasal cannula for 12 hours. He is on FiO₂ 0.8 with SpO₂ 88% and a respiratory rate of 36/min. What is his ROX index and what does it mean?",
+          "options": [
+            "About 11; he is doing well on HFNC",
+            "About 3.1; below 3.85 at 12 hours, so he is at high risk of HFNC failure and should be reassessed for timely intubation",
+            "About 3.1; any ROX above 3 predicts HFNC success",
+            "ROX can't be used once a patient is on HFNC"
+          ],
+          "answerIndex": 1,
+          "explanation": "ROX = (SpO₂/FiO₂) ÷ respiratory rate = (88/0.8) ÷ 36 ≈ 3.1. In Roca's validation cohort, ROX ≥ 4.88 predicted HFNC success, while ROX < 2.85, < 3.47 and < 3.85 at 2, 6 and 12 hours predicted failure. Its main use is to avoid delaying intubation.",
+          "reference": {
+            "label": "Roca O, Caralt B, Messika J, et al. An index combining respiratory rate and oxygenation to predict outcome of nasal high-flow therapy. Am J Respir Crit Care Med 2019;199:1368-1376",
+            "url": "https://doi.org/10.1164/rccm.201803-0589OC"
+          },
+          "moduleId": "oxygen-hfnc-niv"
+        },
+        {
+          "id": "2026-12-08-2",
+          "stem": "After an emergency laparotomy and massive fluid resuscitation, a patient has a tense abdomen, falling urine output and rising airway pressures. Bladder pressure, measured correctly, is 24 mmHg. What is the diagnosis by WSACS definitions?",
+          "options": [
+            "Normal intra-abdominal pressure for a post-operative patient",
+            "Grade I intra-abdominal hypertension only",
+            "Raised pressure is irrelevant without a CT scan",
+            "Abdominal compartment syndrome: sustained IAP above 20 mmHg with new organ dysfunction"
+          ],
+          "answerIndex": 3,
+          "explanation": "WSACS 2013: intra-abdominal hypertension is a sustained IAP ≥ 12 mmHg, and abdominal compartment syndrome is a sustained IAP > 20 mmHg with new organ dysfunction. Measure via the bladder with no more than 25 mL saline, supine, at end-expiration, zeroed at the mid-axillary line. Treat promptly (drain, decompress the gut, review fluids, sedation); surgical decompression if it doesn't settle.",
+          "reference": {
+            "label": "Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206",
+            "url": "https://doi.org/10.1007/s00134-013-2906-z"
+          },
+          "moduleId": "gi-bleeding-abdominal-emergencies"
+        },
+        {
+          "id": "2026-12-08-3",
+          "stem": "An adult arrives with fever, neck stiffness and confusion, and you suspect bacterial meningitis. When should adjunctive dexamethasone be given?",
+          "options": [
+            "15–20 minutes before, or together with, the first dose of antibiotic",
+            "Only after the CSF culture confirms pneumococcus",
+            "24 hours after antibiotics, once the patient is stable",
+            "Never; steroids worsen bacterial meningitis"
+          ],
+          "answerIndex": 0,
+          "explanation": "In de Gans' trial (301 adults), dexamethasone 10 mg IV given before or with the first antibiotic dose, then 6-hourly for 4 days, reduced unfavourable outcome (RR 0.59) and death (RR 0.48). The benefit was largest in pneumococcal meningitis (unfavourable outcome 26% vs 52%). Never delay antibiotics for a CT or LP.",
+          "reference": {
+            "label": "de Gans J, van de Beek D. Dexamethasone in adults with bacterial meningitis. N Engl J Med 2002;347:1549-1556",
+            "url": "https://doi.org/10.1056/NEJMoa021334"
+          },
+          "moduleId": "neuro-emergencies"
+        },
+        {
+          "id": "2026-12-08-4",
+          "stem": "In the PROPPR trial of severely injured patients needing massive transfusion, what did a 1:1:1 plasma:platelet:red cell ratio achieve compared with 1:1:2?",
+          "options": [
+            "Lower 30-day all-cause mortality",
+            "More ARDS and multi-organ failure",
+            "More patients achieved haemostasis and fewer died from exsanguination in the first 24 hours, but 24-hour and 30-day mortality were not significantly different",
+            "Less plasma and platelet use"
+          ],
+          "answerIndex": 2,
+          "explanation": "PROPPR (680 patients): 24-hour mortality 12.7% vs 17.0% and 30-day mortality 22.4% vs 26.1% were not significantly different. But exsanguination deaths at 24 hours fell (9.2% vs 14.6%) and haemostasis was achieved more often (86% vs 78%), with no rise in complications. This underpins balanced ratios in damage-control resuscitation.",
+          "reference": {
+            "label": "Holcomb JB, Tilley BC, Baraniuk S, et al. Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio and mortality in patients with severe trauma: the PROPPR randomized clinical trial. JAMA 2015;313:471-482",
+            "url": "https://doi.org/10.1001/jama.2015.12"
+          },
+          "moduleId": "trauma-burns-environmental"
+        },
+        {
+          "id": "2026-12-08-5",
+          "stem": "A man is drowsy after drinking illicit liquor. Na⁺ 140 mmol/L, glucose 90 mg/dL, BUN 14 mg/dL, and measured serum osmolality 340 mOsm/kg. What is the osmolal gap and what does it suggest?",
+          "options": [
+            "About 0; toxic alcohol is ruled out",
+            "About 50 mOsm/kg; a raised gap that points to a toxic alcohol such as methanol, so check ABG and anion gap and start fomepizole",
+            "About 50 mOsm/kg; this is normal after alcohol",
+            "The osmolal gap can only be calculated if the anion gap is also high"
+          ],
+          "answerIndex": 1,
+          "explanation": "Calculated osmolality = 2 × Na + glucose/18 + BUN/2.8 = 280 + 5 + 5 = 290, so the gap is 340 − 290 = 50 (normal is about 10 or less). A high gap early, with the anion gap rising later as methanol is metabolised, is typical of toxic alcohols. A normal gap does not fully exclude them.",
+          "reference": {
+            "label": "Kraut JA, Kurtz I. Toxic alcohol ingestions: clinical features, diagnosis, and management. Clin J Am Soc Nephrol 2008;3:208-225",
+            "url": "https://doi.org/10.2215/CJN.03220807"
+          },
+          "moduleId": "acid-base-abg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "title": "Daily Quiz: 7 December 2026",
       "questions": [

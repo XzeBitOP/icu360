@@ -3,13 +3,33 @@
   "items": [
     {
       "id": "2026-12-05-odisha-balasore-methanol",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "tag": "India",
-      "source": "The Hindu (5 Dec 2026); The Times of India (5 Dec 2026)",
-      "title": "Odisha hooch tragedy: 34 to 37 dead, 96 in hospital and 17 on dialysis; fomepizole brought in from outside the state",
-      "summary": "Illicit liquor drunk in Balasore district's Simulia block on the night of 2 Dec had killed 34 to 37 people by Saturday 5 Dec (figures differ between outlets). The Hindu reports 96 still in hospital (54 at SCB Medical College, Cuttack, and 42 in Bhadrak), 17 of them on dialysis and some in the ICU. Methanol is suspected and forensic results are awaited. SCB's ICU has started fomepizole, which the state had to procure from outside Odisha because it was not available locally. At the bedside, after a cluster of illness from illicit liquor, check an ABG and the anion and osmolar gaps early, start fomepizole (or ethanol if fomepizole is not available), and arrange early haemodialysis for severe acidosis or any visual signs. Find out in advance where your hospital would get fomepizole.",
-      "url": "https://www.thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece",
+      "source": "The Hindu (6 Dec 2026); The New Indian Express (6 Dec 2026)",
+      "title": "Odisha hooch tragedy: toll reaches 41, with 146 still in hospital and about 36 in the SCB Cuttack ICU",
+      "summary": "By Sunday 6 Dec, police put the Simulia (Balasore) illicit liquor toll at 41; the state's official figure was 35, because it counts only deaths with a completed post-mortem. About 350 people were admitted in all, and 146 were still in hospital: 84 at Bhadrak district hospital, 61 at SCB Medical College, Cuttack, and 1 at AIIMS Bhubaneswar. The New Indian Express reports that about 36 of the 61 SCB patients are in the ICU, that new referrals are still arriving, and that some critically ill patients have stabilised on fomepizole flown in from Mumbai. Methanol is suspected, but the forensic report on the liquor is still awaited. Bedside lesson: in a cluster like this, late presenters keep coming for days. Check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none) and arrange early haemodialysis for severe acidosis or visual symptoms.",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-increases-as-more-die-during-treatment/article71783373.ece",
       "moduleId": "poisoning-approach-drug-overdoses"
+    },
+    {
+      "id": "2026-12-07-clovers-mediation",
+      "date": "2026-12-06",
+      "tag": "Trial",
+      "source": "Critical Care (CLOVERS secondary analysis, 6 Dec 2026)",
+      "title": "CLOVERS re-analysed: no hidden subgroup benefits from restrictive or liberal fluids in sepsis",
+      "summary": "This secondary analysis of the CLOVERS trial (1,540 adults with sepsis-induced hypotension) looked for patients who did better with restrictive (vasopressor-first) or liberal fluid resuscitation. No subgroup or patient-level difference in effect was found. Mediation modelling suggested two small opposing pathways: a faster early fall in creatinine with liberal fluids (a small but significant indirect benefit) and more escalation of respiratory support (a harmful signal that was not significant). The authors stress the findings are associational. In practice: neither strategy is better for any identifiable group, so give fluids by repeated reassessment of perfusion and fluid tolerance, watching both the kidneys and the lungs.",
+      "url": "https://ccforum.biomedcentral.com/articles/10.1186/s13054-026-06498-5",
+      "moduleId": "sepsis-septic-shock"
+    },
+    {
+      "id": "2026-12-07-chest-trauma-postextubation",
+      "date": "2026-12-04",
+      "tag": "Trial",
+      "source": "Chest (online 4 Dec 2026)",
+      "title": "Trauma ICU: HFNC or CPAP after extubation didn't cut reintubation compared with standard oxygen",
+      "summary": "In this single-centre pragmatic trial from Hamad General Hospital, Doha, 453 ventilated trauma patients who passed a spontaneous breathing trial were randomised to facemask oxygen, CPAP or high-flow nasal cannula (HFNC) straight after extubation. Reintubation within 72 hours was 6.7% with oxygen, 6.5% with CPAP and 9.9% with HFNC (P=0.46). Results were similar in the 255 patients with traumatic brain injury. The trial was small with few events, so real benefit or harm can't be excluded. In practice: for a lower-risk trauma patient who passes the SBT, routine HFNC or CPAP after extubation is not proven to help. Keep it for high-risk patients and watch closely for early failure.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139269/",
+      "moduleId": "oxygen-hfnc-niv"
     },
     {
       "id": "2026-12-06-nature-us-candidiasis-failure",
