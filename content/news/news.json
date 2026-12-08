@@ -2,13 +2,33 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
-      "id": "2026-12-05-odisha-balasore-methanol",
-      "date": "2026-12-06",
+      "id": "2026-12-08-telangana-nipah",
+      "date": "2026-12-07",
       "tag": "India",
-      "source": "The Hindu (6 Dec 2026); The New Indian Express (6 Dec 2026)",
-      "title": "Odisha hooch tragedy: toll reaches 41, with 146 still in hospital and about 36 in the SCB Cuttack ICU",
-      "summary": "By Sunday 6 Dec, police put the Simulia (Balasore) illicit liquor toll at 41; the state's official figure was 35, because it counts only deaths with a completed post-mortem. About 350 people were admitted in all, and 146 were still in hospital: 84 at Bhadrak district hospital, 61 at SCB Medical College, Cuttack, and 1 at AIIMS Bhubaneswar. The New Indian Express reports that about 36 of the 61 SCB patients are in the ICU, that new referrals are still arriving, and that some critically ill patients have stabilised on fomepizole flown in from Mumbai. Methanol is suspected, but the forensic report on the liquor is still awaited. Bedside lesson: in a cluster like this, late presenters keep coming for days. Check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none) and arrange early haemodialysis for severe acidosis or visual symptoms.",
-      "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-increases-as-more-die-during-treatment/article71783373.ece",
+      "source": "The Hindu (7 Dec 2026); The New Indian Express (7 Dec 2026)",
+      "title": "Nipah confirmed in Telangana's Jagtial district, linked to palm toddy; Centre sends outbreak team",
+      "summary": "On Monday 7 Dec the Telangana government said a few people in Jagtial district who had drunk palm toddy tested positive for Nipah virus. The Union Health Ministry says the first cases were confirmed on 2 Dec. The New Indian Express reports two confirmed patients under treatment, neither needing oxygen or a ventilator, and about 350 contacts (family members and healthcare workers) being checked twice a day. Reports differ on whether recent deaths in Jagtial and Karimnagar were due to Nipah, and official word is awaited. The Centre has sent a National Joint Outbreak Response Team and placed an ICMR-NIV mobile BSL-3 lab near Hyderabad. Testing has also started at Gandhi Hospital, and toddy tapping and sale are banned in the area. Until now, human Nipah cases had been confirmed only in Kerala and West Bengal. Bedside lesson: in fever with encephalitis (confusion, seizures, coma) or severe pneumonia in anyone from these districts, or anyone who drank raw palm sap or toddy, ask about exposure. Isolate the patient in a single room with standard, contact and droplet precautions (an N95 for aerosol-generating procedures), and inform the district surveillance officer before sending samples.",
+      "url": "https://www.thehindu.com/todays-paper/tp-national/tp-telangana/centre-mobilises-national-response-as-nipah-cases-reported-in-telangana/article71787002.ece",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-08-cardiosave-iabp-d03-class1",
+      "date": "2026-12-07",
+      "tag": "Drug safety",
+      "source": "US FDA Class I correction (posted 7 Dec 2026); Australia TGA recall record",
+      "title": "Class I alert: Cardiosave balloon pumps on software D.03 may stop counterpulsation after an autofill",
+      "summary": "The FDA has posted a Class I correction, its most serious category, for Datascope/Getinge Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps running software D.03, a version distributed outside the US. During an autofill cycle the software slows the compressor, so the pump may raise an Autofill Failure alarm and fail to start or resume therapy. Autofill runs every 2 hours and also after power-up, after the catheter is disconnected and reconnected, and after a gas-gain alarm. No complaints had been received as of 14 Oct. The pumps can still be used in hospital, but keep an alternative IABP console available. Do not use an affected Cardiosave for interhospital transport until the software fix is installed. If an Autofill Failure alarm appears, check the IAB tubing for blood (possible balloon perforation) and follow the instructions for use. If therapy can't be resumed, switch to another console and take the pump out of service. Australia's TGA lists the same Class I action. If your unit has Cardiosave pumps, ask biomedical engineering which software version they run.",
+      "url": "https://apps.tga.gov.au/Prod/DRAC/arn-detail.aspx?k=RC-2026-RN-00827-1",
+      "moduleId": "ecmo-mechanical-circulatory-support"
+    },
+    {
+      "id": "2026-12-05-odisha-balasore-methanol",
+      "date": "2026-12-07",
+      "tag": "India",
+      "source": "The Hindu (PTI, 7 Dec 2026); SCB Medical College official death list (7 Dec 2026)",
+      "title": "Odisha hooch tragedy: toll reaches 42, with 76 patients still in hospital",
+      "summary": "By Monday 7 Dec the toll in the Simulia (Balasore) illicit liquor tragedy had reached 42: 37 people died in hospitals and five died in their villages. The official list from SCB Medical College, Cuttack counts the 37 hospital deaths: 13 brought dead and 24 who died during treatment (19 at SCB, 12 at Bhadrak district hospital, 5 in Balasore and 1 at AIIMS Bhubaneswar). The state said 76 patients were still being treated: 59 at SCB, 7 at Bhadrak and 10 at AIIMS Bhubaneswar. Earlier reports said critically ill patients at SCB were stabilised on fomepizole flown in from Mumbai. Methanol is suspected, but the forensic report on the liquor is still awaited. Bedside lesson: deaths keep coming days after a cluster like this, among late presenters and people already in the ICU. Check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none) and arrange early haemodialysis for severe acidosis or visual symptoms.",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-updates-bandh-underway-in-balasore-december-7-2026/article71785984.ece",
       "moduleId": "poisoning-approach-drug-overdoses"
     },
     {
