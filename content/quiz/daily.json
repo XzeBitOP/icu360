@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-11",
+      "title": "Daily Quiz: 11 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-11-1",
+          "stem": "In the de Silva trial in Sri Lanka (1,007 snakebite patients), which pre-treatment given just before antivenom reduced severe acute reactions?",
+          "options": [
+            "IV hydrocortisone 200 mg",
+            "IV promethazine 25 mg",
+            "Subcutaneous adrenaline 0.25 mg (0.25 mL of 1:1000)",
+            "All three together"
+          ],
+          "answerIndex": 2,
+          "explanation": "Low-dose subcutaneous adrenaline cut severe reactions by 43% at 1 hour and by 38% up to 48 hours. Hydrocortisone and promethazine did not help, and adding hydrocortisone cancelled the benefit of adrenaline. Whatever you pre-treat with, give antivenom with adrenaline drawn up and the patient monitored.",
+          "reference": {
+            "label": "de Silva HA, Pathmeswaran A, Ranasinha CD, et al. Low-dose adrenaline, promethazine, and hydrocortisone in the prevention of acute adverse reactions to antivenom following snakebite: a randomised, double-blind, placebo-controlled trial. PLoS Med 2011;8(5):e1000435",
+            "url": "https://doi.org/10.1371/journal.pmed.1000435"
+          },
+          "moduleId": "snakebite-scorpion-envenomation"
+        },
+        {
+          "id": "2026-12-11-2",
+          "stem": "A woman on long-term prednisolone stopped it a week ago. She now has vomiting, BP 78/40, Na⁺ 128 mmol/L and K⁺ 5.6 mmol/L. You suspect adrenal crisis. What is the correct immediate treatment?",
+          "options": [
+            "Hydrocortisone 100 mg IV straight away, then 200 mg over 24 hours, with IV fluids",
+            "Wait for a short Synacthen test before giving any steroid",
+            "Fludrocortisone 0.1 mg orally",
+            "Dexamethasone 0.5 mg orally once daily"
+          ],
+          "answerIndex": 0,
+          "explanation": "Don't delay treatment for tests: draw cortisol and ACTH if you can, then give hydrocortisone 100 mg IV immediately, followed by 200 mg/24 h (infusion or 50 mg 6-hourly), with fluid resuscitation using 0.9% saline. At this dose hydrocortisone also covers mineralocorticoid needs.",
+          "reference": {
+            "label": "Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2016;101(2):364-389",
+            "url": "https://doi.org/10.1210/jc.2015-1710"
+          },
+          "moduleId": "endocrine-metabolic-emergencies"
+        },
+        {
+          "id": "2026-12-11-3",
+          "stem": "A soldier collapses during a midday run. He is confused, his rectal temperature is 41.5 °C, and his skin is hot. What is the most important first step?",
+          "options": [
+            "Give IV paracetamol and transfer him to hospital",
+            "Give dantrolene",
+            "Wait for blood results before cooling",
+            "Cool him at once by cold-water immersion (cool first, transport second)"
+          ],
+          "answerIndex": 3,
+          "explanation": "In exertional heatstroke, the length of time the core temperature stays high determines organ damage. Immersion in cold or ice water cools fastest and should start on site, aiming for a core temperature of about 39 °C within 30 minutes. Antipyretics don't work, because the thermostat is not reset, and dantrolene has no proven role.",
+          "reference": {
+            "label": "Epstein Y, Yanovich R. Heatstroke. N Engl J Med 2019;380(25):2449-2459",
+            "url": "https://doi.org/10.1056/NEJMra1810762"
+          },
+          "moduleId": "trauma-burns-environmental"
+        },
+        {
+          "id": "2026-12-11-4",
+          "stem": "A man with cirrhosis and ascites has fever and mild abdominal pain. Which ascitic fluid result confirms spontaneous bacterial peritonitis?",
+          "options": [
+            "Total protein below 1.5 g/dL",
+            "Polymorphonuclear (neutrophil) count of 250 cells/mm³ or more",
+            "SAAG of 1.1 g/dL or more",
+            "A positive culture is needed before you treat"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ascitic PMN ≥ 250 cells/mm³ makes the diagnosis, and you should start empirical antibiotics (for example, a third-generation cephalosporin) without waiting for culture, which is often negative. Give IV albumin on day 1 and day 3 to lower the risk of AKI and death.",
+          "reference": {
+            "label": "Biggins SW, Angeli P, Garcia-Tsao G, et al. Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 practice guidance by the American Association for the Study of Liver Diseases. Hepatology 2021;74(2):1014-1048",
+            "url": "https://doi.org/10.1002/hep.31884"
+          },
+          "moduleId": "liver-failure"
+        },
+        {
+          "id": "2026-12-11-5",
+          "stem": "An 82-year-old with heart failure gets 2 units of red cells over 3 hours. An hour later she is breathless with BP 172/96, a raised JVP and bilateral crackles. What is the most likely diagnosis?",
+          "options": [
+            "Transfusion-related acute lung injury (TRALI)",
+            "Acute haemolytic transfusion reaction",
+            "Transfusion-associated circulatory overload (TACO)",
+            "Anaphylaxis"
+          ],
+          "answerIndex": 2,
+          "explanation": "TACO is hydrostatic pulmonary oedema: hypertension, raised JVP, a positive fluid balance and a raised BNP, and it improves with diuretics. TRALI is more often linked to fever and hypotension, with no volume overload. Stop the transfusion, sit her up, give oxygen and a diuretic, and report the reaction.",
+          "reference": {
+            "label": "Semple JW, Rebetz J, Kapur R. Transfusion-associated circulatory overload and transfusion-related acute lung injury. Blood 2019;133(17):1840-1853",
+            "url": "https://doi.org/10.1182/blood-2018-10-860809"
+          },
+          "moduleId": "haematology-coagulation-transfusion"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "title": "Daily Quiz: 9 December 2026",
       "questions": [

@@ -3,13 +3,63 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-07",
+      "date": "2026-12-10",
       "tag": "India",
-      "source": "The Hindu (7 Dec 2026); The New Indian Express (7 Dec 2026)",
-      "title": "Nipah confirmed in Telangana's Jagtial district, linked to palm toddy; Centre sends outbreak team",
-      "summary": "On Monday 7 Dec the Telangana government said a few people in Jagtial district who had drunk palm toddy tested positive for Nipah virus. The Union Health Ministry says the first cases were confirmed on 2 Dec. The New Indian Express reports two confirmed patients under treatment, neither needing oxygen or a ventilator, and about 350 contacts (family members and healthcare workers) being checked twice a day. Reports differ on whether recent deaths in Jagtial and Karimnagar were due to Nipah, and official word is awaited. The Centre has sent a National Joint Outbreak Response Team and placed an ICMR-NIV mobile BSL-3 lab near Hyderabad. Testing has also started at Gandhi Hospital, and toddy tapping and sale are banned in the area. Until now, human Nipah cases had been confirmed only in Kerala and West Bengal. Bedside lesson: in fever with encephalitis (confusion, seizures, coma) or severe pneumonia in anyone from these districts, or anyone who drank raw palm sap or toddy, ask about exposure. Isolate the patient in a single room with standard, contact and droplet precautions (an N95 for aerosol-generating procedures), and inform the district surveillance officer before sending samples.",
-      "url": "https://www.thehindu.com/todays-paper/tp-national/tp-telangana/centre-mobilises-national-response-as-nipah-cases-reported-in-telangana/article71787002.ece",
+      "source": "The Hindu (10 Dec 2026); Deccan Chronicle, Telangana public health bulletin (10 Dec 2026)",
+      "title": "Telangana Nipah: five confirmed deaths, including a staff nurse; no new cases on 10 Dec",
+      "summary": "By Thursday 10 Dec officials counted five confirmed Nipah deaths in Telangana: three in Jagtial district and two in Karimnagar district. One of them was K. Shirisha, a staff nurse at a Karimnagar hospital, who reportedly caught the infection while treating a patient from Jagtial. Results are awaited for two more suspected deaths, and reports differ on one of the Jagtial deaths. The state bulletin says 6 of 131 people tested so far were positive; all 67 samples tested on 10 Dec were negative, and no new case or death was reported that day. One confirmed patient is still being treated. About 435 contacts are in home quarantine and 264 in hospital isolation. The suspected source is palm sap (toddy) collected near Oddelingapur village in Jagtial about two weeks earlier; bat samples have been sent for testing, and toddy sales are suspended in both districts. The central outbreak team says spread is limited and the situation is under control, but surveillance continues. Bedside lesson: a nurse's death is a reminder that Nipah spreads to carers. In fever with encephalitis (confusion, seizures, coma) or severe pneumonia in anyone from these districts, or anyone who drank raw palm sap or toddy, put on PPE and isolate from the first contact without waiting for the test result: a single room, standard, contact and droplet precautions, and an N95 for aerosol-generating procedures. Inform the district surveillance officer before sending samples.",
+      "url": "https://www.thehindu.com/news/national/telangana/five-die-in-nipah-outbreak-in-jagtial-karimnagar-districts-as-of-thursday/article71801063.ece",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-05-odisha-balasore-methanol",
+      "date": "2026-12-10",
+      "tag": "India",
+      "source": "Hindustan Times (9 Dec 2026); SCB Medical College patient status report via OMMCOM News (10 Dec 2026)",
+      "title": "Odisha hooch tragedy: forensic tests confirm methanol; 56 patients still in hospital",
+      "summary": "Post-mortem and State Forensic Science Laboratory reports have confirmed that excess methanol in illicit country liquor caused the Simulia (Balasore) tragedy, officials said on 9 Dec. Police put the toll at 42. The official SCB Medical College list counts 38 deaths, because deaths without a post-mortem confirming liquor poisoning were removed from the revised list. The SCB patient status report of 10 Dec says 442 people have been admitted since the tragedy (211 at Bhadrak, 135 in Balasore, 84 at SCB Cuttack, 12 at AIIMS Bhubaneswar). 56 are still being treated (50 at SCB and 6 at AIIMS Bhubaneswar), and 17 left against medical advice. A 68-year-old who died at SCB on 8 Dec had been on a ventilator and dialysis. Bedside lesson: deaths keep coming a week later among patients already on ventilators and dialysis. In any cluster of illicit-liquor illness, check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none) and arrange early haemodialysis for severe acidosis or visual symptoms.",
+      "url": "https://www.hindustantimes.com/india-news/methanol-found-in-hooch-linked-to-42-deaths-in-odisha-101796786688219.html",
+      "moduleId": "poisoning-approach-drug-overdoses"
+    },
+    {
+      "id": "2026-12-11-dkat-thiamine-dka",
+      "date": "2026-12-10",
+      "tag": "Trial",
+      "source": "Critical Care (Lee, Vine et al., published 10 Dec 2026)",
+      "title": "DKAT: IV thiamine didn't speed the recovery of bicarbonate in diabetic ketoacidosis",
+      "summary": "In this single-centre, double-blind US trial, 100 adults admitted with DKA got IV thiamine 200 mg or placebo every 12 hours for 2 days. Thiamine did not change the rise in bicarbonate over 24 hours (the primary outcome), or the duration of the insulin infusion. ICU stay was a little shorter with thiamine (median 1.2 vs 1.5 days), but that was a secondary outcome in a small trial. Bedside lesson: this doesn't change the DKA protocol (fluids, insulin, potassium). Keep giving thiamine to patients who need it for other reasons, such as alcohol use or malnutrition.",
+      "url": "https://ccforum.biomedcentral.com/articles/10.1186/s13054-026-05952-8",
+      "moduleId": "endocrine-metabolic-emergencies"
+    },
+    {
+      "id": "2026-12-11-high-peep-hte-ards",
+      "date": "2026-12-09",
+      "tag": "Trial",
+      "source": "American Journal of Respiratory and Critical Care Medicine (Smit et al., online 9 Dec 2026)",
+      "title": "High PEEP in ARDS: no reliable way yet to pick the patients who benefit",
+      "summary": "This analysis pooled individual data on 3,622 patients from six trials of higher vs lower PEEP in ARDS. No subgroup benefited more according to how PEEP was titrated or whether a recruitment manoeuvre was used. The often-quoted extra benefit of high PEEP when PaO₂/FiO₂ is below 200 held up only when PaO₂/FiO₂ was measured at a PEEP of 8 cmH₂O or less. Prediction models built in three trials did not hold up in the other three, and suggested benefits in inflammatory subphenotypes or in patients whose oxygenation improves on PEEP were not confirmed. Bedside lesson: no test yet tells you who will survive because of high PEEP. Keep tidal volume at 6 mL/kg predicted body weight and plateau pressure ≤ 30 cmH₂O, use a PEEP/FiO₂ table or your unit's protocol, and always record the PEEP at which a PaO₂/FiO₂ was measured.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161986/",
+      "moduleId": "ards-refractory-hypoxaemia"
+    },
+    {
+      "id": "2026-12-11-ilcor-costr-2026",
+      "date": "2026-12-08",
+      "tag": "Guideline",
+      "source": "ILCOR 2026 CoSTR summary, Circulation 2026;154(23):e801-e883 (issue of 8 Dec 2026; first online 5 Nov)",
+      "title": "ILCOR 2026: strong advice against routine thrombolysis during CPR; compression targets unchanged",
+      "summary": "The 2026 ILCOR resuscitation consensus (16 systematic reviews) appeared in Circulation's 8 Dec issue. Chest compressions stay at 100-120/min, about 5 cm deep, with full recoil. For adults it suggests 2 breaths per 30 compressions, or 10 breaths/min during continuous compressions, with just enough volume for visible chest rise (about 400-600 mL). Trained BLS providers may use a supraglottic airway or bag-mask. Charging the manual defibrillator during compressions is suggested to shorten pauses (weak recommendation). There is a strong recommendation against routine thrombolytics during CPR: three trials (1,299 patients) showed no survival benefit and more bleeding, while the advice for arrest due to suspected PE is unchanged. Use the highest available oxygen concentration during CPR. Intramuscular adrenaline is not recommended for routine use yet. Most of the new recommendations rest on low-certainty evidence. Bedside lesson: in arrest, focus on compressions with minimal pauses, charge the defibrillator during compressions, and keep thrombolysis for suspected PE.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147917/",
+      "moduleId": "cardiac-arrest-post-rosc"
+    },
+    {
+      "id": "2026-12-11-sbt-psv-vs-tpiece-high-risk",
+      "date": "2026-12-08",
+      "tag": "Trial",
+      "source": "Chest (Thille et al., online 8 Dec 2026)",
+      "title": "High-risk weaning: an SBT on pressure support led to faster extubation than a T-piece, without more reintubation",
+      "summary": "This French post-hoc analysis of two multicentre trials included 1,610 patients at high risk of extubation failure (older than 65, or with underlying heart or lung disease). The first SBT was on pressure support in 727 patients and on a T-piece in 883. More patients in the pressure-support group were extubated within 24 hours and were still alive and not reintubated at day 7 (66.0% vs 59.7%). Reintubation by day 7 was similar (15.3% vs 14.1%). The SBT method was not randomised in this analysis, so treat it as supportive evidence. Bedside lesson: in high-risk patients, a pressure-support SBT is a reasonable first choice. Plan extubation to NIV or high-flow, and watch closely for failure in the first days.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154276/",
+      "moduleId": "mechanical-ventilation"
     },
     {
       "id": "2026-12-08-cardiosave-iabp-d03-class1",
@@ -20,16 +70,6 @@
       "summary": "The FDA has posted a Class I correction, its most serious category, for Datascope/Getinge Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps running software D.03, a version distributed outside the US. During an autofill cycle the software slows the compressor, so the pump may raise an Autofill Failure alarm and fail to start or resume therapy. Autofill runs every 2 hours and also after power-up, after the catheter is disconnected and reconnected, and after a gas-gain alarm. No complaints had been received as of 14 Oct. The pumps can still be used in hospital, but keep an alternative IABP console available. Do not use an affected Cardiosave for interhospital transport until the software fix is installed. If an Autofill Failure alarm appears, check the IAB tubing for blood (possible balloon perforation) and follow the instructions for use. If therapy can't be resumed, switch to another console and take the pump out of service. Australia's TGA lists the same Class I action. If your unit has Cardiosave pumps, ask biomedical engineering which software version they run.",
       "url": "https://apps.tga.gov.au/Prod/DRAC/arn-detail.aspx?k=RC-2026-RN-00827-1",
       "moduleId": "ecmo-mechanical-circulatory-support"
-    },
-    {
-      "id": "2026-12-05-odisha-balasore-methanol",
-      "date": "2026-12-07",
-      "tag": "India",
-      "source": "The Hindu (PTI, 7 Dec 2026); SCB Medical College official death list (7 Dec 2026)",
-      "title": "Odisha hooch tragedy: toll reaches 42, with 76 patients still in hospital",
-      "summary": "By Monday 7 Dec the toll in the Simulia (Balasore) illicit liquor tragedy had reached 42: 37 people died in hospitals and five died in their villages. The official list from SCB Medical College, Cuttack counts the 37 hospital deaths: 13 brought dead and 24 who died during treatment (19 at SCB, 12 at Bhadrak district hospital, 5 in Balasore and 1 at AIIMS Bhubaneswar). The state said 76 patients were still being treated: 59 at SCB, 7 at Bhadrak and 10 at AIIMS Bhubaneswar. Earlier reports said critically ill patients at SCB were stabilised on fomepizole flown in from Mumbai. Methanol is suspected, but the forensic report on the liquor is still awaited. Bedside lesson: deaths keep coming days after a cluster like this, among late presenters and people already in the ICU. Check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none) and arrange early haemodialysis for severe acidosis or visual symptoms.",
-      "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-updates-bandh-underway-in-balasore-december-7-2026/article71785984.ece",
-      "moduleId": "poisoning-approach-drug-overdoses"
     },
     {
       "id": "2026-12-07-clovers-mediation",
