@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-13",
+      "title": "Daily Quiz: 13 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-13-1",
+          "stem": "A sedated, ventilated patient can't report pain. Which tools do the PADIS guidelines consider the most valid and reliable for assessing pain?",
+          "options": [
+            "Heart rate and blood pressure alone",
+            "The Behavioral Pain Scale (BPS) or the Critical-Care Pain Observation Tool (CPOT)",
+            "The Richmond Agitation-Sedation Scale (RASS)",
+            "The Glasgow Coma Scale"
+          ],
+          "answerIndex": 1,
+          "explanation": "BPS and CPOT are the behavioural pain scales with the best validity in adults who can't self-report. Vital signs alone are not valid pain measures, and RASS measures sedation, not pain. Assess pain before sedating (analgesia first).",
+          "reference": {
+            "label": "Devlin JW, Skrobik Y, Gélinas C, et al. Clinical practice guidelines for the prevention and management of pain, agitation/sedation, delirium, immobility, and sleep disruption in adult patients in the ICU. Crit Care Med 2018;46(9):e825-e873",
+            "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          },
+          "moduleId": "analgesia-sedation-delirium"
+        },
+        {
+          "id": "2026-12-13-2",
+          "stem": "In the VASST trial, low-dose vasopressin (0.01-0.03 U/min) was added to noradrenaline in septic shock. What was the main result?",
+          "options": [
+            "No significant difference in 28-day mortality (35.4% vs 39.3%)",
+            "Vasopressin halved mortality",
+            "Vasopressin caused more serious adverse events",
+            "Vasopressin replaced noradrenaline as first line"
+          ],
+          "answerIndex": 0,
+          "explanation": "28-day mortality did not differ significantly, and serious adverse events were similar; a possible benefit in less severe shock was a subgroup finding. Guidelines suggest adding vasopressin when noradrenaline doses are escalating, rather than using it first line.",
+          "reference": {
+            "label": "Russell JA, Walley KR, Singer J, et al. Vasopressin versus norepinephrine infusion in patients with septic shock. N Engl J Med 2008;358(9):877-887",
+            "url": "https://doi.org/10.1056/NEJMoa067373"
+          },
+          "moduleId": "shock-vasoactive-support"
+        },
+        {
+          "id": "2026-12-13-3",
+          "stem": "A ventilated patient with severe TBI has no signs of herniation. What do the Brain Trauma Foundation guidelines say about hyperventilation?",
+          "options": [
+            "Keep PaCO₂ at 25 mmHg or less to prevent raised ICP",
+            "Hyperventilate for the first 24 hours only",
+            "Target PaCO₂ 50-55 mmHg",
+            "Prolonged prophylactic hyperventilation to a PaCO₂ of 25 mmHg or less is not recommended"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hyperventilation lowers ICP by cerebral vasoconstriction, which can cause ischaemia. Aim for normocapnia, and keep brief hyperventilation as a temporary bridge for signs of herniation.",
+          "reference": {
+            "label": "Carney N, Totten AM, O'Reilly C, et al. Guidelines for the management of severe traumatic brain injury, fourth edition. Neurosurgery 2017;80(1):6-15",
+            "url": "https://doi.org/10.1227/NEU.0000000000001432"
+          },
+          "moduleId": "raised-icp-neurotrauma-brain-death"
+        },
+        {
+          "id": "2026-12-13-4",
+          "stem": "A hypotensive patient with a large pericardial effusion has a bedside echo. Which finding most strongly supports cardiac tamponade physiology?",
+          "options": [
+            "A small, collapsing IVC",
+            "Right ventricular collapse in diastole, with a plethoric IVC",
+            "A hyperdynamic left ventricle with a normal IVC",
+            "Lung sliding absent on one side"
+          ],
+          "answerIndex": 1,
+          "explanation": "RV diastolic collapse (and RA collapse in systole) with a dilated IVC that doesn't collapse shows that pericardial pressure exceeds filling pressure. Tamponade is a clinical diagnosis supported by echo; prepare for pericardiocentesis.",
+          "reference": {
+            "label": "Klein AL, Abbara S, Agler DA, et al. American Society of Echocardiography clinical recommendations for multimodality cardiovascular imaging of patients with pericardial disease. J Am Soc Echocardiogr 2013;26(9):965-1012",
+            "url": "https://doi.org/10.1016/j.echo.2013.06.023"
+          },
+          "moduleId": "pocus-critical-care-echo"
+        },
+        {
+          "id": "2026-12-13-5",
+          "stem": "A patient with established oliguric AKI is euvolaemic and has no pulmonary oedema. A colleague suggests a furosemide infusion 'to treat the AKI'. What does KDIGO advise?",
+          "options": [
+            "Give high-dose furosemide to convert oliguric to non-oliguric AKI",
+            "Add low-dose dopamine as well",
+            "Don't use diuretics to treat AKI, except to manage volume overload",
+            "Give mannitol instead"
+          ],
+          "answerIndex": 2,
+          "explanation": "KDIGO suggests not using diuretics to treat AKI except for volume overload, and recommends against low-dose dopamine for AKI. Treat the cause, optimise volume and perfusion, and stop nephrotoxins.",
+          "reference": {
+            "label": "Khwaja A. KDIGO clinical practice guidelines for acute kidney injury. Nephron Clin Pract 2012;120(4):c179-c184",
+            "url": "https://doi.org/10.1159/000339789"
+          },
+          "moduleId": "aki-renal-drug-dosing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Daily Quiz: 12 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-12-1",
+          "stem": "In the RSI trial (2,365 critically ill adults intubated in EDs and ICUs), how did ketamine compare with etomidate for induction?",
+          "options": [
+            "Ketamine lowered 28-day mortality",
+            "No difference in 28-day mortality, but more cardiovascular collapse with ketamine",
+            "Etomidate caused more cardiovascular collapse",
+            "Etomidate raised mortality because of adrenal suppression"
+          ],
+          "answerIndex": 1,
+          "explanation": "In-hospital death by day 28 was 28.1% with ketamine vs 29.1% with etomidate (not significant), while cardiovascular collapse during intubation was 22.1% vs 17.0%. Either drug is acceptable; resuscitate first and have a vasopressor ready.",
+          "reference": {
+            "label": "Casey JD, Seitz KP, Driver BE, et al. Ketamine or etomidate for tracheal intubation of critically ill adults. N Engl J Med 2026;394(16):1608-1620",
+            "url": "https://doi.org/10.1056/NEJMoa2511420"
+          },
+          "moduleId": "airway-management"
+        },
+        {
+          "id": "2026-12-12-2",
+          "stem": "In the EOLIA trial of very severe ARDS, what happened with early venovenous ECMO compared with conventional ventilation (with rescue ECMO allowed)?",
+          "options": [
+            "60-day mortality halved, a significant result",
+            "No difference at all in mortality or complications",
+            "60-day mortality 35% vs 46%, not statistically significant, with 28% of controls crossing over to ECMO",
+            "Mortality was higher with ECMO because of bleeding"
+          ],
+          "answerIndex": 2,
+          "explanation": "60-day mortality was 35% vs 46% (RR 0.76, 95% CI 0.55-1.04; P=0.09), and 28% of controls crossed over to rescue ECMO. ECMO had more bleeding needing transfusion. Optimise lung-protective ventilation and proning first, and refer early to an ECMO centre when criteria are met.",
+          "reference": {
+            "label": "Combes A, Hajage D, Capellier G, et al. Extracorporeal membrane oxygenation for severe acute respiratory distress syndrome. N Engl J Med 2018;378(21):1965-1975",
+            "url": "https://doi.org/10.1056/NEJMoa1800385"
+          },
+          "moduleId": "ecmo-mechanical-circulatory-support"
+        },
+        {
+          "id": "2026-12-12-3",
+          "stem": "A ventilated, nutritionally high-risk patient has septic shock with AKI and a high SOFA score. What did the EFFORT Protein trial find with high-dose protein (≥2.2 g/kg/day) vs usual dose (≤1.2 g/kg/day)?",
+          "options": [
+            "Faster discharge alive from hospital",
+            "Lower 60-day mortality",
+            "Less ICU-acquired weakness",
+            "No benefit, and possible harm in patients with AKI and high organ failure scores"
+          ],
+          "answerIndex": 3,
+          "explanation": "High-dose protein did not speed discharge alive (HR 0.91, P=0.27); 60-day mortality was 34.6% vs 32.1%, and subgroups with AKI and higher SOFA appeared to do worse. Avoid pushing very high protein early in sicker patients.",
+          "reference": {
+            "label": "Heyland DK, Patel J, Compher C, et al. The effect of higher protein dosing in critically ill patients with high nutritional risk (EFFORT Protein). Lancet 2023;401(10376):568-576",
+            "url": "https://doi.org/10.1016/S0140-6736(22)02469-2"
+          },
+          "moduleId": "nutrition-metabolic-support"
+        },
+        {
+          "id": "2026-12-12-4",
+          "stem": "A patient on sodium valproate for epilepsy is started on meropenem for VAP. What should you expect?",
+          "options": [
+            "Valproate levels can fall sharply, with a risk of breakthrough seizures",
+            "Valproate levels rise, causing toxicity",
+            "Meropenem levels fall, so double its dose",
+            "No relevant interaction"
+          ],
+          "answerIndex": 0,
+          "explanation": "Carbapenems markedly lower valproate concentrations, and raising the valproate dose often doesn't correct it. Avoid the combination: choose another antibiotic or switch to another antiseizure drug, and monitor levels if it can't be avoided.",
+          "reference": {
+            "label": "Mancl EE, Gidal BE. The effect of carbapenem antibiotics on plasma concentrations of valproic acid. Ann Pharmacother 2009;43(12):2082-2087",
+            "url": "https://doi.org/10.1345/aph.1M296"
+          },
+          "moduleId": "icu-pharmacology-drug-infusions"
+        },
+        {
+          "id": "2026-12-12-5",
+          "stem": "A man with cirrhosis and tense ascites needs a diagnostic paracentesis. INR is 2.0 and platelets 60 ×10⁹/L. There is no clinically evident DIC or hyperfibrinolysis. What is the right approach?",
+          "options": [
+            "Give FFP to bring the INR below 1.5 first",
+            "Transfuse platelets to above 100 ×10⁹/L first",
+            "Proceed with paracentesis without routine FFP or platelets",
+            "Avoid paracentesis and treat empirically"
+          ],
+          "answerIndex": 2,
+          "explanation": "Serious bleeding after paracentesis is rare, and AASLD advises against routinely giving FFP or platelets beforehand. Don't delay the tap in suspected SBP; use ultrasound and avoid visible abdominal wall vessels.",
+          "reference": {
+            "label": "Biggins SW, Angeli P, Garcia-Tsao G, et al. Diagnosis, evaluation, and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome: 2021 practice guidance by the AASLD. Hepatology 2021;74(2):1014-1048",
+            "url": "https://doi.org/10.1002/hep.31884"
+          },
+          "moduleId": "procedures"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "title": "Daily Quiz: 11 December 2026",
       "questions": [

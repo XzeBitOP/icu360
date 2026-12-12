@@ -2,24 +2,64 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-12-who-sepsis-guideline",
+      "date": "2026-12-11",
+      "tag": "Guideline",
+      "source": "World Health Organization, WHO guidelines on the clinical management of sepsis (11 Dec 2026)",
+      "title": "WHO publishes its first sepsis management guideline: balanced fluids, early noradrenaline, lower MAP, steroids",
+      "summary": "WHO's new guideline covers the first 48 hours of hospital care for adults and children with sepsis, with a focus on resource-limited settings. Key points: a strong recommendation against hydroxyethyl starch; balanced crystalloids rather than 0.9% saline for anyone over 12 years (conditional); no albumin added to crystalloids for adults (conditional); and a restrictive transfusion strategy for anaemia (trials compared Hb <7 with <9 g/dL). To guide fluids it suggests lactate, capillary refill time and, in adults, passive leg raising. In adults with an inadequate response to fluids, it suggests starting vasopressors early, and strongly recommends noradrenaline over dopamine as the first vasopressor (noradrenaline over adrenaline is a conditional suggestion). It suggests a lower MAP target, about 60-65 mmHg for most patients. It also suggests corticosteroids for adults with sepsis or septic shock (for example hydrocortisone 200-300 mg/day) and for children whose circulation is not restored by fluids, and suggests against IV vitamin C. Most recommendations are conditional and based on low-certainty evidence. Bedside lesson: this agrees closely with Surviving Sepsis 2026. Use balanced crystalloids, start noradrenaline early (a peripheral line is acceptable at first), aim for a MAP of about 65, and reassess with lactate and capillary refill rather than giving fixed fluid volumes.",
+      "url": "https://www.who.int/publications/i/item/9789240127418",
+      "moduleId": "sepsis-septic-shock"
+    },
+    {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "tag": "India",
-      "source": "The Hindu (10 Dec 2026); Deccan Chronicle, Telangana public health bulletin (10 Dec 2026)",
-      "title": "Telangana Nipah: five confirmed deaths, including a staff nurse; no new cases on 10 Dec",
-      "summary": "By Thursday 10 Dec officials counted five confirmed Nipah deaths in Telangana: three in Jagtial district and two in Karimnagar district. One of them was K. Shirisha, a staff nurse at a Karimnagar hospital, who reportedly caught the infection while treating a patient from Jagtial. Results are awaited for two more suspected deaths, and reports differ on one of the Jagtial deaths. The state bulletin says 6 of 131 people tested so far were positive; all 67 samples tested on 10 Dec were negative, and no new case or death was reported that day. One confirmed patient is still being treated. About 435 contacts are in home quarantine and 264 in hospital isolation. The suspected source is palm sap (toddy) collected near Oddelingapur village in Jagtial about two weeks earlier; bat samples have been sent for testing, and toddy sales are suspended in both districts. The central outbreak team says spread is limited and the situation is under control, but surveillance continues. Bedside lesson: a nurse's death is a reminder that Nipah spreads to carers. In fever with encephalitis (confusion, seizures, coma) or severe pneumonia in anyone from these districts, or anyone who drank raw palm sap or toddy, put on PPE and isolate from the first contact without waiting for the test result: a single room, standard, contact and droplet precautions, and an N95 for aerosol-generating procedures. Inform the district surveillance officer before sending samples.",
-      "url": "https://www.thehindu.com/news/national/telangana/five-die-in-nipah-outbreak-in-jagtial-karimnagar-districts-as-of-thursday/article71801063.ece",
+      "source": "Telangana Today and Deccan Chronicle, Telangana public health bulletin (11 Dec 2026); PTI via News18 (11 Dec 2026)",
+      "title": "Telangana Nipah: no new cases for a second day; Hyderabad staff who treated patients all test negative",
+      "summary": "Telangana reported no new Nipah cases or deaths on Friday 11 Dec, and all 78 samples tested that day were negative. Of 209 people tested so far, 6 were positive, and the confirmed toll stays at five deaths, all from Jagtial and Karimnagar districts. Two of the patients died in private hospitals in Hyderabad. Every doctor and health worker who treated them there was isolated and tested negative, but they stay in 21-day quarantine and will be tested again. The state says there is no case or local spread in Hyderabad or any other district. 699 contacts are under surveillance (447 in home quarantine, 252 in hospital isolation). Bat samples from Jagtial have been sent for testing, and raw palm sap or toddy contaminated by bats is the suspected source. Bedside lesson: the 21-day quarantine and repeat testing for exposed staff show how seriously carer exposure is taken. In fever with encephalitis or severe pneumonia in anyone from these districts, or after raw palm sap or toddy, isolate and wear PPE from the first contact (N95 for aerosol-generating procedures), and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/no-fresh-nipah-cases-in-telangana-all-78-samples-test-negative",
       "moduleId": "icu-infections-stewardship-immunocompromised"
     },
     {
+      "id": "2026-12-12-rsi-ketamine-etomidate-haemodynamics",
+      "date": "2026-12-11",
+      "tag": "Trial",
+      "source": "American Journal of Respiratory and Critical Care Medicine (Zehr, Semler et al., RSI trial secondary analysis, online 11 Dec 2026)",
+      "title": "RSI trial re-analysed: ketamine dropped blood pressure more than etomidate during emergency intubation",
+      "summary": "This secondary analysis of the RSI trial looked at 2,535 emergency intubations of critically ill adults randomised to ketamine or etomidate for induction. Ketamine led to more episodes of systolic BP below 80 mmHg (14.6% vs 10.1%), more falls in systolic BP of over 30 mmHg (23.9% vs 14.7%), and more cardiovascular collapse (24.1% vs 17.5%). The difference was not explained by vasopressor use alone and was seen at every induction dose. It looked larger in sicker patients and in those with a higher heart rate or shock index, and every subgroup favoured etomidate. In the main trial (NEJM), 28-day mortality did not differ. Bedside lesson: ketamine is not automatically the 'haemodynamically safe' choice in shock. Whichever drug you use, resuscitate first, have a vasopressor ready or running, and consider a lower dose in unstable patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167986/",
+      "moduleId": "airway-management"
+    },
+    {
+      "id": "2026-12-12-pet-eit-peep-ards",
+      "date": "2026-12-11",
+      "tag": "Trial",
+      "source": "American Journal of Respiratory and Critical Care Medicine (PET trial, online 11 Dec 2026)",
+      "title": "PET trial: PEEP set by electrical impedance tomography didn't lower ARDS deaths compared with a low PEEP/FiO₂ table",
+      "summary": "In 17 ICUs in China, 676 ventilated adults with mild to severe ARDS were randomised to PEEP titrated with electrical impedance tomography (EIT) or to the low PEEP/FiO₂ table. 28-day mortality was the same (30.4% vs 30.0%), and ICU stay, ventilator-free days and change in SOFA did not differ. One hour after titration, the EIT group had higher plateau and driving pressures and lower compliance, and PEEP levels were broadly similar over the first week. The authors say the result applies to this specific EIT method, not to every use of EIT. Bedside lesson: an EIT-guided PEEP strategy is not proven to save lives. Keep tidal volume at 6 mL/kg predicted body weight, plateau pressure ≤30 cmH₂O, and use a PEEP/FiO₂ table or your unit's protocol.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167983/",
+      "moduleId": "ards-refractory-hypoxaemia"
+    },
+    {
       "id": "2026-12-05-odisha-balasore-methanol",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "tag": "India",
-      "source": "Hindustan Times (9 Dec 2026); SCB Medical College patient status report via OMMCOM News (10 Dec 2026)",
-      "title": "Odisha hooch tragedy: forensic tests confirm methanol; 56 patients still in hospital",
-      "summary": "Post-mortem and State Forensic Science Laboratory reports have confirmed that excess methanol in illicit country liquor caused the Simulia (Balasore) tragedy, officials said on 9 Dec. Police put the toll at 42. The official SCB Medical College list counts 38 deaths, because deaths without a post-mortem confirming liquor poisoning were removed from the revised list. The SCB patient status report of 10 Dec says 442 people have been admitted since the tragedy (211 at Bhadrak, 135 in Balasore, 84 at SCB Cuttack, 12 at AIIMS Bhubaneswar). 56 are still being treated (50 at SCB and 6 at AIIMS Bhubaneswar), and 17 left against medical advice. A 68-year-old who died at SCB on 8 Dec had been on a ventilator and dialysis. Bedside lesson: deaths keep coming a week later among patients already on ventilators and dialysis. In any cluster of illicit-liquor illness, check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none) and arrange early haemodialysis for severe acidosis or visual symptoms.",
-      "url": "https://www.hindustantimes.com/india-news/methanol-found-in-hooch-linked-to-42-deaths-in-odisha-101796786688219.html",
+      "source": "ANI via Asianet Newsable, Odisha I&PR Department bulletin (11-12 Dec 2026); Odisha News Lens (11 Dec 2026)",
+      "title": "Odisha hooch tragedy: official toll reaches 39 as another patient dies at SCB",
+      "summary": "One more patient from the Simulia (Balasore) methanol tragedy died at SCB Medical College, Cuttack, on Friday 11 Dec. The Odisha government's evening bulletin put the official toll at 39. Of 442 people admitted since the tragedy, 27 were still being treated on Friday evening (21 at SCB and 6 at AIIMS Bhubaneswar), down from 39 in the 2 pm status report; no patients remain in Balasore or Bhadrak hospitals. Forensic reports had already confirmed methanol. The state has set up a judicial inquiry. Bedside lesson: deaths keep coming more than a week later among patients on ventilators and dialysis. In any illicit-liquor cluster, check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none), and arrange early haemodialysis for severe acidosis or visual symptoms.",
+      "url": "https://newsable.asianetnews.com/india/balasore-hooch-tragedy-death-toll-rises-to-39-odisha-probes-case-articleshow-otfgv8t",
       "moduleId": "poisoning-approach-drug-overdoses"
+    },
+    {
+      "id": "2026-12-12-intra-arterial-cooling-evt-stroke",
+      "date": "2026-12-11",
+      "tag": "Trial",
+      "source": "JAMA (FOCUS trial, Che et al.; and Huang et al., both online 11 Dec 2026)",
+      "title": "Cooled saline into the artery during stroke thrombectomy: two Chinese trials, one negative and one positive",
+      "summary": "Two randomised trials in JAMA tested cold (4 °C) saline infused into the artery during thrombectomy for large-vessel anterior circulation stroke. In FOCUS (258 patients, 12 centres), 490 mL of cold saline did not improve 90-day disability scores (common odds ratio 1.16, P=0.51), although symptomatic bleeding was 3.1% vs 6.2%. In the second trial (262 patients, 26 centres), 350 mL of cold saline vs room-temperature saline raised 90-day functional independence from 39.8% to 54.7%, with no excess of brain bleeding or death; the authors say it needs independent confirmation before routine use. Bedside lesson: this is not standard care yet. After thrombectomy, the ICU basics still decide outcome: BP control to the stroke team's target, normoglycaemia, avoiding fever and aspiration, and watching for swelling and bleeding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170719/",
+      "moduleId": "neuro-emergencies"
     },
     {
       "id": "2026-12-11-dkat-thiamine-dka",
