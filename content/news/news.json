@@ -2,6 +2,16 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-08-telangana-nipah",
+      "date": "2026-12-12",
+      "tag": "India",
+      "source": "The Hindu and The Daily Pioneer, Telangana health bulletin (12 Dec 2026); The Economic Times (12-13 Dec 2026)",
+      "title": "Telangana Nipah: seventh case confirmed in a quarantined Karimnagar contact; no new deaths",
+      "summary": "Telangana confirmed a seventh Nipah case on Saturday 12 Dec: a woman from Karimnagar who had been in institutional quarantine since 8 Dec, and whose contacts had been quarantined from the same date. Of 98 samples tested that day, 97 were negative; 307 people have been tested so far (7 positive). There were no new deaths, so the toll stays at five (three in Jagtial, two in Karimnagar). 579 people are in quarantine (299 at home, 280 in hospital isolation). The outbreak is still confined to Jagtial and Karimnagar. The state has suspended toddy collection and sale in the affected districts, collected samples from bat colonies and deployed a mobile BSL-3 lab; the index case and the source have not yet been confirmed. Haryana issued a state-wide advisory after three Sirsa residents died following an illness on their way back from Telangana; four suspected contacts at PGIMS Rohtak and 19 samples sent to NIV Pune tested negative. Karnataka and Andhra Pradesh have stepped up hospital preparedness. Bedside lesson: this case was picked up because contacts were quarantined and tested early, which is how chains of spread are cut. In fever with encephalitis or severe pneumonia in anyone from these districts, their contacts or recent travellers from there, or after raw palm sap or toddy, isolate and wear PPE from the first contact (N95 for aerosol-generating procedures), and inform the district surveillance officer before sending samples.",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-reports-seventh-nipah-case/article71808542.ece",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
       "id": "2026-12-12-who-sepsis-guideline",
       "date": "2026-12-11",
       "tag": "Guideline",
@@ -10,16 +20,6 @@
       "summary": "WHO's new guideline covers the first 48 hours of hospital care for adults and children with sepsis, with a focus on resource-limited settings. Key points: a strong recommendation against hydroxyethyl starch; balanced crystalloids rather than 0.9% saline for anyone over 12 years (conditional); no albumin added to crystalloids for adults (conditional); and a restrictive transfusion strategy for anaemia (trials compared Hb <7 with <9 g/dL). To guide fluids it suggests lactate, capillary refill time and, in adults, passive leg raising. In adults with an inadequate response to fluids, it suggests starting vasopressors early, and strongly recommends noradrenaline over dopamine as the first vasopressor (noradrenaline over adrenaline is a conditional suggestion). It suggests a lower MAP target, about 60-65 mmHg for most patients. It also suggests corticosteroids for adults with sepsis or septic shock (for example hydrocortisone 200-300 mg/day) and for children whose circulation is not restored by fluids, and suggests against IV vitamin C. Most recommendations are conditional and based on low-certainty evidence. Bedside lesson: this agrees closely with Surviving Sepsis 2026. Use balanced crystalloids, start noradrenaline early (a peripheral line is acceptable at first), aim for a MAP of about 65, and reassess with lactate and capillary refill rather than giving fixed fluid volumes.",
       "url": "https://www.who.int/publications/i/item/9789240127418",
       "moduleId": "sepsis-septic-shock"
-    },
-    {
-      "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-11",
-      "tag": "India",
-      "source": "Telangana Today and Deccan Chronicle, Telangana public health bulletin (11 Dec 2026); PTI via News18 (11 Dec 2026)",
-      "title": "Telangana Nipah: no new cases for a second day; Hyderabad staff who treated patients all test negative",
-      "summary": "Telangana reported no new Nipah cases or deaths on Friday 11 Dec, and all 78 samples tested that day were negative. Of 209 people tested so far, 6 were positive, and the confirmed toll stays at five deaths, all from Jagtial and Karimnagar districts. Two of the patients died in private hospitals in Hyderabad. Every doctor and health worker who treated them there was isolated and tested negative, but they stay in 21-day quarantine and will be tested again. The state says there is no case or local spread in Hyderabad or any other district. 699 contacts are under surveillance (447 in home quarantine, 252 in hospital isolation). Bat samples from Jagtial have been sent for testing, and raw palm sap or toddy contaminated by bats is the suspected source. Bedside lesson: the 21-day quarantine and repeat testing for exposed staff show how seriously carer exposure is taken. In fever with encephalitis or severe pneumonia in anyone from these districts, or after raw palm sap or toddy, isolate and wear PPE from the first contact (N95 for aerosol-generating procedures), and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/no-fresh-nipah-cases-in-telangana-all-78-samples-test-negative",
-      "moduleId": "icu-infections-stewardship-immunocompromised"
     },
     {
       "id": "2026-12-12-rsi-ketamine-etomidate-haemodynamics",

@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-14",
+      "title": "Daily Quiz: 14 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-14-1",
+          "stem": "An adult is admitted to the ICU with severe community-acquired pneumonia on high-flow oxygen. He is not in septic shock and influenza is not suspected. What did the CAPE COD trial show for IV hydrocortisone (200 mg/day, then tapered)?",
+          "options": [
+            "No effect on mortality, but more hospital-acquired infections",
+            "Higher mortality because of hyperglycaemia",
+            "Lower 28-day mortality (6.2% vs 11.9%) and fewer intubations",
+            "Benefit only in patients already on vasopressors"
+          ],
+          "answerIndex": 2,
+          "explanation": "Hydrocortisone cut 28-day mortality from 11.9% to 6.2% and, in those not ventilated at baseline, intubation from 29.5% to 18.0%, with similar infection and GI bleeding rates (more insulin was needed). The trial excluded septic shock and influenza, so don't extrapolate to them.",
+          "reference": {
+            "label": "Dequin PF, Meziani F, Quenot JP, et al. Hydrocortisone in severe community-acquired pneumonia. N Engl J Med 2023;388(21):1931-1941",
+            "url": "https://doi.org/10.1056/NEJMoa2215145"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-14-2",
+          "stem": "A ventilated patient on day 2 of ICU admission is expected to need prolonged ventilation. A colleague suggests a tracheostomy within 4 days to improve survival. What did the TracMan trial find?",
+          "options": [
+            "Early tracheostomy (within 4 days) did not lower 30-day mortality compared with late (after 10 days)",
+            "Early tracheostomy halved 30-day mortality",
+            "Early tracheostomy shortened ICU stay by a week",
+            "Late tracheostomy caused more ventilator-associated pneumonia and death"
+          ],
+          "answerIndex": 0,
+          "explanation": "30-day mortality was 30.8% (early) vs 31.5% (late), and ICU stay in survivors was the same. Only 44.9% of the late group ever needed a tracheostomy, because clinicians can't reliably predict who will need prolonged ventilation.",
+          "reference": {
+            "label": "Young D, Harrison DA, Cuthbertson BH, Rowan K. Effect of early vs late tracheostomy placement on survival in patients receiving mechanical ventilation: the TracMan randomized trial. JAMA 2013;309(20):2121-2129",
+            "url": "https://doi.org/10.1001/jama.2013.5154"
+          },
+          "moduleId": "mechanical-ventilation"
+        },
+        {
+          "id": "2026-12-14-3",
+          "stem": "After CABG and valve surgery, a stable patient who is not bleeding and has no ongoing ischaemia has an Hb of 8.0 g/dL in the ICU. What did the TRICS III trial support?",
+          "options": [
+            "Transfuse to keep Hb above 9.5 g/dL in the ICU",
+            "Transfuse 2 units routinely after any cardiac surgery",
+            "Give IV iron instead, since transfusion is always harmful",
+            "A restrictive threshold (transfuse below 7.5 g/dL) was non-inferior, with less blood used"
+          ],
+          "answerIndex": 3,
+          "explanation": "In 5,243 moderate-to-high-risk cardiac surgery patients, transfusing below 7.5 g/dL was non-inferior to a liberal threshold for death, MI, stroke or new dialysis (11.4% vs 12.5%), and fewer patients were transfused (52.3% vs 72.6%). Transfuse for active bleeding or ischaemia regardless of the number.",
+          "reference": {
+            "label": "Mazer CD, Whitlock RP, Fergusson DA, et al. Restrictive or liberal red-cell transfusion for cardiac surgery. N Engl J Med 2017;377(22):2133-2144",
+            "url": "https://doi.org/10.1056/NEJMoa1711818"
+          },
+          "moduleId": "perioperative-cardiac-surgical-icu"
+        },
+        {
+          "id": "2026-12-14-4",
+          "stem": "A critically ill patient is already on pharmacological thromboprophylaxis with heparin. Should you add intermittent pneumatic compression (IPC) to lower the risk of DVT?",
+          "options": [
+            "Yes, adding IPC halved proximal DVT in the PREVENT trial",
+            "No: in PREVENT, adding IPC did not reduce proximal lower-limb DVT (3.9% vs 4.2%)",
+            "Yes, IPC lowered 90-day mortality",
+            "No, IPC should replace heparin in all ICU patients"
+          ],
+          "answerIndex": 1,
+          "explanation": "PREVENT (2,003 ICU patients) found no difference in proximal DVT, any VTE or 90-day mortality when IPC was added to heparin. Keep IPC for patients in whom anticoagulant prophylaxis is contraindicated, such as active bleeding.",
+          "reference": {
+            "label": "Arabi YM, Al-Hameed F, Burns KEA, et al. Adjunctive intermittent pneumatic compression for venous thromboprophylaxis. N Engl J Med 2019;380(14):1305-1315",
+            "url": "https://doi.org/10.1056/NEJMoa1816150"
+          },
+          "moduleId": "haematology-coagulation-transfusion"
+        },
+        {
+          "id": "2026-12-14-5",
+          "stem": "In the TEAM trial, ventilated ICU patients got increased early active mobilisation (sedation minimisation and daily physiotherapy, about 21 vs 9 minutes a day) or usual care. What was the result?",
+          "options": [
+            "More days alive and out of hospital at 180 days",
+            "Lower 180-day mortality",
+            "No more days alive and out of hospital (143 vs 145), and more adverse events (9.2% vs 4.1%)",
+            "Better quality of life and cognition in survivors"
+          ],
+          "answerIndex": 2,
+          "explanation": "More intense early mobilisation didn't improve days alive and out of hospital, mortality or function, and caused more arrhythmias, blood pressure changes and desaturations. Mobilise as tolerated within usual safety criteria rather than pushing the intensity.",
+          "reference": {
+            "label": "TEAM Study Investigators and the ANZICS Clinical Trials Group; Hodgson CL, Bailey M, Bellomo R, et al. Early active mobilization during mechanical ventilation in the ICU. N Engl J Med 2022;387(19):1747-1758",
+            "url": "https://doi.org/10.1056/NEJMoa2209083"
+          },
+          "moduleId": "icu-care-bundles-infection-prevention"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "title": "Daily Quiz: 13 December 2026",
       "questions": [
