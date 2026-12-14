@@ -3,13 +3,23 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
+      "date": "2026-12-13",
+      "tag": "India",
+      "source": "Telangana Today and UNI, Telangana Director of Public Health bulletin (13 Dec 2026); The Hindu (13 Dec 2026)",
+      "title": "Telangana Nipah: no new cases or deaths on 13 Dec; door-to-door fever surveys ordered",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Sunday 13 Dec: all 75 samples tested that day were negative. The state bulletin puts the total at 382 people tested, 7 positive and 375 negative; the toll stays at five (three in Jagtial, two in Karimnagar). 579 contacts remain under monitoring (299 in home quarantine, 280 in hospital isolation). In Jagtial, one of the four positive patients is still being treated at a private hospital in Hyderabad, and none of the 57 close contacts in institutional quarantine has developed symptoms. The health minister ordered door-to-door fever surveys in affected and neighbouring villages, twice-daily health checks of contacts under the 21-day monitoring protocol, and reporting by private hospitals of every patient with ARDS or acute encephalitis syndrome. Samples have been taken from 33 bats; the source is still unconfirmed, and toddy sales stay suspended in Jagtial and Karimnagar until at least 15 Dec. Bedside lesson: no new case for a day does not end the alert, because contacts are watched for 21 days. Keep isolating and wearing PPE from the first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from these districts, their contacts, or after raw palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/no-new-nipah-cases-in-telangana",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-05-odisha-balasore-methanol",
       "date": "2026-12-12",
       "tag": "India",
-      "source": "The Hindu and The Daily Pioneer, Telangana health bulletin (12 Dec 2026); The Economic Times (12-13 Dec 2026)",
-      "title": "Telangana Nipah: seventh case confirmed in a quarantined Karimnagar contact; no new deaths",
-      "summary": "Telangana confirmed a seventh Nipah case on Saturday 12 Dec: a woman from Karimnagar who had been in institutional quarantine since 8 Dec, and whose contacts had been quarantined from the same date. Of 98 samples tested that day, 97 were negative; 307 people have been tested so far (7 positive). There were no new deaths, so the toll stays at five (three in Jagtial, two in Karimnagar). 579 people are in quarantine (299 at home, 280 in hospital isolation). The outbreak is still confined to Jagtial and Karimnagar. The state has suspended toddy collection and sale in the affected districts, collected samples from bat colonies and deployed a mobile BSL-3 lab; the index case and the source have not yet been confirmed. Haryana issued a state-wide advisory after three Sirsa residents died following an illness on their way back from Telangana; four suspected contacts at PGIMS Rohtak and 19 samples sent to NIV Pune tested negative. Karnataka and Andhra Pradesh have stepped up hospital preparedness. Bedside lesson: this case was picked up because contacts were quarantined and tested early, which is how chains of spread are cut. In fever with encephalitis or severe pneumonia in anyone from these districts, their contacts or recent travellers from there, or after raw palm sap or toddy, isolate and wear PPE from the first contact (N95 for aerosol-generating procedures), and inform the district surveillance officer before sending samples.",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-reports-seventh-nipah-case/article71808542.ece",
-      "moduleId": "icu-infections-stewardship-immunocompromised"
+      "source": "The New Indian Express (13 Dec 2026); News Odisha (13 Dec 2026)",
+      "title": "Odisha hooch tragedy: toll reaches 40 as another patient dies at SCB; judicial inquiry begins",
+      "summary": "Another patient from the Simulia (Balasore) methanol tragedy, Judhistir Barik of Sora, died at SCB Medical College, Cuttack, on Saturday 12 Dec, taking the toll to 40. Twenty-two of the deaths have been at SCB, where 13 patients were still being treated, nine of them in the ICU. Local media report higher unofficial counts. Forensic and post-mortem reports had already confirmed methanol. A one-member judicial commission led by retired Orissa High Court judge Justice Durga Prasanna Choudhury began its inquiry with a visit to the affected villages on 12 Dec and has three months to report; 17 people have been arrested. Bedside lesson: patients are still dying on ventilators and dialysis more than a week after drinking. In any illicit-liquor cluster, check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none), and arrange early haemodialysis for severe acidosis or visual symptoms.",
+      "url": "https://www.newindianexpress.com/states/odisha/2026/Dec/13/justice-choudhury-begins-probe-as-simulia-hooch-toll-rises-to-40",
+      "moduleId": "poisoning-approach-drug-overdoses"
     },
     {
       "id": "2026-12-12-who-sepsis-guideline",
@@ -42,16 +52,6 @@
       "moduleId": "ards-refractory-hypoxaemia"
     },
     {
-      "id": "2026-12-05-odisha-balasore-methanol",
-      "date": "2026-12-11",
-      "tag": "India",
-      "source": "ANI via Asianet Newsable, Odisha I&PR Department bulletin (11-12 Dec 2026); Odisha News Lens (11 Dec 2026)",
-      "title": "Odisha hooch tragedy: official toll reaches 39 as another patient dies at SCB",
-      "summary": "One more patient from the Simulia (Balasore) methanol tragedy died at SCB Medical College, Cuttack, on Friday 11 Dec. The Odisha government's evening bulletin put the official toll at 39. Of 442 people admitted since the tragedy, 27 were still being treated on Friday evening (21 at SCB and 6 at AIIMS Bhubaneswar), down from 39 in the 2 pm status report; no patients remain in Balasore or Bhadrak hospitals. Forensic reports had already confirmed methanol. The state has set up a judicial inquiry. Bedside lesson: deaths keep coming more than a week later among patients on ventilators and dialysis. In any illicit-liquor cluster, check an ABG and the anion and osmolar gaps in everyone exposed, start fomepizole (or ethanol if you have none), and arrange early haemodialysis for severe acidosis or visual symptoms.",
-      "url": "https://newsable.asianetnews.com/india/balasore-hooch-tragedy-death-toll-rises-to-39-odisha-probes-case-articleshow-otfgv8t",
-      "moduleId": "poisoning-approach-drug-overdoses"
-    },
-    {
       "id": "2026-12-12-intra-arterial-cooling-evt-stroke",
       "date": "2026-12-11",
       "tag": "Trial",
@@ -70,6 +70,16 @@
       "summary": "In this single-centre, double-blind US trial, 100 adults admitted with DKA got IV thiamine 200 mg or placebo every 12 hours for 2 days. Thiamine did not change the rise in bicarbonate over 24 hours (the primary outcome), or the duration of the insulin infusion. ICU stay was a little shorter with thiamine (median 1.2 vs 1.5 days), but that was a secondary outcome in a small trial. Bedside lesson: this doesn't change the DKA protocol (fluids, insulin, potassium). Keep giving thiamine to patients who need it for other reasons, such as alcohol use or malnutrition.",
       "url": "https://ccforum.biomedcentral.com/articles/10.1186/s13054-026-05952-8",
       "moduleId": "endocrine-metabolic-emergencies"
+    },
+    {
+      "id": "2026-12-14-tap-pcc-trauma",
+      "date": "2026-12-09",
+      "tag": "Trial",
+      "source": "Jansen JO et al., TAP Study Group. J Trauma Acute Care Surg, online 9 Dec 2026",
+      "title": "TAP trial: early empiric PCC in bleeding trauma patients increased deaths and dialysis-requiring AKI",
+      "summary": "In this double-blind trial, 868 injured patients predicted to need a large-volume transfusion got 4-factor prothrombin complex concentrate (2000 IU, or 3000 IU if 75 kg or more) or placebo early on, on top of usual care. Deaths within 6 hours were higher with PCC: 7.2% vs 4.1%. On the prespecified Bayesian analysis, the probability that PCC lowered mortality was only about 3% at 6 and 24 hours and 1.4% at 30 days. AKI needing renal replacement therapy was more common with PCC (relative risk 1.82), while thromboembolic events, ARDS and multiorgan failure did not differ. The trial stopped early because mortality and enrolment were lower than expected, and it was funded by the PCC manufacturer, several of whose staff are co-authors. Bedside lesson: don't give PCC empirically to a bleeding trauma patient. Use balanced blood-product resuscitation and early tranexamic acid, and keep PCC for its established uses, such as reversing warfarin in major bleeding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159597/",
+      "moduleId": "trauma-burns-environmental"
     },
     {
       "id": "2026-12-11-high-peep-hte-ards",

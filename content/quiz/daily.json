@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-15",
+      "title": "Daily Quiz: 15 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-15-1",
+          "stem": "A patient with an acute myocardial infarction is in cardiogenic shock, and early revascularisation (PCI) is planned. A colleague wants to start VA-ECMO routinely. What did the ECLS-SHOCK trial show?",
+          "options": [
+            "Routine VA-ECMO halved 30-day mortality",
+            "VA-ECMO lowered mortality only in patients over 75",
+            "No lower 30-day mortality (47.8% vs 49.0%), but more bleeding and vascular complications",
+            "VA-ECMO shortened the duration of mechanical ventilation by a week"
+          ],
+          "answerIndex": 2,
+          "explanation": "In 417 patients, early routine VA-ECMO didn't reduce 30-day death (47.8% vs 49.0%). Moderate or severe bleeding (23.4% vs 9.6%) and peripheral vascular complications needing intervention (11.0% vs 3.8%) were more common. Choose patients for ECMO individually rather than using it routinely.",
+          "reference": {
+            "label": "Thiele H, Zeymer U, Akin I, et al. Extracorporeal life support in infarct-related cardiogenic shock. N Engl J Med 2023;389(14):1286-1297",
+            "url": "https://doi.org/10.1056/NEJMoa2307227"
+          },
+          "moduleId": "ecmo-mechanical-circulatory-support"
+        },
+        {
+          "id": "2026-12-15-2",
+          "stem": "In the PARAMEDIC2 trial (8,014 out-of-hospital cardiac arrests), adrenaline was compared with saline placebo. What was the result?",
+          "options": [
+            "Higher 30-day survival (3.2% vs 2.4%), but no significant difference in survival with a favourable neurological outcome",
+            "No difference in any survival outcome",
+            "Adrenaline doubled survival with a good neurological outcome",
+            "Adrenaline lowered survival to hospital discharge"
+          ],
+          "answerIndex": 0,
+          "explanation": "Adrenaline raised 30-day survival (3.2% vs 2.4%, P=0.02), but survival with a good neurological outcome was not significantly different (2.2% vs 1.9%) because more survivors had severe brain injury (31.0% vs 17.8%). It remains part of ALS; the trial shows why early CPR and defibrillation matter most.",
+          "reference": {
+            "label": "Perkins GD, Ji C, Deakin CD, et al. A randomized trial of epinephrine in out-of-hospital cardiac arrest. N Engl J Med 2018;379(8):711-721",
+            "url": "https://doi.org/10.1056/NEJMoa1806842"
+          },
+          "moduleId": "cardiac-arrest-post-rosc"
+        },
+        {
+          "id": "2026-12-15-3",
+          "stem": "A farmer has organophosphorus insecticide poisoning and is being atropinised. What did the Sri Lankan randomised placebo-controlled trial of pralidoxime (2 g load, then 0.5 g/h) find?",
+          "options": [
+            "Pralidoxime halved mortality",
+            "Pralidoxime cut the need for intubation by a third",
+            "Pralidoxime helped only in dimethoate poisoning",
+            "No benefit: mortality was non-significantly higher with pralidoxime (24.8% vs 15.8%), and intubation rates were similar"
+          ],
+          "answerIndex": 3,
+          "explanation": "Pralidoxime reactivated red-cell acetylcholinesterase, but it didn't improve survival or reduce intubation (21.5% vs 21.1%), even in the chlorpyrifos and dimethoate subgroups. Early, adequate atropine and airway support are what save lives; don't delay them for an oxime.",
+          "reference": {
+            "label": "Eddleston M, Eyer P, Worek F, et al. Pralidoxime in acute organophosphorus insecticide poisoning: a randomised controlled trial. PLoS Med 2009;6(6):e1000104",
+            "url": "https://doi.org/10.1371/journal.pmed.1000104"
+          },
+          "moduleId": "agrochemical-household-poisons"
+        },
+        {
+          "id": "2026-12-15-4",
+          "stem": "An adult with acute hypoxaemic respiratory failure has just been admitted to the ICU on FiO₂ 0.6. In the HOT-ICU trial, what happened when oxygen was titrated to a PaO₂ of 60 mmHg rather than 90 mmHg?",
+          "options": [
+            "90-day mortality fell by 10%",
+            "No difference in 90-day mortality (42.9% vs 42.4%)",
+            "More ischaemic events with the lower target",
+            "More days alive without life support with the lower target"
+          ],
+          "answerIndex": 1,
+          "explanation": "In 2,888 patients, the lower target (PaO₂ 60 mmHg) didn't change 90-day mortality (42.9% vs 42.4%), days alive without life support, or serious adverse events. A PaO₂ of about 60-90 mmHg is reasonable; there's no benefit from pushing oxygen higher.",
+          "reference": {
+            "label": "Schjørring OL, Klitgaard TL, Perner A, et al. Lower or higher oxygenation targets for acute hypoxemic respiratory failure. N Engl J Med 2021;384(14):1301-1311",
+            "url": "https://doi.org/10.1056/NEJMoa2032510"
+          },
+          "moduleId": "oxygen-hfnc-niv"
+        },
+        {
+          "id": "2026-12-15-5",
+          "stem": "In the ANDROMEDA-SHOCK trial of early septic shock, resuscitation targeted to normalising capillary refill time (CRT) was compared with targeting lactate clearance. What was found?",
+          "options": [
+            "28-day mortality was 34.9% vs 43.4% (P=0.06, not significant), with less organ dysfunction at 72 h in the CRT group",
+            "CRT-targeted resuscitation caused more fluid overload and deaths",
+            "Lactate-targeted resuscitation significantly lowered mortality",
+            "There was no difference in any outcome, including SOFA score"
+          ],
+          "answerIndex": 0,
+          "explanation": "The CRT strategy didn't significantly reduce 28-day mortality (34.9% vs 43.4%, P=0.06), but SOFA at 72 h was lower (5.6 vs 6.6). CRT is quick, free and can be repeated every 30 minutes, so it is a useful bedside perfusion target alongside lactate.",
+          "reference": {
+            "label": "Hernández G, Ospina-Tascón GA, Damiani LP, et al. Effect of a resuscitation strategy targeting peripheral perfusion status vs serum lactate levels on 28-day mortality among patients with septic shock: the ANDROMEDA-SHOCK randomized clinical trial. JAMA 2019;321(7):654-664",
+            "url": "https://doi.org/10.1001/jama.2019.0071"
+          },
+          "moduleId": "haemodynamic-monitoring"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "Daily Quiz: 14 December 2026",
       "questions": [
