@@ -3,13 +3,23 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "tag": "India",
-      "source": "Telangana Today and UNI, Telangana Director of Public Health bulletin (13 Dec 2026); The Hindu (13 Dec 2026)",
-      "title": "Telangana Nipah: no new cases or deaths on 13 Dec; door-to-door fever surveys ordered",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Sunday 13 Dec: all 75 samples tested that day were negative. The state bulletin puts the total at 382 people tested, 7 positive and 375 negative; the toll stays at five (three in Jagtial, two in Karimnagar). 579 contacts remain under monitoring (299 in home quarantine, 280 in hospital isolation). In Jagtial, one of the four positive patients is still being treated at a private hospital in Hyderabad, and none of the 57 close contacts in institutional quarantine has developed symptoms. The health minister ordered door-to-door fever surveys in affected and neighbouring villages, twice-daily health checks of contacts under the 21-day monitoring protocol, and reporting by private hospitals of every patient with ARDS or acute encephalitis syndrome. Samples have been taken from 33 bats; the source is still unconfirmed, and toddy sales stay suspended in Jagtial and Karimnagar until at least 15 Dec. Bedside lesson: no new case for a day does not end the alert, because contacts are watched for 21 days. Keep isolating and wearing PPE from the first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from these districts, their contacts, or after raw palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/no-new-nipah-cases-in-telangana",
+      "source": "Telangana Today, UNI and Deccan Chronicle, Telangana Director of Public Health bulletin (14 Dec 2026); The Hindu (14 Dec 2026); Hindustan Times (14 Dec 2026)",
+      "title": "Telangana Nipah: second day without a new case on 14 Dec; toddy ban to be reviewed on 15 Dec",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Monday 14 Dec, the second day in a row: all 56 samples tested that day were negative. The state bulletin now puts the total at 438 people tested, 7 positive and 431 negative; the toll stays at five (three in Jagtial, two in Karimnagar). 579 contacts remain under monitoring (299 in home quarantine, 280 in hospital isolation). The bulletin advises avoiding raw toddy or unboiled palm sap (neera) and fallen or bat-bitten fruit, and seeking care early for fever, headache, cough, vomiting, drowsiness or breathlessness. The health minister said the temporary ban on toddy tapping and sale in Jagtial and Karimnagar stays until 15 Dec and will be reviewed that day, after consulting central experts; the source of the outbreak is still unconfirmed. Bedside lesson: two clear days do not end the alert, because contacts are watched for 21 days. Keep isolating and wearing PPE from the first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from these districts, their contacts, or after raw palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/page-1-3-no-fresh-nipah-cases-in-telangana",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-15-peitho-3-reduced-dose-alteplase-pe",
+      "date": "2026-12-14",
+      "tag": "Trial",
+      "source": "The Lancet (Sanchez et al., PEITHO-3, online 14 Dec 2026)",
+      "title": "PEITHO-3: half-dose alteplase did not beat anticoagulation alone in intermediate-risk pulmonary embolism",
+      "summary": "PEITHO-3 randomised 800 patients with intermediate-risk PE (RV:LV ratio above 1.0 on CT or echo, raised troponin, and at least one severity sign such as systolic BP below 110 mmHg, tachypnoea or hypoxaemia, or chronic heart failure) to reduced-dose alteplase (0.6 mg/kg, maximum 50 mg, over 15 min) or placebo, with full anticoagulation in both groups. Death, haemodynamic decompensation or symptomatic recurrent PE within 30 days occurred in 4% vs 5% (OR 0.69, p=0.29), and 30-day deaths were 2% in each group. Severe or life-threatening bleeding occurred in six patients on alteplase (2%, including two intracranial haemorrhages) and in none on placebo. Events were fewer than expected, so the trial had less power to show a difference. Bedside lesson: for a normotensive patient with RV strain and a raised troponin, start anticoagulation and watch closely in HDU or ICU. Don't give routine thrombolysis, even at reduced dose; keep rescue reperfusion for patients who decompensate.",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02412-8/fulltext",
+      "moduleId": "pe-tamponade-aortic-emergencies"
     },
     {
       "id": "2026-12-05-odisha-balasore-methanol",

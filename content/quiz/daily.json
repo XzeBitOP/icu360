@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-16",
+      "title": "Daily Quiz: 16 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-16-1",
+          "stem": "A senior resident plans to use a bougie as the first-line device for every emergency intubation in the ICU, saying it will raise first-pass success. In the BOUGIE trial of 1,102 critically ill adults, what happened with a bougie compared with an endotracheal tube plus stylet?",
+          "options": [
+            "First-attempt success rose from 70% to 90%",
+            "First-attempt success was similar (80.4% vs 83.0%, not significant)",
+            "Oesophageal intubation was ten times less common with the bougie",
+            "Severe hypoxaemia was halved with the bougie"
+          ],
+          "answerIndex": 1,
+          "explanation": "First-pass success was 80.4% with a bougie vs 83.0% with a stylet (P=0.27). Severe hypoxaemia (11.0% vs 8.8%) and oesophageal intubation (0.7% vs 0.9%) were similar. Either device is reasonable; the bougie remains an important rescue adjunct for a difficult view.",
+          "reference": {
+            "label": "Driver BE, Semler MW, Self WH, et al. Effect of use of a bougie vs endotracheal tube with stylet on successful intubation on the first attempt among critically ill patients undergoing tracheal intubation: a randomized clinical trial. JAMA 2021;326(24):2488-2497",
+            "url": "https://doi.org/10.1001/jama.2021.22002"
+          },
+          "moduleId": "airway-management"
+        },
+        {
+          "id": "2026-12-16-2",
+          "stem": "A 30-year-old arrives 90 minutes after a road traffic accident with an isolated head injury, GCS 13, and a small subdural haematoma on CT. There's no major extracranial bleeding. What did CRASH-3 show about tranexamic acid (1 g over 10 min, then 1 g over 8 h) given within 3 hours?",
+          "options": [
+            "It increased vascular occlusive events and seizures",
+            "It had no effect in any subgroup",
+            "Head-injury death fell in mild-to-moderate TBI (RR 0.78), with no rise in vascular occlusive events or seizures",
+            "It reduced death mainly in patients with GCS 3 and bilateral fixed pupils"
+          ],
+          "answerIndex": 2,
+          "explanation": "Overall, head-injury death within 3 h was 18.5% vs 19.8% (RR 0.94, not significant). In mild-to-moderate TBI, however, it fell (RR 0.78), and earlier treatment worked better; there was no benefit in severe TBI. Vascular occlusive events and seizures were similar. Give it early, within 3 hours.",
+          "reference": {
+            "label": "CRASH-3 trial collaborators. Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3): a randomised, placebo-controlled trial. Lancet 2019;394(10210):1713-1723",
+            "url": "https://doi.org/10.1016/S0140-6736(19)32233-0"
+          },
+          "moduleId": "raised-icp-neurotrauma-brain-death"
+        },
+        {
+          "id": "2026-12-16-3",
+          "stem": "A ventilated patient on noradrenaline for septic shock is due to start nutrition on day 1. In the NUTRIREA-2 trial, what did early full-calorie (isocaloric) enteral feeding show compared with early parenteral feeding in shocked ventilated adults?",
+          "options": [
+            "Enteral feeding lowered 28-day mortality by 10%",
+            "No difference in mortality or ICU-acquired infections, but more vomiting, diarrhoea, bowel ischaemia and colonic pseudo-obstruction with enteral feeding",
+            "Parenteral feeding caused more line infections and higher mortality",
+            "Enteral feeding cut ICU length of stay by a week"
+          ],
+          "answerIndex": 1,
+          "explanation": "28-day mortality was 37% (enteral) vs 35% (parenteral), and ICU-acquired infections 14% vs 16%. Vomiting, diarrhoea, bowel ischaemia (2% vs <1%) and acute colonic pseudo-obstruction were all more frequent with full enteral feeding. In shock, start enteral feeding cautiously at a low rate and watch for gut intolerance rather than pushing full calories early.",
+          "reference": {
+            "label": "Reignier J, Boisramé-Helms J, Brisard L, et al. Enteral versus parenteral early nutrition in ventilated adults with shock: a randomised, controlled, multicentre, open-label, parallel-group study (NUTRIREA-2). Lancet 2018;391(10116):133-143",
+            "url": "https://doi.org/10.1016/S0140-6736(17)32146-3"
+          },
+          "moduleId": "nutrition-metabolic-support"
+        },
+        {
+          "id": "2026-12-16-4",
+          "stem": "After initial resuscitation, a patient with septic shock in the ICU remains on noradrenaline. In the CLASSIC trial, IV fluid was restricted to severe hypoperfusion, losses, or a dehydration correction. Compared with standard fluid therapy, what was the result?",
+          "options": [
+            "90-day mortality was similar (42.3% vs 42.1%) despite about half the fluid volume",
+            "Restriction lowered 90-day mortality by a third",
+            "Restriction caused more AKI needing dialysis",
+            "Restriction increased serious adverse events"
+          ],
+          "answerIndex": 0,
+          "explanation": "The restrictive group received a median of 1,798 mL vs 3,811 mL in the ICU. 90-day mortality was 42.3% vs 42.1% (P=0.96), and serious adverse events were similar (29.4% vs 30.8%). After initial resuscitation, giving less fluid appears safe, so give each bolus for a clear reason.",
+          "reference": {
+            "label": "Meyhoff TS, Hjortrup PB, Wetterslev J, et al. Restriction of intravenous fluid in ICU patients with septic shock. N Engl J Med 2022;386(26):2459-2470",
+            "url": "https://doi.org/10.1056/NEJMoa2202707"
+          },
+          "moduleId": "sepsis-septic-shock"
+        },
+        {
+          "id": "2026-12-16-5",
+          "stem": "A 62-year-old with a spontaneous intracerebral haemorrhage has a systolic BP of 200 mmHg 3 hours after onset. In INTERACT2, what did intensive lowering to a systolic target below 140 mmHg within 1 hour show, compared with a target below 180 mmHg?",
+          "options": [
+            "It significantly reduced death or major disability at 90 days on the primary analysis",
+            "It doubled serious adverse events",
+            "It lowered mortality from 20% to 12%",
+            "Death or major disability was 52.0% vs 55.6% (P=0.06), with better functional scores on ordinal analysis and similar mortality and safety"
+          ],
+          "answerIndex": 3,
+          "explanation": "The primary outcome narrowly missed significance (OR 0.87, P=0.06). However, the ordinal modified Rankin analysis favoured intensive treatment (P=0.04), and mortality (11.9% vs 12.0%) and serious adverse events were similar. Early, smooth lowering towards about 140 mmHg is safe, but avoid large, abrupt drops.",
+          "reference": {
+            "label": "Anderson CS, Heeley E, Huang Y, et al. Rapid blood-pressure lowering in patients with acute intracerebral hemorrhage (INTERACT2). N Engl J Med 2013;368(25):2355-2365",
+            "url": "https://doi.org/10.1056/NEJMoa1214609"
+          },
+          "moduleId": "neuro-emergencies"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "title": "Daily Quiz: 15 December 2026",
       "questions": [
