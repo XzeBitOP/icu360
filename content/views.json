@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T00:53:51.171Z",
-  "week": "2026-W49",
+  "updatedAt": "2026-12-14T08:27:44.787Z",
+  "week": "2026-W50",
   "note": "Generated weekly by scripts/update-views.mjs. Counts are rounded down to the nearest 1,000; under 1,000 shows as New.",
   "modules": {},
   "topics": {},
   "tools": {},
   "topTopic": {
-    "moduleId": "renal-replacement-therapy",
-    "topicId": "crrt-anticoagulation",
-    "week": "2026-W49"
+    "moduleId": "sepsis-septic-shock",
+    "topicId": "hour-1-bundle",
+    "week": "2026-W50"
   }
 }
