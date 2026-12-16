@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-17",
+      "title": "Daily Quiz: 17 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-17-1",
+          "stem": "A 58-year-old with haematemesis and melaena is haemodynamically stable after initial resuscitation, with haemoglobin 8.2 g/dL. Endoscopy is planned. In the Villanueva trial of 921 patients with severe acute upper GI bleeding, what did a restrictive transfusion threshold (Hb below 7 g/dL) show compared with a liberal one (below 9 g/dL)?",
+          "options": [
+            "Higher 6-week mortality with the restrictive threshold",
+            "Better 6-week survival (95% vs 91%) and less rebleeding (10% vs 16%) with the restrictive threshold",
+            "No difference in any outcome",
+            "More adverse events with the restrictive threshold"
+          ],
+          "answerIndex": 1,
+          "explanation": "Restrictive transfusion gave better 6-week survival (HR for death 0.55), less further bleeding (10% vs 16%) and fewer adverse events (40% vs 48%); 51% of restrictive patients needed no transfusion at all. The benefit was clearest in Child-Pugh A/B cirrhosis. Transfuse at Hb below 7 g/dL unless the patient is exsanguinating or has active coronary ischaemia.",
+          "reference": {
+            "label": "Villanueva C, Colomo A, Bosch A, et al. Transfusion strategies for acute upper gastrointestinal bleeding. N Engl J Med 2013;368(1):11-21",
+            "url": "https://doi.org/10.1056/NEJMoa1211801"
+          },
+          "moduleId": "gi-bleeding-abdominal-emergencies"
+        },
+        {
+          "id": "2026-12-17-2",
+          "stem": "A 66-year-old with septic shock has a MAP of 67 mmHg on noradrenaline 0.2 µg/kg/min, with improving lactate and urine output. A colleague wants to push the target to 80–85 mmHg. What did SEPSISPAM (776 patients) find for a MAP target of 80–85 mmHg compared with 65–70 mmHg?",
+          "options": [
+            "Lower 28-day mortality with the higher target",
+            "No difference in 28-day mortality (36.6% vs 34.0%), but more new atrial fibrillation with the higher target",
+            "Less renal-replacement therapy in all patients with the higher target",
+            "More mesenteric ischaemia with the lower target"
+          ],
+          "answerIndex": 1,
+          "explanation": "28-day mortality (36.6% vs 34.0%) and 90-day mortality were similar, and serious adverse events did not differ, but new AF was more frequent with the higher target. Only the chronic hypertension subgroup needed less RRT, with no mortality difference. Start with a MAP of 65 mmHg and individualise from there.",
+          "reference": {
+            "label": "Asfar P, Meziani F, Hamel JF, et al. High versus low blood-pressure target in patients with septic shock. N Engl J Med 2014;370(17):1583-1593",
+            "url": "https://doi.org/10.1056/NEJMoa1312173"
+          },
+          "moduleId": "shock-vasoactive-support"
+        },
+        {
+          "id": "2026-12-17-3",
+          "stem": "A ventilated patient with pneumonia has improved on day 4 of meropenem, and procalcitonin has fallen from a peak of 12 to 2.0 ng/mL. In the SAPS trial (1,546 Dutch ICU patients), what discontinuation rule was used in the procalcitonin-guided arm, and what was the effect?",
+          "options": [
+            "Stop when PCT fell by at least 80% from peak or to 0.5 ng/mL or less; treatment was shorter (5 vs 7 days) with no excess mortality (28-day 20% vs 25%)",
+            "Stop only when PCT is undetectable; antibiotic use increased",
+            "Stop when CRP normalised; there was no change in antibiotic use",
+            "Stop at a fixed 3 days in all patients; mortality increased"
+          ],
+          "answerIndex": 0,
+          "explanation": "The non-binding advice was to stop antibiotics when PCT fell by 80% or more from its peak or to 0.5 µg/L or less. Median treatment fell from 7 to 5 days, and 28-day mortality was 20% vs 25% (ITT). PCT supports clinical judgement about stopping antibiotics, but should not be used alone to decide whether to start them.",
+          "reference": {
+            "label": "de Jong E, van Oers JA, Beishuizen A, et al. Efficacy and safety of procalcitonin guidance in reducing the duration of antibiotic treatment in critically ill patients: a randomised, controlled, open-label trial. Lancet Infect Dis 2016;16(7):819-827",
+            "url": "https://doi.org/10.1016/S1473-3099(16)00053-0"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-17-4",
+          "stem": "You start piperacillin-tazobactam for septic shock. A pharmacist suggests giving it as a continuous infusion (after a loading dose) instead of 30-minute boluses. In the BLING III trial of 7,031 ICU patients on piperacillin-tazobactam or meropenem, what was found?",
+          "options": [
+            "Continuous infusion significantly reduced 90-day mortality by 10%",
+            "Continuous infusion increased C. difficile and resistant organisms",
+            "90-day mortality was 24.9% vs 26.8% (P=0.08, not significant), with higher clinical cure (55.7% vs 50.0%) with continuous infusion",
+            "Intermittent dosing gave higher clinical cure"
+          ],
+          "answerIndex": 2,
+          "explanation": "The mortality difference (OR 0.91, 95% CI 0.81–1.01) did not reach significance, but clinical cure was higher with continuous infusion, and the confidence interval allows a meaningful benefit. Continuous or extended infusion after a loading dose is a reasonable choice; check line compatibility and drug stability.",
+          "reference": {
+            "label": "Dulhunty JM, Brett SJ, De Waele JJ, et al. Continuous vs intermittent β-lactam antibiotic infusions in critically ill patients with sepsis: the BLING III randomized clinical trial. JAMA 2024;332(8):629-637",
+            "url": "https://doi.org/10.1001/jama.2024.9779"
+          },
+          "moduleId": "icu-pharmacology-drug-infusions"
+        },
+        {
+          "id": "2026-12-17-5",
+          "stem": "A patient with early moderate-to-severe ARDS (PaO2/FiO2 120) is on low tidal volume and high PEEP. A resident proposes switching early to high-frequency oscillatory ventilation (HFOV). What did the OSCILLATE trial show?",
+          "options": [
+            "HFOV reduced mortality and should be used early",
+            "No difference in mortality but shorter ventilation with HFOV",
+            "HFOV improved survival only when PaO2/FiO2 was below 100",
+            "Early HFOV increased in-hospital mortality (47% vs 35%; RR 1.33), with more sedation, paralysis and vasopressor use"
+          ],
+          "answerIndex": 3,
+          "explanation": "OSCILLATE was stopped early after 548 patients: in-hospital mortality was 47% with HFOV vs 35% with the control strategy, regardless of baseline oxygenation. HFOV patients needed more midazolam, neuromuscular blockers and vasoactive drugs. Do not use routine early HFOV; prioritise lung-protective ventilation, proning and ECMO referral.",
+          "reference": {
+            "label": "Ferguson ND, Cook DJ, Guyatt GH, et al. High-frequency oscillation in early acute respiratory distress syndrome. N Engl J Med 2013;368(9):795-805",
+            "url": "https://doi.org/10.1056/NEJMoa1215554"
+          },
+          "moduleId": "ards-refractory-hypoxaemia"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "title": "Daily Quiz: 16 December 2026",
       "questions": [
