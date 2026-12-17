@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-19",
+      "title": "Daily Quiz: 19 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-19-1",
+          "stem": "A patient in cardiac arrest is still in ventricular fibrillation after three standard shocks. In the DOSE-VF trial of refractory VF, which strategy gave the highest survival to hospital discharge?",
+          "options": [
+            "Repeating standard shocks with the same pad position",
+            "Escalating to a single 360 J shock only",
+            "Double sequential external defibrillation (two defibrillators shocking in rapid sequence): 30.4% vs 13.3% with standard shocks",
+            "Stopping shocks and giving IV amiodarone alone"
+          ],
+          "answerIndex": 2,
+          "explanation": "Survival to discharge was 30.4% with double sequential defibrillation and 21.7% with a vector change (moving pads to anterior-posterior), vs 13.3% with standard defibrillation; double sequential also improved good neurological outcome. The trial was small (405 patients, stopped early due to COVID-19), but changing the pad vector or adding a second defibrillator are reasonable options in refractory VF.",
+          "reference": {
+            "label": "Cheskes S, Verbeek PR, Drennan IR, et al. Defibrillation strategies for refractory ventricular fibrillation. N Engl J Med 2022;387(21):1947-1956",
+            "url": "https://doi.org/10.1056/NEJMoa2207304"
+          },
+          "moduleId": "cardiac-arrest-post-rosc"
+        },
+        {
+          "id": "2026-12-19-2",
+          "stem": "A patient with moderate-to-severe ARDS (PaO2/FiO2 130) is on high PEEP. Should you routinely start a 48-hour cisatracurium infusion with deep sedation? What did the ROSE trial (1,006 patients) show?",
+          "options": [
+            "No difference in 90-day mortality (42.5% vs 42.8%) compared with usual care and lighter sedation; the paralysed group had more cardiovascular adverse events",
+            "Routine early cisatracurium lowered 90-day mortality",
+            "Cisatracurium increased mortality by 10%",
+            "Cisatracurium reduced ICU-acquired weakness"
+          ],
+          "answerIndex": 0,
+          "explanation": "ROSE was stopped for futility: 90-day mortality was 42.5% with early cisatracurium vs 42.8% with usual care and lighter sedation, and paralysed patients were less physically active and had more cardiovascular events. Use neuromuscular blockade selectively, for example for severe dyssynchrony or refractory hypoxaemia, not routinely.",
+          "reference": {
+            "label": "National Heart, Lung, and Blood Institute PETAL Clinical Trials Network; Moss M, Huang DT, Brower RG, et al. Early neuromuscular blockade in the acute respiratory distress syndrome. N Engl J Med 2019;380(21):1997-2008",
+            "url": "https://doi.org/10.1056/NEJMoa1901686"
+          },
+          "moduleId": "mechanical-ventilation"
+        },
+        {
+          "id": "2026-12-19-3",
+          "stem": "A patient at high risk of extubation failure (age over 65, heart failure, prolonged ventilation) is being extubated. In the Hernández trial of 604 high-risk patients, how did high-flow nasal oxygen compare with prophylactic NIV after extubation?",
+          "options": [
+            "High-flow was clearly inferior, with twice the reintubation rate",
+            "NIV reduced mortality",
+            "Neither was better than a standard face mask",
+            "High-flow was non-inferior for reintubation (22.8% vs 19.1%), was better tolerated, and gave a shorter ICU stay"
+          ],
+          "answerIndex": 3,
+          "explanation": "Reintubation was 22.8% with high-flow vs 19.1% with NIV, which met the non-inferiority margin; post-extubation respiratory failure was less frequent with high-flow (26.9% vs 39.8%). No high-flow patient needed the therapy withdrawn for adverse effects, vs 42.9% with NIV. High-flow is a reasonable alternative when NIV is poorly tolerated.",
+          "reference": {
+            "label": "Hernández G, Vaquero C, Colinas L, et al. Effect of postextubation high-flow nasal cannula vs noninvasive ventilation on reintubation and postextubation respiratory failure in high-risk patients: a randomized clinical trial. JAMA 2016;316(15):1565-1574",
+            "url": "https://doi.org/10.1001/jama.2016.14194"
+          },
+          "moduleId": "oxygen-hfnc-niv"
+        },
+        {
+          "id": "2026-12-19-4",
+          "stem": "A newly intubated patient needs sedation. A colleague proposes early dexmedetomidine as the main sedative for everyone. What did the SPICE III trial (about 4,000 ventilated patients) show?",
+          "options": [
+            "Early dexmedetomidine lowered 90-day mortality",
+            "90-day mortality was the same (29.1% in both groups); dexmedetomidine patients often needed extra propofol and had more bradycardia and hypotension",
+            "Dexmedetomidine alone achieved the sedation target in almost all patients",
+            "Dexmedetomidine increased delirium"
+          ],
+          "answerIndex": 1,
+          "explanation": "Death at 90 days was 29.1% in both groups. Most dexmedetomidine patients still needed propofol (64%), midazolam or both to reach the target, and bradycardia and hypotension were more common. Aim for light sedation with an analgesia-first approach, and choose dexmedetomidine or propofol for the individual patient.",
+          "reference": {
+            "label": "Shehabi Y, Howe BD, Bellomo R, et al. Early sedation with dexmedetomidine in critically ill patients. N Engl J Med 2019;380(26):2506-2517",
+            "url": "https://doi.org/10.1056/NEJMoa1904710"
+          },
+          "moduleId": "analgesia-sedation-delirium"
+        },
+        {
+          "id": "2026-12-19-5",
+          "stem": "A ventilated patient with ARDS is starting enteral feeding on day 1. The team debates low-volume 'trophic' feeds versus full-target feeds for the first week. What did the EDEN trial (1,000 patients with acute lung injury) show?",
+          "options": [
+            "Full feeding improved 60-day survival",
+            "Trophic feeding increased infections",
+            "Trophic feeding for up to 6 days gave similar ventilator-free days and 60-day mortality (23.2% vs 22.2%), with less vomiting and fewer high gastric residuals",
+            "Full feeding shortened ventilation by 5 days"
+          ],
+          "answerIndex": 2,
+          "explanation": "About 400 vs 1,300 kcal/day for the first 6 days made no difference to ventilator-free days (14.9 vs 15.0), 60-day mortality or infections, but full feeding caused more vomiting, high gastric residuals, constipation and hyperglycaemia. Starting low and building up over the first week is acceptable.",
+          "reference": {
+            "label": "National Heart, Lung, and Blood Institute ARDS Clinical Trials Network; Rice TW, Wheeler AP, Thompson BT, et al. Initial trophic vs full enteral feeding in patients with acute lung injury: the EDEN randomized trial. JAMA 2012;307(8):795-803",
+            "url": "https://doi.org/10.1001/jama.2012.137"
+          },
+          "moduleId": "nutrition-metabolic-support"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Daily Quiz: 18 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-18-1",
+          "stem": "You are about to intubate a hypoxaemic patient in the ICU and can choose a video laryngoscope or a direct (Macintosh) laryngoscope. What did the DEVICE trial (1,417 critically ill adults intubated in the ED or ICU) show?",
+          "options": [
+            "No difference in first-attempt success",
+            "Higher first-attempt success with the video laryngoscope (85.1% vs 70.8%), with similar severe complications",
+            "Higher first-attempt success but more oesophageal intubation with the video laryngoscope",
+            "Lower mortality at 28 days with direct laryngoscopy"
+          ],
+          "answerIndex": 1,
+          "explanation": "First-attempt success was 85.1% with video vs 70.8% with direct laryngoscopy (difference 14.3 points); severe complications (21.4% vs 20.9%), oesophageal intubation, dental injury and aspiration were similar. Most intubations were done by trainees, so a video laryngoscope is a sensible default for ICU intubation.",
+          "reference": {
+            "label": "Prekker ME, Driver BE, Trent SA, et al. Video versus direct laryngoscopy for tracheal intubation of critically ill adults. N Engl J Med 2023;389(5):418-429",
+            "url": "https://doi.org/10.1056/NEJMoa2301601"
+          },
+          "moduleId": "airway-management"
+        },
+        {
+          "id": "2026-12-18-2",
+          "stem": "A 70-year-old has E. coli bacteraemia from a urinary source. The isolate is ceftriaxone-resistant (likely ESBL) but reported susceptible to piperacillin-tazobactam and meropenem. What did the MERINO trial find for definitive therapy?",
+          "options": [
+            "Piperacillin-tazobactam was non-inferior to meropenem",
+            "Meropenem caused more C. difficile infection and more deaths",
+            "Both drugs were inferior to ceftriaxone at high dose",
+            "Piperacillin-tazobactam had higher 30-day mortality (12.3% vs 3.7%) and was not non-inferior, so meropenem is preferred"
+          ],
+          "answerIndex": 3,
+          "explanation": "In 379 patients with ceftriaxone-resistant E. coli or K. pneumoniae bloodstream infection, 30-day mortality was 12.3% with piperacillin-tazobactam vs 3.7% with meropenem, so non-inferiority was not shown. For serious ESBL infections, a carbapenem is the definitive drug of choice even if the lab reports pip-taz as susceptible.",
+          "reference": {
+            "label": "Harris PNA, Tambyah PA, Lye DC, et al. Effect of piperacillin-tazobactam vs meropenem on 30-day mortality for patients with E coli or Klebsiella pneumoniae bloodstream infection and ceftriaxone resistance: a randomized clinical trial. JAMA 2018;320(10):984-994",
+            "url": "https://doi.org/10.1001/jama.2018.12163"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-18-3",
+          "stem": "A 75-year-old is drowsy and vomiting with serum sodium 116 mmol/L. You plan 3% hypertonic saline. In the SALSA trial (178 patients with symptomatic hyponatraemia), how did rapid intermittent boluses compare with a slow continuous infusion?",
+          "options": [
+            "Overcorrection was similar (17.2% vs 24.2%, not significant), and boluses needed less re-lowering therapy (41.4% vs 57.1%)",
+            "Boluses caused significantly more overcorrection",
+            "Continuous infusion corrected sodium faster in the first hour",
+            "Boluses caused osmotic demyelination in 5% of patients"
+          ],
+          "answerIndex": 0,
+          "explanation": "Overcorrection did not differ significantly, but rapid intermittent boluses needed therapeutic re-lowering less often and reached the 1-hour target more often. Give 3% saline as boluses for symptomatic hyponatraemia, check sodium frequently, and still keep within the daily correction limit.",
+          "reference": {
+            "label": "Baek SH, Jo YH, Ahn S, et al. Risk of overcorrection in rapid intermittent bolus vs slow continuous infusion therapies of hypertonic saline for patients with symptomatic hyponatremia: the SALSA randomized clinical trial. JAMA Intern Med 2021;181(1):81-92",
+            "url": "https://doi.org/10.1001/jamainternmed.2020.5519"
+          },
+          "moduleId": "fluids-electrolytes"
+        },
+        {
+          "id": "2026-12-18-4",
+          "stem": "A patient is having a generalised tonic-clonic seizure for 7 minutes on the ward, and nobody has managed to get IV access yet. Based on the RAMPART trial, what is the best first step?",
+          "options": [
+            "Wait for IV access, then give IV lorazepam",
+            "Give IV phenytoin through the first line placed",
+            "Give intramuscular midazolam (10 mg in adults over 40 kg) straight away",
+            "Give rectal paracetamol and observe"
+          ],
+          "answerIndex": 2,
+          "explanation": "In RAMPART (893 patients in status epilepticus), seizures had stopped by ED arrival in 73.4% with IM midazolam vs 63.4% with IV lorazepam, because IM midazolam was given much sooner (median 1.2 vs 4.8 min to treatment). Intubation and recurrence rates were similar. Do not delay a benzodiazepine while looking for IV access.",
+          "reference": {
+            "label": "Silbergleit R, Durkalski V, Lowenstein D, et al. Intramuscular versus intravenous therapy for prehospital status epilepticus. N Engl J Med 2012;366(7):591-600",
+            "url": "https://doi.org/10.1056/NEJMoa1107494"
+          },
+          "moduleId": "neuro-emergencies"
+        },
+        {
+          "id": "2026-12-18-5",
+          "stem": "A young man arrives after a road crash with exsanguinating torso haemorrhage. A colleague suggests placing a REBOA balloon in the emergency department before he goes to theatre. What did the UK-REBOA trial show?",
+          "options": [
+            "REBOA halved 90-day mortality",
+            "REBOA did not reduce, and may have increased, 90-day mortality (54% vs 42%), with more early deaths from bleeding",
+            "REBOA reduced the need for laparotomy",
+            "REBOA improved survival only in pelvic fractures"
+          ],
+          "answerIndex": 1,
+          "explanation": "In 90 patients, 90-day mortality was 54% with REBOA plus standard care vs 42% with standard care alone (86.9% probability of harm), and deaths from bleeding were more frequent, mostly within 24 hours. Do not let REBOA delay definitive haemorrhage control; get the patient to theatre or interventional radiology.",
+          "reference": {
+            "label": "Jansen JO, Hudson J, Cochran C, et al. Emergency department resuscitative endovascular balloon occlusion of the aorta in trauma patients with exsanguinating hemorrhage: the UK-REBOA randomized clinical trial. JAMA 2023;330(19):1862-1871",
+            "url": "https://doi.org/10.1001/jama.2023.20850"
+          },
+          "moduleId": "trauma-burns-environmental"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "title": "Daily Quiz: 17 December 2026",
       "questions": [

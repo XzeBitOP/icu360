@@ -2,6 +2,26 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-17-remap-cap-oseltamivir",
+      "date": "2026-12-16",
+      "tag": "Trial",
+      "source": "The Lancet (REMAP-CAP Investigators, Murthy et al., online 16 Dec 2026)",
+      "title": "REMAP-CAP: oseltamivir did not help critically ill influenza patients, with a possible signal of harm",
+      "summary": "This is the first randomised trial of oseltamivir in critically ill patients. REMAP-CAP randomised 442 patients aged 12 or older with confirmed influenza who needed respiratory or cardiovascular support (139 sites, 18 countries, 2020-2026) to oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral. Recruitment stopped when both oseltamivir arms met the prespecified inferiority threshold. By day 90, 14% had died with no antiviral, 20% with 5 days and 19% with 10 days of oseltamivir (adjusted OR about 2.1 for each, with a 98% probability of harm); reported adverse events did not differ. Important limits: the trial was open-label and small, only 79 of 139 sites offered the no-antiviral arm, and outside experts and the Lancet editorial call the result 'a quandary, not a verdict'; the RECOVERY trial is still testing oseltamivir. Bedside lesson: do not treat oseltamivir as automatically life-saving in ventilated or shocked influenza patients, but follow your local and national (MoHFW) influenza guidance until guidelines are revised. This trial does not address early treatment in outpatients or ward patients.",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-08-telangana-nipah",
+      "date": "2026-12-16",
+      "tag": "India",
+      "source": "Telangana Today and The Hindu, Telangana Director of Public Health bulletin (16 Dec 2026); PTI",
+      "title": "Telangana Nipah: fourth day without a new case on 16 Dec; 65 more contacts released",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Wednesday 16 Dec, the fourth day in a row: all 36 samples tested that day were negative. The state bulletin now puts the total at 515 people tested, 7 positive and 508 negative, and the toll stays at five. 61 low-risk contacts finished home isolation and four high-risk contacts finished institutional quarantine, leaving 213 people in home quarantine and 276 in hospital isolation. After toddy curbs were eased on central (NJORT) advice, the public advisory now warns against 'unsafe or contaminated toddy' instead of all raw toddy and unboiled neera; the warnings about bat-bitten or fallen fruit and unprotected contact with sick people are unchanged. Bat-sample results from NIV Pune are still awaited, so the source is not confirmed. Bedside lesson: four clear days do not end the alert, because contacts are watched for 21 days. Keep isolating and wearing PPE from the first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/all-36-nipah-samples-test-negative",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
       "id": "2026-12-16-elso-aast-trauma-ecmo-guideline",
       "date": "2026-12-15",
       "tag": "Guideline",
@@ -12,14 +32,14 @@
       "moduleId": "trauma-burns-environmental"
     },
     {
-      "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-15",
+      "id": "2026-12-17-tamil-nadu-scrub-typhus",
+      "date": "2026-12-14",
       "tag": "India",
-      "source": "Telangana Today, Telangana Director of Public Health bulletin (15 Dec 2026); Telangana Today and Times of India, health minister's release on toddy curbs (15-16 Dec 2026)",
-      "title": "Telangana Nipah: third day without a new case on 15 Dec; toddy curbs eased",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Tuesday 15 Dec, the third day in a row: all 41 samples tested that day were negative. The state bulletin now puts the total at 479 people tested, 7 positive and 472 negative; the toll stays at five, and two patients are still being treated. 280 contacts remain in hospital isolation and 274 in home quarantine, after 25 low-risk contacts finished home isolation. On the advice of the central National Joint Outbreak Response Team (NJORT), the state lifted all toddy tapping and sales curbs in Karimnagar and allowed tapping across Jagtial. Sales stay banned for about a week in the affected Metpally and Raikal mandals while results from more than 110 bat samples sent to NIV Pune are awaited; the source is still unconfirmed. Tappers have been told to keep bats away from pots and storage vessels. Bedside lesson: three clear days do not end the alert, because contacts are watched for 21 days. Keep isolating and wearing PPE from the first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from these districts, their contacts, or after raw palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/no-new-nipah-cases-reported-in-telangana",
-      "moduleId": "icu-infections-stewardship-immunocompromised"
+      "source": "Dinamalar, quoting Tamil Nadu public health officials (14 Dec 2026); Tenkasi district collector's press release (10 Dec 2026)",
+      "title": "Tamil Nadu: scrub typhus rising in Chennai and nearby districts, now in towns and plains too",
+      "summary": "Tamil Nadu public health officials say scrub typhus is increasing, with more than 20 people a day affected in districts including Chennai, Kancheepuram, Tiruvallur, Chengalpattu, Ranipet, Vellore and Tenkasi. Cases were once mostly in hill areas, farmers and people living near scrub or forest, but are now also being seen in towns and plains. People with fever for more than two days are being tested, and officials warn that some patients develop heart, lung or kidney complications and can die despite antibiotics. The Tenkasi collector issued a public warning on 10 Dec. Bedside lesson: in any undifferentiated fever with low platelets, raised liver enzymes, hypoxaemia, shock or encephalopathy, search the groin, axillae and waistline for an eschar and start doxycycline early without waiting for the test result. For severe disease, the Indian INTREST trial favoured IV doxycycline plus IV azithromycin; beta-lactams do not cover Orientia.",
+      "url": "https://www.dinamalar.com/news/tamil-nadu-news/tuberculosis-cases-on-the-rise-in-tamil-nadu/4403454",
+      "moduleId": "tropical-monsoon-fevers"
     },
     {
       "id": "2026-12-15-peitho-3-reduced-dose-alteplase-pe",
