@@ -2,6 +2,26 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-18-fda-infusion-sets-lvp",
+      "date": "2026-12-17",
+      "tag": "Drug safety",
+      "source": "US FDA Letter to Health Care Providers (17 Dec 2026)",
+      "title": "FDA alert: long or complex IV infusion sets can cause over- or under-infusion on large-volume pumps",
+      "summary": "The US FDA warned hospitals and clinicians that certain IV administration sets can reduce the accuracy of large-volume infusion pumps and cause over-infusion, under-infusion, or missed and delayed treatment. Flow-restricting add-ons—inline filters (especially small-pore), Y-sites, check valves, and injection ports—can reduce delivery accuracy and delay occlusion alarms. Longer, wider-bore, or more compliant tubing holds more fluid, delays drug arrival and occlusion detection, and can deliver an unintended bolus when a blockage clears. The alert follows recent recalls affecting BD/Alaris (Class I) and Fresenius Kabi Ivenix (Class II) systems. Bedside lesson: use the shortest IV tubing with the fewest add-on components clinically needed, especially for critically ill patients or narrow-therapeutic-index drugs (vasopressors, insulin, sedatives), and verify throughout the infusion that the actual volume delivered matches the programmed rate.",
+      "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+      "moduleId": "icu-pharmacology-drug-infusions"
+    },
+    {
+      "id": "2026-12-08-telangana-nipah",
+      "date": "2026-12-17",
+      "tag": "India",
+      "source": "Hyderabad Mail and Telangana Today, Telangana Health Bulletin (17 Dec 2026)",
+      "title": "Telangana Nipah: fifth day without a new case on 17 Dec; 34 more samples negative",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Thursday 17 Dec, the fifth clear day in a row: all 34 samples tested that day were negative. Cumulative testing has reached 549 samples, with 542 negative and 7 positive, and the toll remains five. Quarantine numbers fell further to 187 people in home quarantine and 261 in hospital isolation (down from 213 and 276 on 16 Dec). Health officials continue surveillance, contact tracing and containment across affected areas, and neighbouring West Bengal has also issued a precautionary advisory against raw date palm sap and toddy. Bedside lesson: five clear days do not end the 21-day contact watch. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://hyderabadmail.com/nipah-virus-telangana-latest-update/",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
       "id": "2026-12-17-remap-cap-oseltamivir",
       "date": "2026-12-16",
       "tag": "Trial",
@@ -9,16 +29,6 @@
       "title": "REMAP-CAP: oseltamivir did not help critically ill influenza patients, with a possible signal of harm",
       "summary": "This is the first randomised trial of oseltamivir in critically ill patients. REMAP-CAP randomised 442 patients aged 12 or older with confirmed influenza who needed respiratory or cardiovascular support (139 sites, 18 countries, 2020-2026) to oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral. Recruitment stopped when both oseltamivir arms met the prespecified inferiority threshold. By day 90, 14% had died with no antiviral, 20% with 5 days and 19% with 10 days of oseltamivir (adjusted OR about 2.1 for each, with a 98% probability of harm); reported adverse events did not differ. Important limits: the trial was open-label and small, only 79 of 139 sites offered the no-antiviral arm, and outside experts and the Lancet editorial call the result 'a quandary, not a verdict'; the RECOVERY trial is still testing oseltamivir. Bedside lesson: do not treat oseltamivir as automatically life-saving in ventilated or shocked influenza patients, but follow your local and national (MoHFW) influenza guidance until guidelines are revised. This trial does not address early treatment in outpatients or ward patients.",
       "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext",
-      "moduleId": "icu-infections-stewardship-immunocompromised"
-    },
-    {
-      "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-16",
-      "tag": "India",
-      "source": "Telangana Today and The Hindu, Telangana Director of Public Health bulletin (16 Dec 2026); PTI",
-      "title": "Telangana Nipah: fourth day without a new case on 16 Dec; 65 more contacts released",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Wednesday 16 Dec, the fourth day in a row: all 36 samples tested that day were negative. The state bulletin now puts the total at 515 people tested, 7 positive and 508 negative, and the toll stays at five. 61 low-risk contacts finished home isolation and four high-risk contacts finished institutional quarantine, leaving 213 people in home quarantine and 276 in hospital isolation. After toddy curbs were eased on central (NJORT) advice, the public advisory now warns against 'unsafe or contaminated toddy' instead of all raw toddy and unboiled neera; the warnings about bat-bitten or fallen fruit and unprotected contact with sick people are unchanged. Bat-sample results from NIV Pune are still awaited, so the source is not confirmed. Bedside lesson: four clear days do not end the alert, because contacts are watched for 21 days. Keep isolating and wearing PPE from the first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/all-36-nipah-samples-test-negative",
       "moduleId": "icu-infections-stewardship-immunocompromised"
     },
     {
