@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-20",
+      "title": "Daily Quiz: 20 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-20-1",
+          "stem": "A 28-year-old man with confirmed dengue is on day 5, afebrile, and has no bleeding. His platelet count is 18 ×10⁹/L. A colleague wants to transfuse platelets to prevent bleeding. What did the Lye trial (372 adults with dengue and platelets ≤ 20 ×10⁹/L) show about prophylactic platelet transfusion?",
+          "options": [
+            "It did not reduce clinical bleeding compared with supportive care alone (21% vs 26%) and caused more adverse events",
+            "It halved clinical bleeding, so it should be given routinely",
+            "It reduced bleeding only in patients over 60",
+            "It increased bleeding through platelet activation"
+          ],
+          "answerIndex": 0,
+          "explanation": "Prophylactic platelet transfusion was not superior to supportive care for preventing bleeding (21% vs 26%) and was linked to more adverse events, including anaphylaxis, TRALI and fluid overload; transfuse platelets for significant bleeding or before invasive procedures, not for the count alone.",
+          "reference": {
+            "label": "Lye DC, Archuleta S, Syed-Omar SF, et al. Prophylactic platelet transfusion plus supportive care versus supportive care alone in adults with dengue and thrombocytopenia: a multicentre, open-label, randomised, superiority trial. Lancet 2017;389(10079):1611-1618",
+            "url": "https://doi.org/10.1016/S0140-6736(17)30269-6"
+          },
+          "moduleId": "tropical-monsoon-fevers"
+        },
+        {
+          "id": "2026-12-20-2",
+          "stem": "You have to tell a family that their father has died after a prolonged ICU stay. Using the SPIKES six-step protocol for breaking bad news, what should you do first after setting up a private meeting?",
+          "options": [
+            "Give a clear medical summary of everything that was done",
+            "Ask what the family already understands about his condition",
+            "Offer statistics about the prognosis",
+            "Move straight to decisions about organ donation"
+          ],
+          "answerIndex": 1,
+          "explanation": "SPIKES starts with Setting, then Perception: ask what the patient or family already knows or understands before giving information, then Invitation, Knowledge, Emotions, and Strategy and summary.",
+          "reference": {
+            "label": "Baile WF, Buckman R, Lenzi R, Glober G, Beale EA, Kudelka AP. SPIKES—a six-step protocol for delivering bad news: application to the patient with cancer. Oncologist 2000;5(4):302-311",
+            "url": "https://doi.org/10.1634/theoncologist.5-4-302"
+          },
+          "moduleId": "ethics-communication-palliative-care"
+        },
+        {
+          "id": "2026-12-20-3",
+          "stem": "A critically ill patient accepted for ICU admission is waiting in the emergency department because no ICU bed is free yet. In the DELAY-ED study (over 50,000 ICU admissions from the ED), what was linked to an ED stay of 6 hours or more before ICU transfer?",
+          "options": [
+            "No difference in outcomes once the patient reached the ICU",
+            "A shorter ICU stay",
+            "Higher ICU mortality (10.7% vs 8.4%) and hospital mortality (17.4% vs 12.9%), and a longer hospital stay",
+            "Higher mortality only in trauma patients"
+          ],
+          "answerIndex": 2,
+          "explanation": "Boarding in the ED for 6 hours or more before ICU transfer was associated with higher ICU and hospital mortality and a longer hospital stay; start ICU-level care where the patient is and keep escalating for a bed.",
+          "reference": {
+            "label": "Chalfin DB, Trzeciak S, Likourezos A, Baumann BM, Dellinger RP; DELAY-ED study group. Impact of delayed transfer of critically ill patients from the emergency department to the intensive care unit. Crit Care Med 2007;35(6):1477-1483",
+            "url": "https://doi.org/10.1097/01.CCM.0000266585.74905.5A"
+          },
+          "moduleId": "deteriorating-patient-icu-triage"
+        },
+        {
+          "id": "2026-12-20-4",
+          "stem": "On the morning ICU round, the nurse and the resident give different answers when asked what today's goals are for a ventilated patient. Which change improved this in Pronovost's daily goals study in a surgical ICU?",
+          "options": [
+            "Longer rounds with more detailed verbal discussion",
+            "A weekly multidisciplinary meeting instead of daily rounds",
+            "Handing the round over to the consultant only",
+            "A daily goals form listing the day's targets and tasks for each patient, which raised understanding of the day's goals from under 10% to over 95%"
+          ],
+          "answerIndex": 3,
+          "explanation": "With a daily goals form, the share of residents and nurses who understood the day's goals rose from less than 10% to more than 95%, and mean ICU length of stay fell from 2.2 to 1.1 days.",
+          "reference": {
+            "label": "Pronovost P, Berenholtz S, Dorman T, Lipsett PA, Simmonds T, Haraden C. Improving communication in the ICU using daily goals. J Crit Care 2003;18(2):71-75",
+            "url": "https://doi.org/10.1053/jcrc.2003.50008"
+          },
+          "moduleId": "handover-transport-icu-safety"
+        },
+        {
+          "id": "2026-12-20-5",
+          "stem": "A 72-year-old man with sudden severe back pain and a brief collapse is now conscious with BP 88/60. Bedside ultrasound shows an abdominal aorta of 7 cm, and a ruptured aneurysm is suspected. While he waits for the vascular team, what resuscitation approach do the ESVS 2024 guidelines recommend?",
+          "options": [
+            "Give large volumes of crystalloid to bring the systolic BP above 120 mmHg",
+            "Start a noradrenaline infusion to reach a MAP of 85 mmHg",
+            "Give no fluids at all, even if he loses consciousness",
+            "Permissive hypotension: avoid aggressive fluid resuscitation until the aorta is controlled, and use blood products if resuscitation is needed"
+          ],
+          "answerIndex": 3,
+          "explanation": "ESVS 2024 recommends permissive hypotension for ruptured AAA (Class I): vigorous fluid resuscitation to a normal BP can worsen bleeding, so fluids are limited until aortic control and resuscitation preferably uses blood and blood products.",
+          "reference": {
+            "label": "Wanhainen A, Van Herzeele I, Bastos Goncalves F, et al. European Society for Vascular Surgery (ESVS) 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms. Eur J Vasc Endovasc Surg 2024;67(2):192-331",
+            "url": "https://doi.org/10.1016/j.ejvs.2023.11.002"
+          },
+          "moduleId": "pe-tamponade-aortic-emergencies"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "title": "Daily Quiz: 19 December 2026",
       "questions": [

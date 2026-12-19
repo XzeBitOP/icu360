@@ -2,6 +2,26 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-08-telangana-nipah",
+      "date": "2026-12-18",
+      "tag": "India",
+      "source": "Telangana Today and Times of India (PTI), Telangana Director of Public Health bulletin (18 Dec 2026)",
+      "title": "Telangana Nipah: sixth day without a new case on 18 Dec; 20 more samples negative",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Friday 18 Dec, the sixth clear day in a row: all 20 samples tested that day were negative. Cumulative testing has reached 569 samples, with 562 negative and 7 positive, and the toll remains five. Quarantine numbers were unchanged from 17 Dec, with 187 people in home quarantine and 261 in hospital isolation. The health department says strict surveillance and containment continue, and repeats its advice to avoid unsafe or contaminated toddy, fallen, damaged or bat-bitten fruit, and unprotected close contact with sick people, and to seek care early for fever, headache, cough, vomiting, drowsiness or breathing difficulty. Bedside lesson: six clear days do not end the 21-day contact watch. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/no-new-nipah-cases-on-friday",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-19-aha-asa-ich-guideline-2026",
+      "date": "2026-12-17",
+      "tag": "Guideline",
+      "source": "Stroke (Ziai et al., AHA/ASA, online 17 Dec 2026); AHA newsroom (17 Dec 2026)",
+      "title": "AHA/ASA 2026 ICH guideline: treat brain bleeds as a 'Code ICH', with fast BP control and reversal",
+      "summary": "The American Heart Association/American Stroke Association published its 2026 guideline on spontaneous intracerebral haemorrhage (ICH), replacing the 2022 version. It asks hospitals to run standardised 'Code ICH' bundled-care protocols with time targets from emergency department arrival: brain imaging within 25 minutes, and the first blood pressure drug, reversal of anticoagulation (when needed) and a neurosurgery consultation each within 60 minutes. For most patients with mild-to-moderate ICH presenting within 6 hours and a systolic BP of 140-220 mmHg, it recommends lowering systolic BP to 130-140 mmHg within 30 minutes of starting treatment; if the initial systolic BP is above 220 mmHg, a slower reduction can be considered. Other key points: minimally invasive surgery within 24-48 hours can improve recovery in selected patients under 80 with lobar ICH (volume 30-80 mL, GCS 5-14), but not clearly for deep ICH; urgent surgery is preferred for cerebellar ICH with deterioration, brainstem compression, hydrocephalus or volume of 15 mL or more; and initial aggressive, guideline-based care is advised for all ICH patients unless they had previously documented treatment limits. Bedside lesson: treat ICH like a stroke code. Get the CT quickly, start BP lowering and anticoagulant reversal within the hour, and call neurosurgery early for lobar or cerebellar bleeds or a falling GCS.",
+      "url": "https://doi.org/10.1161/STR.0000000000000541",
+      "moduleId": "neuro-emergencies"
+    },
+    {
       "id": "2026-12-18-fda-infusion-sets-lvp",
       "date": "2026-12-17",
       "tag": "Drug safety",
@@ -10,16 +30,6 @@
       "summary": "The US FDA warned hospitals and clinicians that certain IV administration sets can reduce the accuracy of large-volume infusion pumps and cause over-infusion, under-infusion, or missed and delayed treatment. Flow-restricting add-ons—inline filters (especially small-pore), Y-sites, check valves, and injection ports—can reduce delivery accuracy and delay occlusion alarms. Longer, wider-bore, or more compliant tubing holds more fluid, delays drug arrival and occlusion detection, and can deliver an unintended bolus when a blockage clears. The alert follows recent recalls affecting BD/Alaris (Class I) and Fresenius Kabi Ivenix (Class II) systems. Bedside lesson: use the shortest IV tubing with the fewest add-on components clinically needed, especially for critically ill patients or narrow-therapeutic-index drugs (vasopressors, insulin, sedatives), and verify throughout the infusion that the actual volume delivered matches the programmed rate.",
       "url": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
       "moduleId": "icu-pharmacology-drug-infusions"
-    },
-    {
-      "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-17",
-      "tag": "India",
-      "source": "Hyderabad Mail and Telangana Today, Telangana Health Bulletin (17 Dec 2026)",
-      "title": "Telangana Nipah: fifth day without a new case on 17 Dec; 34 more samples negative",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Thursday 17 Dec, the fifth clear day in a row: all 34 samples tested that day were negative. Cumulative testing has reached 549 samples, with 542 negative and 7 positive, and the toll remains five. Quarantine numbers fell further to 187 people in home quarantine and 261 in hospital isolation (down from 213 and 276 on 16 Dec). Health officials continue surveillance, contact tracing and containment across affected areas, and neighbouring West Bengal has also issued a precautionary advisory against raw date palm sap and toddy. Bedside lesson: five clear days do not end the 21-day contact watch. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://hyderabadmail.com/nipah-virus-telangana-latest-update/",
-      "moduleId": "icu-infections-stewardship-immunocompromised"
     },
     {
       "id": "2026-12-17-remap-cap-oseltamivir",
