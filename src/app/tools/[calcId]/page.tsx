@@ -8,6 +8,7 @@ import { Views, muted } from "@/components/ui";
 import { Inline } from "@/components/Markdown";
 import { CalculatorView } from "@/components/client/CalculatorView";
 import { InfusionCalculator, InfusionTitle } from "@/components/client/InfusionCalculator";
+import { EgfrCalculator } from "@/components/client/EgfrCalculator";
 import { SavedButton } from "@/components/client/SavedButton";
 import { ViewTracker } from "@/components/client/Tracking";
 import Link from "next/link";
@@ -32,6 +33,7 @@ export default async function CalcPage({ params }: { params: Promise<Params> }) 
   if (!c) notFound();
   const views = getViews();
   const infusion = c.id === "infusion-rate-weight-min";
+  const isEgfr = c.id === "egfr";
   const usedIn = getModules().flatMap((m) => m.topics.filter((t) => t.calculatorIds.includes(c.id) || (t.bedside.doseCards ?? []).some((d) => d.calculatorId === c.id)).map((t) => ({ m, t }))).slice(0, 6);
   return (
     <>
@@ -45,7 +47,7 @@ export default async function CalcPage({ params }: { params: Promise<Params> }) 
         meta={<div className="mt-3"><Views n={views.tools[c.id]} /></div>}
       />
       <Main className="space-y-5 max-w-[640px]">
-        {infusion ? <InfusionCalculator /> : <CalculatorView calc={c} />}
+        {infusion ? <InfusionCalculator /> : isEgfr ? <EgfrCalculator calc={c} /> : <CalculatorView calc={c} />}
         {c.notes ? <div className="glass rounded-[20px] px-4 py-3.5 text-[13.5px] leading-relaxed"><p className={`${muted} text-[12px] mb-1`}>Notes</p><Inline text={c.notes} /></div> : null}
         {c.references.length ? (
           <section className="glass rounded-[22px] p-4">

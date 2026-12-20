@@ -238,6 +238,7 @@ const CALC_TITLES: Record<string, string> = {
   "winters-formula": "Winter's formula calculator (expected PaCO₂)",
   "delta-ratio": "Delta ratio calculator",
   "corrected-sodium-glucose": "Corrected sodium calculator (glucose)",
+  egfr: "eGFR calculator (CKD-EPI 2021)",
   "creatinine-clearance-cg": "Creatinine clearance calculator (Cockcroft-Gault)",
   fena: "FENa calculator (fractional excretion of sodium)",
   "mean-arterial-pressure": "MAP calculator (mean arterial pressure)",

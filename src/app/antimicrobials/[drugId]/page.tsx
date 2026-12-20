@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { breadcrumbDoc, drugJsonLd, pageMeta } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { Syringe } from "lucide-react";
+import { Calculator, Syringe } from "lucide-react";
 import type { ReactNode } from "react";
 import { PageHeader, Main } from "@/components/Shell";
 import { AiButton } from "@/components/client/ai/AiTutor";
@@ -12,6 +12,7 @@ import { Callout, Chip, muted } from "@/components/ui";
 import { SavedButton } from "@/components/client/SavedButton";
 import { ShareButton } from "@/components/client/ShareButton";
 import { ANTIMICROBIALS, getAntimicrobial, generationOf, isInvestigational } from "@/lib/antimicrobials";
+import { needsEgfrCorrelation } from "@/lib/egfr";
 
 type Params = { drugId: string };
 export function generateStaticParams(): Params[] {
@@ -49,11 +50,51 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
-function DoseRow({ label, value, strong, first }: { label: string; value: string | null; strong?: boolean; first?: boolean }) {
+const RENAL_TOKEN_RE = /\b(eGFR|CrCl|GFR)\b/g;
+
+function linkRenalTokens(text: string, egfrHref: string): ReactNode {
+  const parts = text.split(RENAL_TOKEN_RE);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) =>
+    i % 2 === 1 ? (
+      <Link
+        key={i}
+        href={egfrHref}
+        className="font-semibold text-brand-700 dark:text-glow-teal underline decoration-brand-500/60 dark:decoration-glow-teal/60 underline-offset-2 hover:opacity-80"
+        title="Open eGFR calculator"
+      >
+        {part}
+      </Link>
+    ) : (
+      part
+    )
+  );
+}
+
+function DoseRow({
+  label,
+  value,
+  strong,
+  first,
+  action,
+  egfrHref,
+}: {
+  label: string;
+  value: string | null;
+  strong?: boolean;
+  first?: boolean;
+  action?: ReactNode;
+  egfrHref?: string;
+}) {
   return (
     <div className={`px-4 py-3 ${first ? "" : "border-t border-ink-200/70 dark:border-white/10"}`}>
-      <dt className={`${muted} text-[12px]`}>{label}</dt>
-      <dd className={`mt-0.5 text-[14px] leading-snug ${value ? (strong ? "font-mono font-semibold text-[14.5px] text-brand-700 dark:text-glow-teal" : "font-medium") : muted}`}>{value ?? "No specific guidance in source — see label."}</dd>
+      <div className="flex items-center justify-between gap-2">
+        <dt className={`${muted} text-[12px]`}>{label}</dt>
+        {action}
+      </div>
+      <dd className={`mt-0.5 text-[14px] leading-snug ${value ? (strong ? "font-mono font-semibold text-[14.5px] text-brand-700 dark:text-glow-teal" : "font-medium") : muted}`}>
+        {value ? (egfrHref ? linkRenalTokens(value, egfrHref) : value) : "No specific guidance in source — see label."}
+      </dd>
     </div>
   );
 }
@@ -63,6 +104,8 @@ export default async function AntimicrobialPage({ params }: { params: Promise<Pa
   if (!a) notFound();
   const inv = isInvestigational(a);
   const gen = generationOf(a.subclass);
+  const egfrHref = `/tools/egfr?from=${a.id}&drug=${encodeURIComponent(a.name)}`;
+  const showEgfrButton = needsEgfrCorrelation(a.dose.renal);
   return (
     <>
       <JsonLd data={breadcrumbDoc([{ name: "ICU 360", path: "/" }, { name: "Antimicrobials", path: "/antimicrobials" }, { name: a.name, path: `/antimicrobials/${a.id}` }])} />
@@ -96,9 +139,24 @@ export default async function AntimicrobialPage({ params }: { params: Promise<Pa
               {a.approvalStatus.startsWith("Approved") ? null : <Chip className="ml-auto text-warn dark:text-warn-bright">{a.approvalStatus}</Chip>}
             </div>
             <dl>
-              <DoseRow first label="Adult dose" value={a.dose.adult} strong />
-              <DoseRow label="Severe infection / ICU" value={a.dose.severeICU} strong />
-              <DoseRow label="Renal adjustment" value={a.dose.renal} />
+              <DoseRow first label="Adult dose" value={a.dose.adult} strong egfrHref={egfrHref} />
+              <DoseRow label="Severe infection / ICU" value={a.dose.severeICU} strong egfrHref={egfrHref} />
+              <DoseRow
+                label="Renal adjustment"
+                value={a.dose.renal}
+                egfrHref={egfrHref}
+                action={
+                  showEgfrButton ? (
+                    <Link
+                      href={egfrHref}
+                      className="glass-chip inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11.5px] font-semibold text-brand-700 dark:text-glow-teal hover:opacity-90 transition-opacity"
+                    >
+                      <Calculator className="w-3.5 h-3.5 shrink-0" strokeWidth={2.1} aria-hidden="true" />
+                      <span>eGFR</span>
+                    </Link>
+                  ) : null
+                }
+              />
               <DoseRow label="Hepatic adjustment" value={a.dose.hepatic} />
             </dl>
           </section>

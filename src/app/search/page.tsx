@@ -6,7 +6,7 @@ import { QUICK } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
   title: "Search",
-  description: "Search 40 ICU modules, drugs, algorithms and 50 calculators.",
+  description: "Search 40 ICU modules, drugs, algorithms and 51 calculators.",
   path: "/search",
   index: false,
   follow: true,

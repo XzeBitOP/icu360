@@ -8,8 +8,8 @@ import type { CalculatorsFile } from "../src/lib/content-types";
 const file = JSON.parse(fs.readFileSync(path.join(__dirname, "../content/shared/calculators.json"), "utf8")) as CalculatorsFile;
 
 describe("calculators.json", () => {
-  it("has 50 calculators", () => {
-    expect(file.calculators.length).toBe(50);
+  it("has 51 calculators", () => {
+    expect(file.calculators.length).toBe(51);
   });
   for (const c of file.calculators) {
     it(`${c.id}: worked example matches (validate.py tolerance)`, () => {

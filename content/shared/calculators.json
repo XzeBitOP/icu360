@@ -1705,7 +1705,7 @@
           "label": "Albumin",
           "type": "number",
           "unit": "g/dL",
-          "default": 2.0
+          "default": 2
         }
       ],
       "formula": "na - (cl + hco3) + 2.5 * (4 - alb)",
@@ -1738,7 +1738,7 @@
           "na": 138,
           "cl": 108,
           "hco3": 18,
-          "alb": 2.0
+          "alb": 2
         },
         "expected": 17
       }
@@ -2181,7 +2181,7 @@
           "weight": 70,
           "tbwFactor": 0.6
         },
-        "expected": 6.0
+        "expected": 6
       },
       "notes": "Add ongoing losses. In chronic hypernatraemia lower Na by ≤ 10-12 mmol/L per 24 h."
     },
@@ -2244,6 +2244,116 @@
         },
         "expected": 8.8
       }
+    },
+    {
+      "id": "egfr",
+      "name": "eGFR (CKD-EPI 2021)",
+      "category": "renal",
+      "description": "Estimated glomerular filtration rate using the race-free CKD-EPI 2021 creatinine equation (mL/min/1.73 m²), with optional Cockcroft-Gault CrCl for antibiotic renal dosing.",
+      "inputs": [
+        {
+          "id": "cr",
+          "label": "Serum creatinine",
+          "type": "number",
+          "unit": "mg/dL",
+          "default": 1.2,
+          "min": 0.1,
+          "max": 30
+        },
+        {
+          "id": "age",
+          "label": "Age",
+          "type": "number",
+          "unit": "years",
+          "default": 60,
+          "min": 18,
+          "max": 120
+        },
+        {
+          "id": "sex",
+          "label": "Sex",
+          "type": "select",
+          "options": [
+            {
+              "label": "Male",
+              "value": 0
+            },
+            {
+              "label": "Female",
+              "value": 1
+            }
+          ],
+          "default": 0
+        }
+      ],
+      "formula": "142 * Math.pow(Math.min(cr / (0.9 - 0.2 * sex), 1), -0.302 + 0.061 * sex) * Math.pow(Math.max(cr / (0.9 - 0.2 * sex), 1), -1.2) * Math.pow(0.9938, age) * (1 + 0.012 * sex)",
+      "output": {
+        "label": "eGFR",
+        "unit": "mL/min/1.73 m²",
+        "decimals": 0
+      },
+      "interpretation": [
+        {
+          "label": "G5 · Kidney failure (< 15)",
+          "severity": "critical",
+          "max": 15
+        },
+        {
+          "label": "G4 · Severely decreased (15–29)",
+          "severity": "severe",
+          "min": 15,
+          "max": 30
+        },
+        {
+          "label": "G3b · Moderately to severely decreased (30–44)",
+          "severity": "moderate",
+          "min": 30,
+          "max": 45
+        },
+        {
+          "label": "G3a · Mildly to moderately decreased (45–59)",
+          "severity": "moderate",
+          "min": 45,
+          "max": 60
+        },
+        {
+          "label": "G2 · Mildly decreased (60–89)",
+          "severity": "mild",
+          "min": 60,
+          "max": 90
+        },
+        {
+          "label": "G1 · Normal or high (≥ 90)",
+          "severity": "normal",
+          "min": 90
+        }
+      ],
+      "references": [
+        {
+          "citation": "Inker LA, Eneanya ND, Coresh J, et al. New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race. N Engl J Med 2021;385:1737-1749.",
+          "url": "https://doi.org/10.1056/NEJMoa2102953",
+          "year": 2021
+        },
+        {
+          "citation": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117-S314.",
+          "url": "https://doi.org/10.1016/j.kint.2023.10.018",
+          "year": 2024
+        },
+        {
+          "citation": "Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron 1976;16:31-41.",
+          "url": "https://doi.org/10.1159/000180580",
+          "year": 1976
+        }
+      ],
+      "example": {
+        "inputs": {
+          "cr": 1.2,
+          "age": 60,
+          "sex": 0
+        },
+        "expected": 69.23
+      },
+      "notes": "Assumes steady-state serum creatinine. Unreliable in acute kidney injury (AKI), fluctuating creatinine, extremes of muscle mass, pregnancy, or patients on RRT/CRRT."
     },
     {
       "id": "creatinine-clearance-cg",
@@ -2355,7 +2465,7 @@
           "label": "Plasma creatinine",
           "type": "number",
           "unit": "mg/dL",
-          "default": 2.0
+          "default": 2
         },
         {
           "id": "pna",
@@ -2406,7 +2516,7 @@
       "example": {
         "inputs": {
           "una": 20,
-          "pcr": 2.0,
+          "pcr": 2,
           "pna": 140,
           "ucr": 100
         },
@@ -2503,12 +2613,12 @@
           "label": "Borderline",
           "severity": "moderate",
           "min": 0.7,
-          "max": 1.0
+          "max": 1
         },
         {
           "label": "≥ 1: suggests significant shock",
           "severity": "severe",
-          "min": 1.0
+          "min": 1
         }
       ],
       "references": [
