@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-21",
+      "title": "Daily Quiz: 21 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-21-1",
+          "stem": "A 64-year-old man with a previous myocardial infarction develops a regular monomorphic wide-complex tachycardia at 170/min. He is alert with BP 112/70 mmHg and no chest pain. A junior suggests IV verapamil in case it is SVT with aberrancy. What do the 2022 ESC ventricular arrhythmia guidelines recommend?",
+          "options": [
+            "Give IV verapamil first, as a stable blood pressure rules out ventricular tachycardia",
+            "Treat any regular wide-complex tachycardia of uncertain mechanism as VT (avoid verapamil); use electrical cardioversion or IV procainamide (or amiodarone)",
+            "Observe without treatment until a 12-lead ECG is reviewed by cardiology the next day",
+            "Give IV adenosine 18 mg repeated three times before considering cardioversion"
+          ],
+          "answerIndex": 1,
+          "explanation": "Haemodynamic stability does not exclude VT, and giving verapamil for VT can precipitate hypotension or ventricular fibrillation; treat uncertain regular wide-complex tachycardia as VT with electrical cardioversion or IV procainamide (or amiodarone).",
+          "reference": {
+            "label": "Zeppenfeld K, Tfelt-Hansen J, de Riva M, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. Eur Heart J 2022;43(40):3997-4126",
+            "url": "https://doi.org/10.1093/eurheartj/ehac262"
+          },
+          "moduleId": "cardiac-emergencies-arrhythmias"
+        },
+        {
+          "id": "2026-12-21-2",
+          "stem": "A 26-year-old woman receiving IV magnesium sulfate for severe pre-eclampsia becomes drowsy, with absent patellar reflexes, a respiratory rate of 8/min, and oliguria. What is the immediate specific antidote alongside stopping the infusion and supporting her airway?",
+          "options": [
+            "IV calcium gluconate (1 g / 10 mL of 10% solution slowly over 3-5 minutes)",
+            "IV sodium bicarbonate 100 mmol bolus",
+            "IV labetalol 20 mg bolus",
+            "IV potassium chloride 20 mmol over 1 hour"
+          ],
+          "answerIndex": 0,
+          "explanation": "Loss of deep tendon reflexes followed by respiratory depression signals magnesium toxicity (often precipitated by oliguria); stop the magnesium infusion immediately, support ventilation, and give IV calcium gluconate 1 g (10 mL of 10% solution) slowly to antagonise neuromuscular and cardiac toxicity.",
+          "reference": {
+            "label": "American College of Obstetricians and Gynecologists. Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222. Obstet Gynecol 2020;135(6):e237-e260",
+            "url": "https://doi.org/10.1097/AOG.0000000000003891"
+          },
+          "moduleId": "obstetric-critical-care"
+        },
+        {
+          "id": "2026-12-21-3",
+          "stem": "A 68-year-old man with severe COPD is admitted with an exacerbation. His ABG shows pH 7.36, PaCO₂ 60 mmHg, and HCO₃⁻ 32 mmol/L. How does this bicarbonate level help you tell acute from chronic respiratory acidosis?",
+          "options": [
+            "It fits acute respiratory acidosis, because HCO₃⁻ rises by 4 mmol/L per 10 mmHg PaCO₂ rise within minutes",
+            "It fits chronic compensated respiratory acidosis, because renal compensation raises HCO₃⁻ by ~3.5-4 mmol/L per 10 mmHg PaCO₂ rise over days (vs ~1 mmol/L acutely)",
+            "It proves a primary metabolic alkalosis with no respiratory disorder",
+            "It excludes chronic hypercapnia because pH is below 7.40"
+          ],
+          "answerIndex": 1,
+          "explanation": "Acute hypercapnia raises HCO₃⁻ by only ~1 mmol/L for every 10 mmHg rise in PaCO₂ above 40 mmHg (expected ~26 mmol/L at PaCO₂ 60), whereas chronic renal compensation over 3-5 days raises HCO₃⁻ by ~3.5-4 mmol/L per 10 mmHg (expected ~31-32 mmol/L), keeping pH near normal.",
+          "reference": {
+            "label": "Berend K, de Vries APJ, Gans ROB. Physiological approach to assessment of acid-base disturbances. N Engl J Med 2014;371(15):1434-1445",
+            "url": "https://doi.org/10.1056/NEJMra1003327"
+          },
+          "moduleId": "acid-base-abg"
+        },
+        {
+          "id": "2026-12-21-4",
+          "stem": "You need to insert an uncuffed, non-tunnelled dialysis catheter for urgent CRRT in a patient with septic AKI and no coagulopathy. In what order of preference do the KDIGO AKI guidelines recommend choosing the insertion site?",
+          "options": [
+            "Subclavian vein first, then femoral vein, then internal jugular vein",
+            "Left internal jugular vein first, then subclavian vein, then femoral vein",
+            "Right internal jugular vein first, then femoral vein, then left internal jugular vein (avoiding the subclavian vein)",
+            "Femoral vein is strictly contraindicated in all ICU patients regardless of BMI"
+          ],
+          "answerIndex": 2,
+          "explanation": "KDIGO recommends the right internal jugular vein first (straightest path, lowest dysfunction/stenosis), followed by the femoral vein, then the left internal jugular vein, and avoiding the subclavian vein (dominant side last) because of central venous stenosis risk.",
+          "reference": {
+            "label": "Kidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl 2012;2(1):1-138",
+            "url": "https://doi.org/10.1038/kisup.2012.1"
+          },
+          "moduleId": "renal-replacement-therapy"
+        },
+        {
+          "id": "2026-12-21-5",
+          "stem": "A 45-year-old woman arrives 3 hours after an intentional overdose of sustained-release verapamil. Despite IV fluids, calcium, and high-dose noradrenaline, she remains in refractory cardiogenic and vasodilatory shock (HR 46/min, MAP 52 mmHg). Which first-line metabolic therapy is recommended by the 2017 Critical Care Medicine consensus guidelines for severe calcium-channel blocker poisoning with myocardial dysfunction?",
+          "options": [
+            "High-dose insulin euglycaemic therapy (bolus 1 U/kg IV followed by infusion starting at 1 U/kg/h, with dextrose and potassium monitoring)",
+            "High-dose IV glucagon alone as definitive monotherapy",
+            "Immediate haemodialysis to clear verapamil",
+            "IV sodium bicarbonate to keep arterial pH above 7.60"
+          ],
+          "answerIndex": 0,
+          "explanation": "High-dose insulin euglycaemic therapy (1 U/kg IV bolus, then 1 U/kg/h titrated up as needed with close glucose and potassium monitoring) improves myocardial carbohydrate uptake and inotropy in severe calcium-channel blocker poisoning; verapamil is highly protein-bound and not dialysable.",
+          "reference": {
+            "label": "St-Onge M, Anseeuw K, Cantrell FL, et al. Experts Consensus Recommendations for the Management of Calcium Channel Blocker Poisoning in Adults. Crit Care Med 2017;45(3):e306-e315",
+            "url": "https://doi.org/10.1097/CCM.0000000000002087"
+          },
+          "moduleId": "poisoning-approach-drug-overdoses"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "title": "Daily Quiz: 20 December 2026",
       "questions": [

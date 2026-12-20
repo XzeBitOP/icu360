@@ -3,13 +3,33 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "tag": "India",
-      "source": "Telangana Today and Times of India (PTI), Telangana Director of Public Health bulletin (18 Dec 2026)",
-      "title": "Telangana Nipah: sixth day without a new case on 18 Dec; 20 more samples negative",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Friday 18 Dec, the sixth clear day in a row: all 20 samples tested that day were negative. Cumulative testing has reached 569 samples, with 562 negative and 7 positive, and the toll remains five. Quarantine numbers were unchanged from 17 Dec, with 187 people in home quarantine and 261 in hospital isolation. The health department says strict surveillance and containment continue, and repeats its advice to avoid unsafe or contaminated toddy, fallen, damaged or bat-bitten fruit, and unprotected close contact with sick people, and to seek care early for fever, headache, cough, vomiting, drowsiness or breathing difficulty. Bedside lesson: six clear days do not end the 21-day contact watch. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/no-new-nipah-cases-on-friday",
+      "source": "The Hindu (Telangana Health Department bulletin, 19 Dec 2026); WHO Disease Outbreak News via Firstpost/PTI (19 Dec 2026)",
+      "title": "Telangana Nipah: seventh clear day on 19 Dec as WHO confirms 7 cases and 5 deaths, rates global risk low",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Saturday 19 Dec, completing a full week (seven consecutive days) without a fresh infection: all 17 samples tested that day were negative, bringing cumulative testing to 586 samples (579 negative, 7 positive, toll 5). Home quarantine fell from 187 to 177 while 261 people remain in hospital isolation. Separately, the WHO issued a Disease Outbreak News report on 19 Dec noting this is the first Nipah outbreak recorded in Telangana (Jagtial and Karimnagar districts), that all seven confirmed patients were adults aged 25-52 presenting predominantly with neurological symptoms with a preliminary link to locally produced palm wine (toddy), and assessing national, regional and global public health risk as low. Bedside lesson: one clear week is encouraging but does not end the 21-day contact watch. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-cases-reported-in-telangana-for-seventh-consecutive-day/article71835748.ece",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-20-fda-bbraun-low-volume-bloodlines",
+      "date": "2026-12-18",
+      "tag": "Drug safety",
+      "source": "FDA Medical Device Recall / CDRH Early Alert (company recall 14 Dec, FDA CDRH alert 18 Dec 2026)",
+      "title": "FDA alert: B. Braun recalls 11 lots of B3 low-volume haemodialysis bloodlines over blood-leak risk",
+      "summary": "B. Braun Medical recalled 11 lots of its B3 Low Volume Bloodlines (no chamber, 2.6 mm and 4.8 mm pump segments; product codes B3-3632M3705 and B3-4630M4705), flagged by the FDA CDRH on 18 Dec, because bonded tubing joints along the pump segment—most commonly the heparin-line joint—can leak blood during haemodialysis. B. Braun reported 21 complaints (27 units) and 22 serious-injury reports involving blood loss (up to 70 mL in a single event), with no deaths and no permanent impairment. Although this recall is US-focused, the failure mode matters for any ICU running intermittent haemodialysis or low-volume extracorporeal circuits. Bedside lesson: check your dialysis unit's bloodline stock against recalled lot numbers if you use B. Braun sets, and inspect bonded joints—especially the heparin-line junction—during priming and early run-up so circuit leaks are caught before significant blood loss occurs.",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+      "moduleId": "renal-replacement-therapy"
+    },
+    {
+      "id": "2026-12-20-toradi-hit-algorithm-icu",
+      "date": "2026-12-17",
+      "tag": "Trial",
+      "source": "Chest (online 17 Dec 2026; PMID 43205579)",
+      "title": "TORADI-HIT in the ICU: machine-learning algorithm outperformed the ASH pathway for diagnosing HIT",
+      "summary": "In a secondary analysis of a prospective multicentre Swiss cohort (8 centres, 519 mixed medical ICU patients with suspected heparin-induced thrombocytopenia [HIT], 473 analysed; 69.1% septic; 7.8% confirmed HIT by functional HIPA assay), the TORADI-HIT machine-learning algorithm—combining clinical variables with a rapid anti-PF4/heparin chemiluminescent immunoassay—achieved an AUROC of 0.97 (95% CI 0.94-0.99). Its false-negative rate was 8.1% and false-positive rate 6.9%, compared with 13.5% false-negatives and 9.2% false-positives for the standard American Society of Hematology (ASH) diagnostic algorithm. Bedside lesson: thrombocytopenia in septic ICU patients is usually not HIT (only 7.8% here even when clinicians ordered anti-PF4 testing), and standard pathways still miss cases while over-diagnosing others; structured integration of clinical probability with quantitative rapid immunoassay results helps avoid both delayed non-heparin anticoagulation and unnecessary bleeding risk from overtreatment.",
+      "url": "https://doi.org/10.1016/j.chest.2026.12.014",
+      "moduleId": "haematology-coagulation-transfusion"
     },
     {
       "id": "2026-12-19-aha-asa-ich-guideline-2026",
