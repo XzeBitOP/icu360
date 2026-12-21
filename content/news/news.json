@@ -3,13 +3,33 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "tag": "India",
-      "source": "The Hindu (Telangana Health Department bulletin, 19 Dec 2026); WHO Disease Outbreak News via Firstpost/PTI (19 Dec 2026)",
-      "title": "Telangana Nipah: seventh clear day on 19 Dec as WHO confirms 7 cases and 5 deaths, rates global risk low",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Saturday 19 Dec, completing a full week (seven consecutive days) without a fresh infection: all 17 samples tested that day were negative, bringing cumulative testing to 586 samples (579 negative, 7 positive, toll 5). Home quarantine fell from 187 to 177 while 261 people remain in hospital isolation. Separately, the WHO issued a Disease Outbreak News report on 19 Dec noting this is the first Nipah outbreak recorded in Telangana (Jagtial and Karimnagar districts), that all seven confirmed patients were adults aged 25-52 presenting predominantly with neurological symptoms with a preliminary link to locally produced palm wine (toddy), and assessing national, regional and global public health risk as low. Bedside lesson: one clear week is encouraging but does not end the 21-day contact watch. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-cases-reported-in-telangana-for-seventh-consecutive-day/article71835748.ece",
+      "source": "PTI via ThePrint / Telangana Health Department bulletin (20 Dec 2026); WHO Disease Outbreak News (19 Dec 2026)",
+      "title": "Telangana Nipah: eighth clear day on 20 Dec as testing hits 600 samples and hospital isolations drop",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Sunday 20 Dec, marking eight consecutive clear days since the last positive case on 12 Dec. All 14 samples tested in the latest bulletin were negative, taking cumulative testing to 600 samples (593 negative, 7 positive, toll 5). Hospital isolations fell from 261 to 248, 177 people remain in home quarantine, and 13 high-risk contacts have completed institutional quarantine. This follows the WHO Disease Outbreak News report on 19 Dec confirming seven adult cases (ages 25-52, predominantly neurological presentation, preliminary link to locally produced palm wine/toddy) and assessing national, regional and global risk as low. Bedside lesson: eight clear days is reassuring but does not end the 21-day contact watch. Keep isolating with PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://theprint.in/india/no-new-nipah-case-reported-telangana-govt/3132074/",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-21-fda-vocsn-ventilator-correction",
+      "date": "2026-12-18",
+      "tag": "Drug safety",
+      "source": "FDA CDRH Class I Medical Device Correction (18 Dec 2026; manufacturer letter 17 Sep 2026)",
+      "title": "FDA Class I alert: React Health VOCSN ventilators can reboot after drops or impacts",
+      "summary": "On 18 Dec, the FDA classified React Health's updated use and inspection instructions for VOCSN ventilators (serial numbers 112786 and higher, including V+Pro Emergency and portable models used in hospital, transport and home care) as a Class I correction without removing devices from service. Drops or knocks can partially or fully unseat the internal flow transducer cable connector, causing recurring reboots and System Fault 10 alarms that interrupt ventilation. No reboots during active ventilation, serious injuries or deaths had been reported as of 12 Aug 2026 and the probability during active therapy is considered remote, but any interruption in a ventilator-dependent patient can cause severe harm. Bedside lesson: keep portable and transport ventilators secured on flat surfaces or mounts, run a full pre-use checkout after any drop or impact, keep a tested bag-valve mask or backup ventilator at the bedside, and switch to backup ventilation immediately if recurring reboots or System Fault 10 alarms occur.",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
+      "moduleId": "mechanical-ventilation"
+    },
+    {
+      "id": "2026-12-21-vv-ecmo-ventilator-adjustments-ards",
+      "date": "2026-12-18",
+      "tag": "Trial",
+      "source": "American Journal of Respiratory and Critical Care Medicine (online 18 Dec 2026; PMID 43212754)",
+      "title": "VV-ECMO in ARDS: moderate driving-pressure drop linked to lower mortality, while cutting PEEP linked to higher mortality",
+      "summary": "A retrospective cohort of 1,095 adults with ARDS on VV-ECMO (2007-2025; primary analysis of 484 patients cannulated at the study centre) examined ventilator adjustments within 6 hours before and after cannulation. Clinicians lowered driving pressure by a median of 5.0 cmH2O (IQR -8.1 to -2.0) and respiratory rate by 5.0/min while keeping PEEP unchanged (median 0.0 cmH2O). Moderate reductions in driving pressure showed a U-shaped association with lower in-hospital mortality (nadir -5.4 cmH2O, P = 0.006), whereas reducing PEEP was associated with higher mortality (P = 0.018); respiratory rate (P = 0.71) and mechanical power (P = 0.14) changes were not associated with mortality. As a single-centre retrospective study, these findings are hypothesis-generating rather than definitive proof. Bedside lesson: when shifting an ARDS patient to lung-rest settings after starting VV-ECMO, focus on a moderate reduction in driving pressure while maintaining PEEP to avoid derecruitment.",
+      "url": "https://doi.org/10.1093/ajrccm/aamag681",
+      "moduleId": "ecmo-mechanical-circulatory-support"
     },
     {
       "id": "2026-12-20-fda-bbraun-low-volume-bloodlines",

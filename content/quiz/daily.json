@@ -2,6 +2,97 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-22",
+      "title": "Daily Quiz: 22 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-22-1",
+          "stem": "A 34-year-old man is admitted with acute liver failure from viral hepatitis (INR 2.6, bilirubin 14 mg/dL, grade I-II hepatic encephalopathy). Paracetamol levels are undetectable with no history of paracetamol ingestion. What does randomised trial evidence support regarding IV N-acetylcysteine (NAC)?",
+          "options": [
+            "Withhold NAC because it only works in paracetamol-induced hepatotoxicity",
+            "Start IV N-acetylcysteine — in early-stage (coma grade I-II) non-paracetamol ALF, it improves transplant-free survival",
+            "Give oral NAC only if arterial ammonia rises above 200 micromol/L",
+            "Avoid NAC in non-paracetamol ALF because it worsens cerebral oedema"
+          ],
+          "answerIndex": 1,
+          "explanation": "In the US Acute Liver Failure Study Group randomised trial, IV N-acetylcysteine significantly improved transplant-free survival in patients with early-stage (grade I-II coma) non-paracetamol acute liver failure.",
+          "reference": {
+            "label": "Lee WM, Hynan LS, Rossaro L, et al. Intravenous N-acetylcysteine improves transplant-free survival in early stage non-acetaminophen acute liver failure. Gastroenterology 2009;137(3):856-864",
+            "url": "https://doi.org/10.1053/j.gastro.2009.06.006"
+          },
+          "moduleId": "liver-failure"
+        },
+        {
+          "id": "2026-12-22-2",
+          "stem": "A 74-year-old woman with untreated hypothyroidism arrives obtunded with temperature 34.2 C, heart rate 44/min, BP 82/48 mmHg, Na+ 124 mmol/L, and PaCO2 62 mmHg. You suspect myxoedema coma and prepare IV levothyroxine. Which medication must be given empirically before (or with) the first dose of thyroid hormone?",
+          "options": [
+            "IV propranolol to prevent rebound tachycardia",
+            "IV 3% hypertonic saline 500 mL bolus before any hormone therapy",
+            "IV hydrocortisone (stress-dose glucocorticoids) to prevent precipitating acute adrenal crisis",
+            "IV Lugol's iodine to block peripheral T4-to-T3 conversion"
+          ],
+          "answerIndex": 2,
+          "explanation": "Patients with myxoedema coma may have coexisting adrenal insufficiency, and thyroid hormone increases cortisol clearance; ATA guidelines recommend empirical IV glucocorticoids (hydrocortisone) before or alongside levothyroxine.",
+          "reference": {
+            "label": "Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism: prepared by the American Thyroid Association task force on thyroid hormone replacement. Thyroid 2014;24(12):1670-1751",
+            "url": "https://doi.org/10.1089/thy.2014.0028"
+          },
+          "moduleId": "endocrine-metabolic-emergencies"
+        },
+        {
+          "id": "2026-12-22-3",
+          "stem": "A 67-year-old man with diabetes and CKD (eGFR 36 mL/min/1.73 m2) needs an urgent contrast-enhanced CT angiogram. A colleague suggests delaying the scan to give oral N-acetylcysteine and IV sodium bicarbonate instead of isotonic saline. What did the PRESERVE trial show?",
+          "options": [
+            "IV sodium bicarbonate significantly reduced dialysis and 90-day mortality compared with isotonic saline",
+            "Oral N-acetylcysteine halved the rate of contrast-associated AKI in patients with diabetes",
+            "Neither IV sodium bicarbonate nor oral N-acetylcysteine beat IV isotonic saline alone for preventing death, dialysis, or persistent kidney injury",
+            "Combining sodium bicarbonate and N-acetylcysteine was superior to either agent alone"
+          ],
+          "answerIndex": 2,
+          "explanation": "In the 5,177-patient PRESERVE randomised trial, neither IV sodium bicarbonate nor oral acetylcysteine reduced death, need for dialysis, or persistent decline in kidney function compared with IV isotonic saline alone.",
+          "reference": {
+            "label": "Weisbord SD, Gallagher M, Jneid H, et al. Outcomes after angiography with sodium bicarbonate and acetylcysteine (PRESERVE). N Engl J Med 2018;378(7):603-614",
+            "url": "https://doi.org/10.1056/NEJMoa1710933"
+          },
+          "moduleId": "aki-renal-drug-dosing"
+        },
+        {
+          "id": "2026-12-22-4",
+          "stem": "A 24-year-old man presents 2 hours after an Indian red scorpion (Mesobuthus tamulus) sting with profuse sweating, cold extremities, and hypertension (grade 2 envenomation). Oral prazosin has been started. What did the Bawaskar randomised trial show about adding scorpion antivenom to prazosin?",
+          "options": [
+            "Adding scorpion antivenom shortened time to clinical recovery and reduced the total prazosin dose needed compared with prazosin alone",
+            "Scorpion antivenom showed no clinical benefit over prazosin alone and is no longer recommended",
+            "Scorpion antivenom should replace prazosin so vasodilators are avoided",
+            "Adding scorpion antivenom increased the rate of pulmonary oedema"
+          ],
+          "answerIndex": 0,
+          "explanation": "In the randomised trial of grade 2 Mesobuthus tamulus envenomation, adding scorpion antivenom to prazosin hastened clinical recovery and lowered the total prazosin dose required compared with prazosin alone.",
+          "reference": {
+            "label": "Bawaskar HS, Bawaskar PH. Efficacy and safety of scorpion antivenom plus prazosin compared with prazosin alone for venomous scorpion (Mesobuthus tamulus) sting: randomised open label clinical trial. BMJ 2011;342:c7136",
+            "url": "https://doi.org/10.1136/bmj.c7136"
+          },
+          "moduleId": "snakebite-scorpion-envenomation"
+        },
+        {
+          "id": "2026-12-22-5",
+          "stem": "A tachypnoeic, hypoxaemic ICU patient has a bedside lung and venous ultrasound using the BLUE protocol. Both anterior chests show normal lung sliding with predominant A-lines (A-profile), and lower-limb venous compression shows a non-compressible femoral vein (DVT). Which diagnosis does this profile indicate?",
+          "options": [
+            "Cardiogenic pulmonary oedema",
+            "Pneumothorax",
+            "Pulmonary embolism",
+            "Community-acquired pneumonia"
+          ],
+          "answerIndex": 2,
+          "explanation": "In the BLUE protocol, an anterior A-profile (normal lung sliding with A-lines) combined with a deep vein thrombosis on venous ultrasound identifies pulmonary embolism with high specificity.",
+          "reference": {
+            "label": "Lichtenstein DA, Meziere GA. Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol. Chest 2008;134(1):117-125",
+            "url": "https://doi.org/10.1378/chest.07-2800"
+          },
+          "moduleId": "pocus-critical-care-echo"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "title": "Daily Quiz: 21 December 2026",
       "questions": [
