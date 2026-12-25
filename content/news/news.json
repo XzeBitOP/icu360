@@ -3,13 +3,53 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-20",
+      "date": "2026-12-24",
       "tag": "India",
-      "source": "PTI via ThePrint / Telangana Health Department bulletin (20 Dec 2026); WHO Disease Outbreak News (19 Dec 2026)",
-      "title": "Telangana Nipah: eighth clear day on 20 Dec as testing hits 600 samples and hospital isolations drop",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Sunday 20 Dec, marking eight consecutive clear days since the last positive case on 12 Dec. All 14 samples tested in the latest bulletin were negative, taking cumulative testing to 600 samples (593 negative, 7 positive, toll 5). Hospital isolations fell from 261 to 248, 177 people remain in home quarantine, and 13 high-risk contacts have completed institutional quarantine. This follows the WHO Disease Outbreak News report on 19 Dec confirming seven adult cases (ages 25-52, predominantly neurological presentation, preliminary link to locally produced palm wine/toddy) and assessing national, regional and global risk as low. Bedside lesson: eight clear days is reassuring but does not end the 21-day contact watch. Keep isolating with PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://theprint.in/india/no-new-nipah-case-reported-telangana-govt/3132074/",
+      "source": "Telangana Today (Telangana Health Department bulletin, 24 Dec 2026)",
+      "title": "Telangana Nipah: twelfth clear day on 24 Dec as testing reaches 640 samples and quarantine falls further",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Thursday 24 Dec—the twelfth consecutive clear day since the last confirmed case: all 8 samples tested that day returned negative, bringing cumulative testing to 640 samples (633 negative, 7 positive, toll 5), according to Director of Public Health Dr B. Ravinder Nayak. Home quarantine fell to 77 and hospital isolation to 168 after 74 contacts completed home isolation and 45 completed institutional quarantine, while officials reiterated warnings against unsafe or contaminated toddy. Bedside lesson: nearly two clear weeks is reassuring, but the 21-day contact watch is still running. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/telangana-reports-no-fresh-nipah-cases-as-all-eight-samples-test-negative",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-25-properly-ii-spo2-fio2-ards",
+      "date": "2026-12-23",
+      "tag": "Trial",
+      "source": "Thorax (online 23 Dec 2026; PMID 43234597)",
+      "title": "PRoPERLy-II: SpO2/FiO2 equations help screen ventilated patients but cannot replace ABGs for ARDS grading",
+      "summary": "A pooled individual-patient analysis of 2,578 mechanically ventilated patients (77% with ARDS) from four prospective cohorts (ERICC, LUNG SAFE, PRoVENT and PRoVENT-iMiC) tested published equations that estimate PaO2/FiO2 from SpO2/FiO2. Correlation was moderate to good—strongest at lower SpO2—but every equation showed proportional bias (underestimating at low PaO2/FiO2 and overestimating at high PaO2/FiO2), wide limits of agreement, and a systematic shift toward more severe ARDS categories on individual classification. Bedside lesson: SpO2/FiO2 is a handy screening and trending aid when arterial blood gases are impractical, but obtain a direct ABG before making high-stakes individual decisions such as ARDS severity grading, proning, or ECMO referral.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234597/",
+      "moduleId": "ards-refractory-hypoxaemia"
+    },
+    {
+      "id": "2026-12-25-chest-oac-bleeding-guideline-2026",
+      "date": "2026-12-22",
+      "tag": "Guideline",
+      "source": "Chest (CHEST Clinical Practice Guideline, online 22 Dec 2026; PMID 43228259)",
+      "title": "CHEST 2026 guideline on major bleeding and urgent surgery in patients on oral anticoagulants",
+      "summary": "The American College of Chest Physicians (CHEST) published a GRADE-based guideline addressing 8 PICO questions (yielding 7 conditional recommendations, no strong recommendations) for adults on vitamin K antagonists (VKAs) or direct oral anticoagulants (DOACs) who develop serious/life-threatening bleeding or need urgent/emergency surgery. Key recommendations: use prothrombin complex concentrate (PCC) over fresh frozen plasma (FFP) for VKA-associated major bleeding; reverse with FFP or PCC over no reversal before urgent/emergent surgery in VKA-treated patients; give DOAC reversal over no reversal in major bleeding when there is potential to limit or stop further bleeding; and resume VKA or DOAC therapy after major bleeding rather than stopping permanently once bleeding is controlled. Bedside lesson: reach for PCC first in warfarin major bleeds, act promptly with targeted reversal in DOAC major bleeds when haemostasis is achievable, and plan safe anticoagulation resumption before ICU discharge.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/",
+      "moduleId": "haematology-coagulation-transfusion"
+    },
+    {
+      "id": "2026-12-25-fda-cardiosave-iabp-capacitor-class1",
+      "date": "2026-12-22",
+      "tag": "Drug safety",
+      "source": "FDA Medical Device Recalls (Class I recall, 22 Dec 2026; Datascope/Getinge letter 17 Nov 2026)",
+      "title": "FDA Class I recall: non-US Cardiosave IABPs may shut down unexpectedly due to reversed-polarity capacitors",
+      "summary": "The FDA confirmed a Class I correction for Datascope/Getinge Cardiosave Hybrid and Cardiosave Rescue intra-aortic balloon pumps distributed outside the United States (manufactured May 2011 to Oct 2026) because their Power Management Board (PMB) or Solenoid Control Board (SCB) may contain capacitors installed with reversed polarity. Degrading capacitors can cause battery charging failure, inability to power on, therapy interruption, or unexpected shutdown; no serious injuries or deaths were reported as of 30 Oct 2026. Bedside lesson: affected consoles may stay in use inside the hospital only if a backup IABP or alternative haemodynamic support is available, should NOT be used for interhospital transport (especially for high-acuity patients) until Getinge inspects and clears the boards, and must not have boards inspected or swapped locally.",
+      "url": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+      "moduleId": "ecmo-mechanical-circulatory-support"
+    },
+    {
+      "id": "2026-12-25-chest-cdt-intermediate-risk-pe-meta",
+      "date": "2026-12-22",
+      "tag": "Review",
+      "source": "Chest (online 22 Dec 2026; PMID 43228260)",
+      "title": "Catheter-directed thrombolysis in intermediate-risk PE: cuts early deterioration, but bleeding and survival remain uncertain",
+      "summary": "An evidence-stratified meta-analysis of 28 studies (14,321 patients: 7 RCTs including HI-PEITHO and PRAGUE-26, n=1,476; 21 observational studies, n=12,845) compared catheter-directed thrombolysis (CDT) plus anticoagulation against anticoagulation alone in intermediate-risk PE. Moderate-certainty RCT evidence showed CDT probably reduces cardiorespiratory decompensation (OR 0.30, 95% CI 0.16-0.57), but 90-day mortality remained very uncertain (OR 0.59, 95% CI 0.06-5.34), and broader intermediate-high-risk evidence was linked to more in-hospital/7-day major bleeding (OR 1.91, 95% CI 1.14-3.21) and minor bleeding (OR 4.56, 95% CI 2.51-8.28). Bedside lesson: do not offer CDT routinely to all intermediate-risk PE patients; reserve it for selected intermediate-high-risk patients with signs of impending clinical decline after weighing bleeding risk.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228260/",
+      "moduleId": "pe-tamponade-aortic-emergencies"
     },
     {
       "id": "2026-12-21-fda-vocsn-ventilator-correction",

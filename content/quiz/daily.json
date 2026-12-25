@@ -2,11 +2,102 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
-      "date": "2026-12-22",
-      "title": "Daily Quiz: 22 December 2026",
+      "date": "2026-12-27",
+      "title": "Daily Quiz: 27 December 2026",
       "questions": [
         {
-          "id": "2026-12-22-1",
+          "id": "2026-12-27-1",
+          "stem": "A 56-year-old ICU patient with septic shock and a platelet count of 28 x 10^9/L needs an ultrasound-guided internal jugular central venous catheter. There is no active bleeding. What did the PACER randomised trial show about giving 1 unit of prophylactic platelets before CVC placement?",
+          "options": [
+            "Withholding prophylactic platelets was non-inferior to giving platelets and avoided unnecessary transfusion",
+            "Withholding prophylactic platelets resulted in significantly more catheter-related bleeding than giving 1 unit of platelets before insertion",
+            "Prophylactic platelets prevented bleeding only when the platelet count was below 10 x 10^9/L",
+            "Prophylactic platelets doubled the rate of catheter-related venous thrombosis"
+          ],
+          "answerIndex": 1,
+          "explanation": "In the PACER trial of patients with platelet counts of 10,000-50,000/mm3 undergoing ultrasound-guided CVC placement, withholding prophylactic platelet transfusion did not meet non-inferiority and caused more CVC-related bleeding (11.9% vs 4.8%) than giving 1 unit beforehand.",
+          "reference": {
+            "label": "van Baarle FLF, van de Weerdt EK, van der Velden WJFM, et al. Platelet Transfusion before CVC Placement in Patients with Thrombocytopenia (PACER). N Engl J Med 2023;388(21):1956-1965",
+            "url": "https://doi.org/10.1056/NEJMoa2214322"
+          },
+          "moduleId": "haematology-coagulation-transfusion"
+        },
+        {
+          "id": "2026-12-27-2",
+          "stem": "You are about to insert a non-tunnelled central venous catheter in a haemodynamically stable adult ICU patient where all three anatomical sites are equally suitable. Based on the 3SITES randomised trial, how do the subclavian, internal jugular, and femoral sites compare?",
+          "options": [
+            "Subclavian insertion has the lowest risk of bloodstream infection and symptomatic DVT, but a higher risk of pneumothorax than jugular or femoral sites",
+            "Femoral insertion has the lowest risk of both infection and mechanical complications",
+            "Internal jugular insertion has the lowest risk of bloodstream infection and zero risk of pneumothorax",
+            "All three sites carry identical rates of bloodstream infection, DVT, and mechanical complications"
+          ],
+          "answerIndex": 0,
+          "explanation": "In the 3,471-catheter 3SITES trial, subclavian catheterisation carried a lower risk of bloodstream infection and symptomatic DVT than jugular or femoral sites, at the trade-off of a higher risk of pneumothorax.",
+          "reference": {
+            "label": "Parienti JJ, Mongardon N, Megarbane B, et al. Intravascular Complications of Central Venous Catheterization by Insertion Site (3SITES). N Engl J Med 2015;373(13):1220-1229",
+            "url": "https://doi.org/10.1056/NEJMoa1500964"
+          },
+          "moduleId": "procedures"
+        },
+        {
+          "id": "2026-12-27-3",
+          "stem": "Before inserting a central venous or arterial catheter in an adult ICU patient, which skin antisepsis regimen did the CLEAN randomised trial show is best for preventing catheter-related infections?",
+          "options": [
+            "5% povidone-iodine in alcohol after routine detergent skin scrubbing",
+            "2% chlorhexidine in 70% isopropyl alcohol (which markedly cut catheter-related infections compared with povidone-iodine-alcohol)",
+            "Aqueous 10% povidone-iodine alone to avoid skin irritation",
+            "70% alcohol alone, as adding chlorhexidine gives no extra protection"
+          ],
+          "answerIndex": 1,
+          "explanation": "In the 2,349-patient CLEAN trial, 2% chlorhexidine-alcohol skin antisepsis reduced catheter-related infections roughly sixfold compared with 5% povidone-iodine-alcohol, and routine skin scrubbing added no benefit.",
+          "reference": {
+            "label": "Mimoz O, Lucet JC, Kerforne T, et al. Skin antisepsis with chlorhexidine-alcohol versus povidone iodine-alcohol, with and without skin scrubbing, for prevention of intravascular-catheter-related infection (CLEAN). Lancet 2015;386(10008):2069-2077",
+            "url": "https://doi.org/10.1016/S0140-6736(15)00244-5"
+          },
+          "moduleId": "icu-care-bundles-infection-prevention"
+        },
+        {
+          "id": "2026-12-27-4",
+          "stem": "An 8-year-old child is admitted to the ICU with moderate-to-severe diabetic ketoacidosis (pH 7.12, glucose 460 mg/dL, GCS 15). A junior doctor asks whether faster IV fluid rehydration or 0.45% saline causes more cerebral injury. What did the PECARN DKA Fluid Trial show?",
+          "options": [
+            "Rapid fluid administration with 0.45% saline tripled the rate of clinically apparent brain injury",
+            "0.9% saline caused significantly more neurological decline than 0.45% saline",
+            "Neither the rate of fluid administration nor the sodium content (0.9% vs 0.45% saline) significantly altered neurological outcomes or clinically apparent brain injury",
+            "All IV fluid boluses must be withheld in paediatric DKA until blood glucose falls below 250 mg/dL"
+          ],
+          "answerIndex": 2,
+          "explanation": "In the 1,389-episode PECARN randomised trial, neither faster vs slower fluid infusion rates nor 0.9% vs 0.45% sodium chloride significantly affected GCS decline, clinically apparent brain injury, or neurocognitive outcomes.",
+          "reference": {
+            "label": "Kuppermann N, Ghetti S, Schunk JE, et al. Clinical Trial of Fluid Infusion Rates for Pediatric Diabetic Ketoacidosis (PECARN). N Engl J Med 2018;378(24):2275-2287",
+            "url": "https://doi.org/10.1056/NEJMoa1716816"
+          },
+          "moduleId": "paediatric-emergencies-essentials"
+        },
+        {
+          "id": "2026-12-27-5",
+          "stem": "A 69-year-old high-risk patient is admitted to the surgical ICU after elective major abdominal surgery. The team debates a strict zero-balance restrictive perioperative fluid regimen versus a moderately liberal regimen. What did the RELIEF randomised trial find?",
+          "options": [
+            "A restrictive fluid regimen improved 1-year disability-free survival and halved postoperative AKI",
+            "A restrictive fluid regimen did not improve disability-free survival and was associated with a higher rate of acute kidney injury",
+            "A liberal fluid regimen doubled the rate of surgical-site infection and pulmonary oedema",
+            "Both regimens had identical rates of acute kidney injury and renal replacement therapy"
+          ],
+          "answerIndex": 1,
+          "explanation": "In the 3,000-patient RELIEF trial, a restrictive perioperative fluid regimen did not improve disability-free survival at 1 year and increased acute kidney injury (8.6% vs 5.0%), surgical-site infection, and need for RRT compared with a moderately liberal regimen.",
+          "reference": {
+            "label": "Myles PS, Bellomo R, Corcoran T, et al. Restrictive versus Liberal Fluid Therapy for Major Abdominal Surgery (RELIEF). N Engl J Med 2018;378(24):2263-2274",
+            "url": "https://doi.org/10.1056/NEJMoa1801601"
+          },
+          "moduleId": "perioperative-cardiac-surgical-icu"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Daily Quiz: 26 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-26-1",
           "stem": "A 34-year-old man is admitted with acute liver failure from viral hepatitis (INR 2.6, bilirubin 14 mg/dL, grade I-II hepatic encephalopathy). Paracetamol levels are undetectable with no history of paracetamol ingestion. What does randomised trial evidence support regarding IV N-acetylcysteine (NAC)?",
           "options": [
             "Withhold NAC because it only works in paracetamol-induced hepatotoxicity",
@@ -23,7 +114,7 @@
           "moduleId": "liver-failure"
         },
         {
-          "id": "2026-12-22-2",
+          "id": "2026-12-26-2",
           "stem": "A 74-year-old woman with untreated hypothyroidism arrives obtunded with temperature 34.2 C, heart rate 44/min, BP 82/48 mmHg, Na+ 124 mmol/L, and PaCO2 62 mmHg. You suspect myxoedema coma and prepare IV levothyroxine. Which medication must be given empirically before (or with) the first dose of thyroid hormone?",
           "options": [
             "IV propranolol to prevent rebound tachycardia",
@@ -40,7 +131,7 @@
           "moduleId": "endocrine-metabolic-emergencies"
         },
         {
-          "id": "2026-12-22-3",
+          "id": "2026-12-26-3",
           "stem": "A 67-year-old man with diabetes and CKD (eGFR 36 mL/min/1.73 m2) needs an urgent contrast-enhanced CT angiogram. A colleague suggests delaying the scan to give oral N-acetylcysteine and IV sodium bicarbonate instead of isotonic saline. What did the PRESERVE trial show?",
           "options": [
             "IV sodium bicarbonate significantly reduced dialysis and 90-day mortality compared with isotonic saline",
@@ -57,7 +148,7 @@
           "moduleId": "aki-renal-drug-dosing"
         },
         {
-          "id": "2026-12-22-4",
+          "id": "2026-12-26-4",
           "stem": "A 24-year-old man presents 2 hours after an Indian red scorpion (Mesobuthus tamulus) sting with profuse sweating, cold extremities, and hypertension (grade 2 envenomation). Oral prazosin has been started. What did the Bawaskar randomised trial show about adding scorpion antivenom to prazosin?",
           "options": [
             "Adding scorpion antivenom shortened time to clinical recovery and reduced the total prazosin dose needed compared with prazosin alone",
@@ -74,7 +165,7 @@
           "moduleId": "snakebite-scorpion-envenomation"
         },
         {
-          "id": "2026-12-22-5",
+          "id": "2026-12-26-5",
           "stem": "A tachypnoeic, hypoxaemic ICU patient has a bedside lung and venous ultrasound using the BLUE protocol. Both anterior chests show normal lung sliding with predominant A-lines (A-profile), and lower-limb venous compression shows a non-compressible femoral vein (DVT). Which diagnosis does this profile indicate?",
           "options": [
             "Cardiogenic pulmonary oedema",
