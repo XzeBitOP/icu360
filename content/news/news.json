@@ -3,12 +3,22 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "tag": "India",
-      "source": "Telangana Today (Telangana Health Department bulletin, 24 Dec 2026)",
-      "title": "Telangana Nipah: twelfth clear day on 24 Dec as testing reaches 640 samples and quarantine falls further",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Thursday 24 Dec—the twelfth consecutive clear day since the last confirmed case: all 8 samples tested that day returned negative, bringing cumulative testing to 640 samples (633 negative, 7 positive, toll 5), according to Director of Public Health Dr B. Ravinder Nayak. Home quarantine fell to 77 and hospital isolation to 168 after 74 contacts completed home isolation and 45 completed institutional quarantine, while officials reiterated warnings against unsafe or contaminated toddy. Bedside lesson: nearly two clear weeks is reassuring, but the 21-day contact watch is still running. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/telangana-reports-no-fresh-nipah-cases-as-all-eight-samples-test-negative",
+      "source": "Telangana Today (Telangana Health Department bulletin, 25 Dec 2026); Siasat/PTI (26 Dec 2026)",
+      "title": "Telangana Nipah: another clear day on 25 Dec as testing reaches 649 samples and quarantine keeps falling",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Friday 25 Dec, continuing the run of clear days since the last confirmed case: all 9 samples from suspected cases tested at the Gandhi Hospital central laboratory were negative, bringing cumulative testing to 649 samples (642 negative, 7 positive, toll 5). Home quarantine fell to 74 and hospital isolation to 164 after seven more contacts completed quarantine, and officials repeated advice to avoid unsafe or contaminated toddy, fallen or bat-bitten fruit, and unprotected close contact with sick people. Bedside lesson: nearly two clear weeks is reassuring, but the 21-day contact watch is still running. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://telanganatoday.com/no-fresh-nipah-cases-or-deaths-in-telangana",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-26-chest-clindamycin-ceftriaxone-cap-sepsis",
+      "date": "2026-12-24",
+      "tag": "Review",
+      "source": "Chest (online 24 Dec 2026; PMID 43240825)",
+      "title": "Adding clindamycin to ceftriaxone in older adults with pneumonia and sepsis was linked to more deaths",
+      "summary": "A nationwide Japanese administrative cohort (2010-2020) compared 156,945 adults aged 65 or older with community-acquired pneumonia and sepsis who received ceftriaxone alone (151,796) or ceftriaxone plus clindamycin (5,149) as initial empirical therapy, using propensity score overlap weighting. Adding clindamycin was associated with higher in-hospital mortality (weighted 22.5% vs 18.7%; OR 1.26, 95% CI 1.18-1.35), fewer antibiotic-free days, longer stays and higher costs, with no difference in hospital-onset C. difficile infection; sensitivity analyses were consistent. The association was stronger in non-aspiration pneumonia (OR 1.60) and attenuated in aspiration pneumonia (OR 1.08). As an observational study it cannot prove causation. Bedside lesson: do not add clindamycin to ceftriaxone for pneumonia with sepsis unless there is a specific indication, in line with current guidelines.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240825/",
       "moduleId": "icu-infections-stewardship-immunocompromised"
     },
     {
