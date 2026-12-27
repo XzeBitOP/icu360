@@ -3,13 +3,23 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "tag": "India",
-      "source": "Telangana Today (Telangana Health Department bulletin, 25 Dec 2026); Siasat/PTI (26 Dec 2026)",
-      "title": "Telangana Nipah: another clear day on 25 Dec as testing reaches 649 samples and quarantine keeps falling",
-      "summary": "Telangana reported no new Nipah cases and no new deaths on Friday 25 Dec, continuing the run of clear days since the last confirmed case: all 9 samples from suspected cases tested at the Gandhi Hospital central laboratory were negative, bringing cumulative testing to 649 samples (642 negative, 7 positive, toll 5). Home quarantine fell to 74 and hospital isolation to 164 after seven more contacts completed quarantine, and officials repeated advice to avoid unsafe or contaminated toddy, fallen or bat-bitten fruit, and unprotected close contact with sick people. Bedside lesson: nearly two clear weeks is reassuring, but the 21-day contact watch is still running. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://telanganatoday.com/no-fresh-nipah-cases-or-deaths-in-telangana",
+      "source": "Deccan Chronicle (Telangana Health Department bulletin, 27 Dec 2026); The Pioneer (Telangana Health Department bulletin, 26 Dec 2026)",
+      "title": "Telangana Nipah: another clear day on 26 Dec as testing reaches 658 samples and hospital isolation falls to 108",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Saturday 26 Dec, continuing the run of clear days since the last confirmed case: all 9 samples tested that day returned negative, bringing cumulative testing to 658 samples (651 negative, 7 positive, toll 5). Home quarantine stayed at 74 and hospital isolation fell from 164 to 108 after 56 contacts completed quarantine, and officials repeated advice to avoid unsafe or contaminated toddy and fallen, damaged or bat-bitten fruit, and to seek care promptly for fever, headache, cough, vomiting, drowsiness or breathing difficulty. Bedside lesson: more than two clear weeks is reassuring, but the 21-day contact watch is still running. Keep isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/56-nipah-contacts-complete-quarantine-2017719",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-27-jcrc-high-dose-protein-meta-analysis",
+      "date": "2026-12-25",
+      "tag": "Review",
+      "source": "Journal of Critical Care (online 25 Dec 2026; PMID 43241751)",
+      "title": "High-dose protein in critically ill adults was linked to higher mortality in a meta-analysis of large trials",
+      "summary": "A meta-analysis pooled randomised trials that enrolled at least 500 adult critically ill patients and compared high-dose protein supplementation with usual care: 4 trials with 6,133 patients (3,040 high-dose protein, 3,093 control). Mortality at the longest available follow-up was higher with high-dose protein (29.4% vs 27.5%; RR 1.07, 95% CI 1.04-1.10; I2 = 0%), and the result held when the only single-centre trial was excluded (30.7% vs 28.8%; RR 1.07, 95% CI 1.02-1.12) and when trials with more than 200 patients were added. The authors conclude that high-dose protein should be approached with utmost caution. Bedside lesson: do not push protein delivery above usual targets in critically ill adults; aim for the standard protein dose in your nutrition protocol rather than aggressive supplementation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241751/",
+      "moduleId": "nutrition-metabolic-support"
     },
     {
       "id": "2026-12-26-chest-clindamycin-ceftriaxone-cap-sepsis",
