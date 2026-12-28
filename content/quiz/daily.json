@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-29",
+      "title": "Daily Quiz: 29 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-29-1",
+          "stem": "A 30-year-old man is admitted after being trapped under rubble for several hours. He has tense, swollen thighs, dark urine, potassium 6.0 mmol/L and creatine kinase 45,000 U/L. What is the mainstay of preventing acute kidney injury in this situation?",
+          "options": [
+            "Early, generous IV isotonic crystalloid to restore volume and maintain urine output",
+            "Routine IV sodium bicarbonate plus mannitol in every patient",
+            "Fluid restriction to avoid fluid overload",
+            "Immediate haemodialysis before any fluid resuscitation"
+          ],
+          "answerIndex": 0,
+          "explanation": "Early aggressive volume resuscitation with isotonic crystalloid is the cornerstone of preventing rhabdomyolysis-induced AKI; bicarbonate and mannitol have no proven added benefit, and dialysis is reserved for standard indications.",
+          "reference": {
+            "label": "Bosch X, Poch E, Grau JM. Rhabdomyolysis and acute kidney injury. N Engl J Med 2009;361(1):62-72",
+            "url": "https://doi.org/10.1056/NEJMra0801327"
+          },
+          "moduleId": "aki-renal-drug-dosing"
+        },
+        {
+          "id": "2026-12-29-2",
+          "stem": "A 55-year-old man with bulky high-grade lymphoma develops acute kidney injury, potassium 6.3 mmol/L, phosphate 7.1 mg/dL, calcium 6.8 mg/dL and uric acid 14 mg/dL one day after starting chemotherapy. Which statement about managing his hypocalcaemia is correct?",
+          "options": [
+            "Do not treat asymptomatic hypocalcaemia, because added calcium can precipitate with phosphate in tissues",
+            "Give IV calcium gluconate to every patient with calcium below 7 mg/dL, regardless of symptoms",
+            "Give oral calcium carbonate to bring calcium above 9 mg/dL",
+            "Start a calcium infusion together with urinary alkalinisation"
+          ],
+          "answerIndex": 0,
+          "explanation": "In tumour lysis syndrome, asymptomatic hypocalcaemia is not treated because calcium can precipitate with the high phosphate; treat only symptomatic hypocalcaemia, cautiously.",
+          "reference": {
+            "label": "Coiffier B, Altman A, Pui CH, Younes A, Cairo MS. Guidelines for the management of pediatric and adult tumor lysis syndrome: an evidence-based review. J Clin Oncol 2008;26(16):2767-2778",
+            "url": "https://doi.org/10.1200/JCO.2007.15.0177"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-29-3",
+          "stem": "A patient on an SSRI is given linezolid and within hours becomes agitated and tremulous, with fever, sweating, hyperreflexia and inducible clonus in the legs. What is the first step in management?",
+          "options": [
+            "Stop all serotonergic drugs and give supportive care with benzodiazepines",
+            "Give dantrolene as the specific first-line antidote",
+            "Continue both drugs and add an antipsychotic",
+            "Give physostigmine to reverse the serotonergic effects"
+          ],
+          "answerIndex": 0,
+          "explanation": "Serotonin syndrome is managed by stopping all serotonergic agents and supportive care, with benzodiazepines for agitation; cyproheptadine may be added in moderate to severe cases.",
+          "reference": {
+            "label": "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med 2005;352(11):1112-1120",
+            "url": "https://doi.org/10.1056/NEJMra041867"
+          },
+          "moduleId": "icu-pharmacology-drug-infusions"
+        },
+        {
+          "id": "2026-12-29-4",
+          "stem": "A man started on haloperidol 4 days ago develops confusion, generalised 'lead-pipe' rigidity, fever of 39.5 °C and autonomic instability, without clonus. Which diagnosis best fits?",
+          "options": [
+            "Neuroleptic malignant syndrome",
+            "Serotonin syndrome",
+            "Malignant hyperthermia",
+            "Anticholinergic toxicity"
+          ],
+          "answerIndex": 0,
+          "explanation": "Neuroleptic malignant syndrome develops over days after antipsychotic exposure with lead-pipe rigidity, fever, altered mental status and autonomic dysfunction, whereas serotonin syndrome develops over hours and features clonus and hyperreflexia.",
+          "reference": {
+            "label": "Velamoor R. Neuroleptic malignant syndrome: a neuro-psychiatric emergency: recognition, prevention, and management. Asian J Psychiatr 2017;29:106-109",
+            "url": "https://doi.org/10.1016/j.ajp.2017.05.004"
+          },
+          "moduleId": "poisoning-approach-drug-overdoses"
+        },
+        {
+          "id": "2026-12-29-5",
+          "stem": "A 40-year-old man develops trismus, generalised muscle spasms and opisthotonus 8 days after a dirty wound. He has severe tetanus and is ventilated. In the randomised trial from Vietnam, what did magnesium sulfate infusion achieve compared with placebo?",
+          "options": [
+            "It reduced the need for drugs to control spasms and cardiovascular instability, but did not reduce mortality",
+            "It halved mortality and removed the need for mechanical ventilation",
+            "It had no effect on spasms or autonomic instability",
+            "It replaced the need for tetanus immunoglobulin and wound care"
+          ],
+          "answerIndex": 0,
+          "explanation": "In the 256-patient Vietnamese RCT, magnesium sulfate reduced the requirement for other drugs to control muscle spasms and cardiovascular instability, but did not reduce mortality or the need for ventilation.",
+          "reference": {
+            "label": "Thwaites CL, Yen LM, Loan HT, et al. Magnesium sulphate for treatment of severe tetanus: a randomised controlled trial. Lancet 2006;368(9545):1436-1443",
+            "url": "https://doi.org/10.1016/S0140-6736(06)69444-0"
+          },
+          "moduleId": "tropical-monsoon-fevers"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Daily Quiz: 28 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-28-1",
+          "stem": "During an ultrasound-guided nerve block, an adult patient develops perioral tingling, then a seizure followed by ventricular arrhythmia, shortly after the local anaesthetic injection. After stopping the injection, calling for help and supporting the airway, what is the specific treatment for this complication?",
+          "options": [
+            "IV 20% lipid emulsion, given as a bolus of 1.5 mL/kg",
+            "IV calcium gluconate 10% to stabilise the myocardium",
+            "IV sodium bicarbonate to narrow the QRS complex",
+            "IV flumazenil to reverse the neurological effects"
+          ],
+          "answerIndex": 0,
+          "explanation": "This is local anaesthetic systemic toxicity; the ASRA checklist advises stopping the local anaesthetic, managing the airway and seizures, and giving 20% lipid emulsion (1.5 mL/kg bolus) as the specific antidote.",
+          "reference": {
+            "label": "Neal JM, Neal EJ, Weinberg GL. American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity checklist: 2020 version. Reg Anesth Pain Med 2021;46(1):81-82",
+            "url": "https://doi.org/10.1136/rapm-2020-101986"
+          },
+          "moduleId": "procedures"
+        },
+        {
+          "id": "2026-12-28-2",
+          "stem": "Shortly after induction of anaesthesia with sevoflurane and suxamethonium, a young man develops masseter spasm, a rapidly rising end-tidal CO2, tachycardia and a rising temperature. Which drug is the specific treatment for this emergency?",
+          "options": [
+            "Dantrolene 2.5 mg/kg IV, repeated as needed, after stopping the trigger agents",
+            "Suxamethonium 1 mg/kg IV to overcome the masseter spasm",
+            "IV lipid emulsion 1.5 mL/kg bolus",
+            "Bromocriptine via nasogastric tube"
+          ],
+          "answerIndex": 0,
+          "explanation": "This is malignant hyperthermia: stop volatile agents and suxamethonium, hyperventilate with 100% oxygen, and give dantrolene 2.5 mg/kg IV, repeating as needed, with active cooling.",
+          "reference": {
+            "label": "Hopkins PM, Girard T, Dalay S, et al. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia 2021;76(5):655-664",
+            "url": "https://doi.org/10.1111/anae.15317"
+          },
+          "moduleId": "perioperative-cardiac-surgical-icu"
+        },
+        {
+          "id": "2026-12-28-3",
+          "stem": "An 80-year-old woman on long-term digoxin presents with vomiting, confusion, potassium 6.2 mmol/L and recurrent runs of ventricular tachycardia. Which specific antidote is indicated for this life-threatening toxicity?",
+          "options": [
+            "Digoxin-specific antibody fragments (digoxin immune Fab)",
+            "IV calcium gluconate to stabilise the myocardium",
+            "IV lipid emulsion 1.5 mL/kg bolus",
+            "Oral activated charcoal repeated every 4 hours as the sole treatment"
+          ],
+          "answerIndex": 0,
+          "explanation": "Digoxin immune Fab is the specific antidote for life-threatening digoxin toxicity, such as serious arrhythmias with hyperkalaemia; calcium is avoided because it may worsen digoxin cardiotoxicity.",
+          "reference": {
+            "label": "Hack JB, Wingate S, Zolty R, Rich MW, Hauptman PJ. Expert Consensus on the Diagnosis and Management of Digoxin Toxicity. Am J Med 2025;138(1):25-33.e14",
+            "url": "https://doi.org/10.1016/j.amjmed.2024.08.018"
+          },
+          "moduleId": "poisoning-approach-drug-overdoses"
+        },
+        {
+          "id": "2026-12-28-4",
+          "stem": "A 45-year-old woman with myasthenia gravis develops worsening weakness, breathlessness and difficulty swallowing after a chest infection. Which of the following drugs is a recognised trigger that can worsen neuromuscular transmission and should be avoided?",
+          "options": [
+            "Magnesium sulfate",
+            "Paracetamol",
+            "Pantoprazole",
+            "Enoxaparin for thromboprophylaxis"
+          ],
+          "answerIndex": 0,
+          "explanation": "Magnesium, aminoglycosides, fluoroquinolones and beta-blockers can worsen neuromuscular transmission and precipitate a myasthenic crisis, so they should be avoided or used with great caution.",
+          "reference": {
+            "label": "Narayanaswami P, Sanders DB, Wolfe G, et al. International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update. Neurology 2021;96(3):114-122",
+            "url": "https://doi.org/10.1212/WNL.0000000000011124"
+          },
+          "moduleId": "neuro-emergencies"
+        },
+        {
+          "id": "2026-12-28-5",
+          "stem": "A man rescued from a house fire is unconscious and hypotensive, with soot in the airway and a plasma lactate of 12 mmol/L. Cyanide poisoning is suspected. Which antidote is preferred?",
+          "options": [
+            "Hydroxocobalamin 5 g IV",
+            "Naloxone 0.4 mg IV",
+            "Flumazenil 0.2 mg IV",
+            "Fomepizole 15 mg/kg IV"
+          ],
+          "answerIndex": 0,
+          "explanation": "In fire smoke victims, coma or altered consciousness, unexplained hypotension and a raised lactate suggest cyanide toxicity, and hydroxocobalamin is the preferred empiric antidote alongside 100% oxygen.",
+          "reference": {
+            "label": "Anseeuw K, Delvau N, Burillo-Putze G, et al. Cyanide poisoning by fire smoke inhalation: a European expert consensus. Eur J Emerg Med 2013;20(1):2-9",
+            "url": "https://doi.org/10.1097/MEJ.0b013e328357170b"
+          },
+          "moduleId": "trauma-burns-environmental"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "title": "Daily Quiz: 27 December 2026",
       "questions": [
