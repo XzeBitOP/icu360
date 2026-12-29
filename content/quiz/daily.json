@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2026-12-31",
+      "title": "Daily Quiz: 31 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-31-1",
+          "stem": "A 19-year-old is pulled out of a pond unresponsive, not breathing and without a pulse. A trained rescuer has a pocket mask and is willing to give breaths. Which resuscitation approach is recommended?",
+          "options": [
+            "Chest compressions only, because drowning arrest is usually a primary cardiac arrest",
+            "CPR with both rescue breaths and chest compressions",
+            "Abdominal thrusts to remove water from the lungs before starting CPR",
+            "Waiting for an AED before starting any resuscitation"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cardiac arrest after drowning is usually caused by hypoxia, so AHA 2025 recommends CPR with both breaths and chest compressions after removal from the water.",
+          "reference": {
+            "label": "Cao D, Arens AM, Chow SL, et al. Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation 2025;152(16_suppl_2):S578-S672",
+            "url": "https://doi.org/10.1161/CIR.0000000000001380"
+          },
+          "moduleId": "trauma-burns-environmental"
+        },
+        {
+          "id": "2026-12-31-2",
+          "stem": "A patient on venovenous ECMO for ARDS has an adequate SpO₂, but PaCO₂ is 68 mmHg with pH 7.25. The ventilator is already on lung-protective rest settings. Which ECMO adjustment most directly lowers PaCO₂?",
+          "options": [
+            "Gradually decrease the sweep gas flow",
+            "Increase the heater temperature",
+            "Reduce the fraction of oxygen delivered to the oxygenator",
+            "Gradually increase the sweep gas flow"
+          ],
+          "answerIndex": 3,
+          "explanation": "In VV ECMO, sweep gas flow controls CO₂ removal; it should be titrated gradually because a rapid fall in CO₂ can cause neurological injury.",
+          "reference": {
+            "label": "Tonna JE, Abrams D, Brodie D, et al. Management of Adult Patients Supported with Venovenous Extracorporeal Membrane Oxygenation (VV ECMO): Guideline from the Extracorporeal Life Support Organization (ELSO). ASAIO J 2021;67(6):601-610",
+            "url": "https://doi.org/10.1097/MAT.0000000000001432"
+          },
+          "moduleId": "ecmo-mechanical-circulatory-support"
+        },
+        {
+          "id": "2026-12-31-3",
+          "stem": "A 28-year-old woman is admitted with tuberculous meningitis and starts four-drug anti-tuberculous treatment. What adjunctive treatment does WHO strongly recommend?",
+          "options": [
+            "Dexamethasone or prednisolone, tapered over 6–8 weeks",
+            "No corticosteroids, because they reduce the effect of anti-tuberculous drugs",
+            "A single dose of dexamethasone on the first day only",
+            "High-dose corticosteroids continued at full dose for 12 months"
+          ],
+          "answerIndex": 0,
+          "explanation": "WHO 2025 strongly recommends an initial course of adjuvant dexamethasone or prednisolone, tapered over 6–8 weeks, in patients with tuberculous meningitis.",
+          "reference": {
+            "label": "World Health Organization. WHO consolidated guidelines on tuberculosis: module 4: treatment and care. Geneva: WHO; 2025",
+            "url": "https://www.who.int/publications/i/item/9789240107243"
+          },
+          "moduleId": "icu-infections-stewardship-immunocompromised"
+        },
+        {
+          "id": "2026-12-31-4",
+          "stem": "You return after repositioning a supine ICU patient and notice that the arterial line transducer is still fixed well below the level of the chest. At what conventional reference level should the transducer be placed before relying on the pressure reading?",
+          "options": [
+            "The level of the mattress beneath the patient",
+            "The highest point of the IV infusion pole",
+            "The phlebostatic axis, corresponding to the right atrium",
+            "The level of the patient's knees"
+          ],
+          "answerIndex": 2,
+          "explanation": "Arterial transducers are conventionally levelled at the phlebostatic axis; changing the transducer level changes the displayed pressure, so the level should be rechecked after moving the patient.",
+          "reference": {
+            "label": "Schortgen F, Le Bec C. Invasive Arterial Pressure Monitoring: Are We Confident Making Decisions Based on Reliable Values? Crit Care Explor 2025;7(2):e1216",
+            "url": "https://doi.org/10.1097/CCE.0000000000001216"
+          },
+          "moduleId": "haemodynamic-monitoring"
+        },
+        {
+          "id": "2026-12-31-5",
+          "stem": "During removal of a central venous catheter, a patient suddenly becomes severely breathless and hypotensive. A life-threatening gas embolism is suspected. Which concentration of oxygen does AHA 2025 recommend?",
+          "options": [
+            "Room air only",
+            "100% oxygen",
+            "24% oxygen through a Venturi mask",
+            "Oxygen only if SpO₂ falls below 80%"
+          ],
+          "answerIndex": 1,
+          "explanation": "AHA 2025 recommends 100% oxygen for adults and children with life-threatening gas embolism; hyperbaric oxygen may also be considered.",
+          "reference": {
+            "label": "Cao D, Arens AM, Chow SL, et al. Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation 2025;152(16_suppl_2):S578-S672",
+            "url": "https://doi.org/10.1161/CIR.0000000000001380"
+          },
+          "moduleId": "procedures"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Daily Quiz: 30 December 2026",
+      "questions": [
+        {
+          "id": "2026-12-30-1",
+          "stem": "Just after a difficult intubation in a critically ill adult with a pulse, the endotracheal tube fogs up and the chest seems to rise with bagging. Which method best confirms that the lungs are being ventilated through the tube?",
+          "options": [
+            "Continuous waveform capnography",
+            "Waiting for the chest X-ray",
+            "Watching pulse oximetry alone",
+            "Observing condensation inside the tube"
+          ],
+          "answerIndex": 0,
+          "explanation": "DAS 2025 prioritises confirmation of ventilation with waveform capnography.",
+          "reference": {
+            "label": "Ahmad I, El-Boghdadly K, Iliff H, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. Br J Anaesth 2026;136(1):283-307",
+            "url": "https://doi.org/10.1016/j.bja.2025.10.006"
+          },
+          "moduleId": "airway-management"
+        },
+        {
+          "id": "2026-12-30-2",
+          "stem": "A woman at 34 weeks of pregnancy goes into cardiac arrest on the labour ward. High-quality CPR has started. Which additional measure should be provided continuously during resuscitation?",
+          "options": [
+            "Placing her fully prone",
+            "Applying firm pressure down on the uterus toward the spine",
+            "Manual left lateral displacement of the uterus",
+            "Waiting for the fetal heart rate to be checked before changing her position"
+          ],
+          "answerIndex": 2,
+          "explanation": "When the uterine fundus is at or above the umbilicus, continuous left lateral uterine displacement relieves aortocaval compression and helps make chest compressions effective.",
+          "reference": {
+            "label": "Cao D, Arens AM, Chow SL, et al. Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation 2025;152(16_suppl_2):S578-S672",
+            "url": "https://doi.org/10.1161/CIR.0000000000001380"
+          },
+          "moduleId": "obstetric-critical-care"
+        },
+        {
+          "id": "2026-12-30-3",
+          "stem": "A 60-year-old man admitted with haematemesis has been resuscitated and is awaiting upper GI endoscopy. Which drug infusion does the 2021 ACG guideline suggest giving before endoscopy?",
+          "options": [
+            "Octreotide",
+            "Erythromycin",
+            "Tranexamic acid",
+            "Ceftriaxone"
+          ],
+          "answerIndex": 1,
+          "explanation": "The ACG suggests an erythromycin infusion before endoscopy for patients hospitalised with upper GI bleeding.",
+          "reference": {
+            "label": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116(5):899-917",
+            "url": "https://doi.org/10.14309/ajg.0000000000001245"
+          },
+          "moduleId": "gi-bleeding-abdominal-emergencies"
+        },
+        {
+          "id": "2026-12-30-4",
+          "stem": "A 72-year-old man with no drug allergies presents with fever, neck stiffness and confusion. Bacterial meningitis is suspected and IV ceftriaxone is being started. According to WHO 2025, which antibiotic should be added to cover Listeria monocytogenes?",
+          "options": [
+            "IV doxycycline",
+            "IV metronidazole",
+            "IV azithromycin",
+            "IV ampicillin"
+          ],
+          "answerIndex": 3,
+          "explanation": "WHO 2025 strongly recommends adding IV ampicillin or amoxicillin for Listeria risk factors: age over 60 years, pregnancy or immunocompromise.",
+          "reference": {
+            "label": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025",
+            "url": "https://www.who.int/publications/i/item/9789240108042"
+          },
+          "moduleId": "neuro-emergencies"
+        },
+        {
+          "id": "2026-12-30-5",
+          "stem": "A poorly nourished 48-year-old man with heavy daily alcohol use is admitted to the ICU with alcohol withdrawal. In addition to treating the withdrawal, which vitamin should be given to prevent Wernicke encephalopathy?",
+          "options": [
+            "Thiamine",
+            "Vitamin K",
+            "Vitamin D",
+            "Vitamin E"
+          ],
+          "answerIndex": 0,
+          "explanation": "ASAM recommends thiamine to prevent Wernicke encephalopathy during alcohol withdrawal, including for patients admitted to the ICU; IV or IM administration is preferred in patients with poor nutrition or malabsorption.",
+          "reference": {
+            "label": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management. J Addict Med 2020;14(3S Suppl 1):1-72",
+            "url": "https://doi.org/10.1097/ADM.0000000000000668"
+          },
+          "moduleId": "analgesia-sedation-delirium"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "title": "Daily Quiz: 29 December 2026",
       "questions": [
