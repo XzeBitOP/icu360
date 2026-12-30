@@ -3,13 +3,23 @@
   "items": [
     {
       "id": "2026-12-08-telangana-nipah",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "tag": "India",
-      "source": "Deccan Chronicle/PTI (Telangana government Nipah bulletin, 28 Dec 2026), 29 Dec 2026; Telangana Health Minister's office (28 Dec 2026)",
-      "title": "Telangana Nipah: another clear day on 28 Dec as testing reaches 675 and hospital isolation falls to 13",
-      "summary": "Telangana reported no new Nipah cases or deaths on Monday 28 Dec: all 9 people tested that day were negative, bringing cumulative testing to 675 people (668 negative); confirmed cases remain at 7 and deaths at 5. Five people remained under home quarantine and 13 in hospital isolation, down from 72 and 54 on 27 Dec. Bedside lesson: continue isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
-      "url": "https://www.deccanchronicle.com/southern-states/telangana/no-fresh-nipah-cases-or-deaths-reported-total-toll-remains-at-five-2018256",
+      "source": "Telangana Health Minister's office (29 Dec 2026)",
+      "title": "Telangana Nipah: no new cases or deaths on 29 Dec as testing reaches 679 samples",
+      "summary": "On Tuesday 29 Dec, all 4 samples tested for Nipah in Telangana were negative, and no new positive cases or deaths were reported. A total of 679 samples have been tested: 672 negative and 7 positive. Five deaths had been reported as of 28 Dec. The state health department urged continued alertness and precautions. Bedside lesson: continue isolating and using PPE from first contact (N95 for aerosol-generating procedures) for any fever with encephalitis or severe pneumonia in people from Jagtial or Karimnagar, their contacts, or after palm sap or toddy, and inform the district surveillance officer before sending samples.",
+      "url": "https://x.com/TelanganaHealth/status/2137951987023179846",
       "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-30-kerala-ernakulam-dengue",
+      "date": "2026-12-29",
+      "tag": "India",
+      "source": "The Hindu (28 Dec 2026; updated 29 Dec 2026)",
+      "title": "Kerala: Ernakulam dengue cases continue into December, with 1,079 reported this year",
+      "summary": "Ernakulam district reported 1,079 dengue cases up to 26 Dec 2026 (267 confirmed, 812 suspected), compared with 321 in the same period of 2025 (83 confirmed, 238 suspected). Local health officials and clinicians linked the unusually persistent December cases to higher humidity, changing rainfall and mosquito breeding. Bedside note: dengue remains a relevant consideration in patients with fever in Kerala during December.",
+      "url": "https://www.thehindu.com/news/national/kerala/ernakulam-continues-to-grapple-with-high-number-of-dengue-cases/article71864966.ece",
+      "moduleId": "tropical-monsoon-fevers"
     },
     {
       "id": "2026-12-29-fda-icu-medical-plum-pumps",
