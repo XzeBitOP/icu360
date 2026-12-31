@@ -2,6 +2,46 @@
   "description": "Critical care news shown on /news, newest first. Add items only after Kenil approves them in chat. Fields: id, date (YYYY-MM-DD), tag (Guideline | Trial | India | Drug safety | Review), source, title, summary, url, moduleId (optional, links the item to a module), catchUp (optional, true for older items published as catch-up).",
   "items": [
     {
+      "id": "2026-12-31-tamil-nadu-dexamethasone-nsq",
+      "date": "2026-12-30",
+      "tag": "Drug safety",
+      "source": "The Hindu (30 Dec 2026)",
+      "title": "Tamil Nadu blacklists Cotec dexamethasone injection after two batches failed quality tests",
+      "summary": "The Tamil Nadu Medical Services Corporation has blacklisted Cotec Healthcare's dexamethasone sodium phosphate injection (4 mg/mL) until 2 November 2028, after CDSCO declared batches CHI-60004 and CHI-60027 Not of Standard Quality in August 2026; the second batch failed the bacterial endotoxin test. Suspected severe cardiovascular reactions were reported in three patients given CHI-60004, including a 20-year-old woman who died, although the cause of her death is still unconfirmed. Bedside lesson: check ICU stock for these manufacturer and batch details, and report suspected adverse drug reactions.",
+      "url": "https://www.thehindu.com/news/cities/chennai/tnmsc-blacklists-dexamethasone-injection-after-it-fails-quality-tests/article71873530.ece",
+      "moduleId": "icu-pharmacology-drug-infusions"
+    },
+    {
+      "id": "2026-12-31-karnataka-shivamogga-kfd",
+      "date": "2026-12-30",
+      "tag": "India",
+      "source": "The Hindu (30 Dec 2026)",
+      "title": "Karnataka: 38 Kyasanur Forest Disease cases and one death this season in Shivamogga",
+      "summary": "In Shivamogga district, 38 of 1,177 people tested since November 2026 have been positive for Kyasanur Forest Disease, a tick-borne infection mainly affecting forest-fringe villages; Karnataka's health minister said five patients remain under treatment and one 54-year-old woman died on 25 Dec. Symptoms include high fever, severe headache and body ache, and the minister said there is currently no specific treatment. Bedside lesson: ask febrile patients from this region, including migrant plantation workers, about exposure to forests or forest-fringe areas.",
+      "url": "https://www.thehindu.com/news/national/karnataka/khader-holds-meeting-in-tirthahalli-directs-officials-to-intensify-kfd-prevention-measures/article71872260.ece",
+      "moduleId": "tropical-monsoon-fevers"
+    },
+    {
+      "id": "2026-12-31-who-ebola-ervebo-bundibugyo",
+      "date": "2026-12-29",
+      "tag": "Guideline",
+      "source": "WHO (29 Dec 2026)",
+      "title": "WHO: Ervebo vaccine for Bundibugyo Ebola should remain limited to research",
+      "summary": "Updated WHO interim guidance says evidence is still insufficient for programmatic use of the licensed Ervebo vaccine against Bundibugyo virus disease, so its use for this purpose should remain within well-designed research protocols. The guidance also clarifies recommendations on preventive vaccination of health care and frontline workers and calls for faster randomised trials.",
+      "url": "https://iris.who.int/items/95d284eb-dca8-4922-a781-d640921d80ea",
+      "moduleId": "icu-infections-stewardship-immunocompromised"
+    },
+    {
+      "id": "2026-12-31-emj-balanced-crystalloids-sepsis",
+      "date": "2026-12-29",
+      "tag": "Review",
+      "source": "Emergency Medicine Journal (online 29 Dec 2026; PMID 43254575)",
+      "title": "Balanced crystalloids in sepsis were linked to lower 30-day mortality, but not 90-day mortality",
+      "summary": "A meta-analysis of 9 randomised trials (7,232 patients) found that balanced crystalloids, compared with normal saline, were associated with lower 30-day mortality (RR 0.85, 95% CI 0.78-0.92). There was no difference in 90-day mortality, in-hospital mortality, acute kidney injury or major adverse kidney events, so the finding supports, but does not extend, the existing preference for balanced fluids in most patients with sepsis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254575/",
+      "moduleId": "fluids-electrolytes"
+    },
+    {
       "id": "2026-12-08-telangana-nipah",
       "date": "2026-12-29",
       "tag": "India",
