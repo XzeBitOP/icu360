@@ -2,6 +2,188 @@
   "description": "Daily Quiz sets shown on /quiz, keyed by date (YYYY-MM-DD, India time). Each set has 5 MCQs. New sets are added only after Kenil approves them in chat. The first set below is a sample drawn from existing module quiz items.",
   "sets": [
     {
+      "date": "2027-01-04",
+      "title": "Daily Quiz: 4 January 2027",
+      "questions": [
+        {
+          "id": "2027-01-04-1",
+          "stem": "A woman at 34 weeks of pregnancy has a cardiac arrest in the emergency department. High-quality CPR with manual left uterine displacement is ongoing, but she does not regain spontaneous circulation. The skilled team is preparing for a resuscitative hysterotomy. Where should the procedure be performed?",
+          "options": [
+            "In the operating theatre, after transferring her across the hospital",
+            "At the site of the cardiac arrest, as soon as possible",
+            "In the ward, only after she regains a pulse",
+            "Nowhere; deliver the baby only after resuscitation has been stopped"
+          ],
+          "answerIndex": 1,
+          "explanation": "Resuscitative hysterotomy is time-sensitive and should be performed as soon as possible at the site of cardiac arrest by a skilled team.",
+          "reference": {
+            "label": "Resuscitation Council UK. 2025 Resuscitation Guidelines: Special circumstances",
+            "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines"
+          },
+          "moduleId": "obstetric-critical-care"
+        },
+        {
+          "id": "2027-01-04-2",
+          "stem": "An adult with fulminant myocarditis is in cardiogenic shock refractory to conventional treatment, and extracorporeal support is planned. Which configuration provides direct circulatory support?",
+          "options": [
+            "Venovenous ECMO",
+            "Continuous venovenous haemofiltration",
+            "Venoarterial ECMO",
+            "Extracorporeal carbon dioxide removal through a venovenous circuit"
+          ],
+          "answerIndex": 2,
+          "explanation": "Venoarterial ECMO supports the circulation in acute cardiac failure, whereas venovenous ECMO is used primarily for respiratory failure and does not provide circulatory support.",
+          "reference": {
+            "label": "Gajkowski EF, Herrera G, Hatton L, et al. ELSO Guidelines for Adult and Pediatric Extracorporeal Membrane Oxygenation Circuits. ASAIO J 2022;68(2):133-152",
+            "url": "https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000001630~elso-guidelines-for-adult-and-pediatric-extracorporeal"
+          },
+          "moduleId": "ecmo-mechanical-circulatory-support"
+        },
+        {
+          "id": "2027-01-04-3",
+          "stem": "A patient with cirrhosis was admitted with acute variceal bleeding, which has now been controlled. He is drowsy and disoriented, but his airway is safe and he can swallow. Blood glucose is normal. Which treatment is recommended for his hepatic encephalopathy?",
+          "options": [
+            "Lactulose",
+            "Diazepam",
+            "A protein-free diet as the sole treatment",
+            "Haloperidol as the sole treatment"
+          ],
+          "answerIndex": 0,
+          "explanation": "Baveno VII recommends oral lactulose or lactulose enemas to treat hepatic encephalopathy in patients with acute variceal bleeding.",
+          "reference": {
+            "label": "de Franchis R, Bosch J, Garcia-Tsao G, et al. Baveno VII - Renewing consensus in portal hypertension. J Hepatol 2022;76:959-74",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+          },
+          "moduleId": "liver-failure"
+        },
+        {
+          "id": "2027-01-04-4",
+          "stem": "A 2-year-old child with severe acute malnutrition is unconscious. Blood glucose is low, and intravenous access is available. What is the appropriate immediate treatment for the hypoglycaemia?",
+          "options": [
+            "Give oral fruit juice by mouth now",
+            "Wait until the child wakes and then offer a meal",
+            "Give intravenous insulin to improve glucose uptake",
+            "Give glucose intravenously"
+          ],
+          "answerIndex": 3,
+          "explanation": "WHO recommends intravenous glucose, or glucose or sucrose by nasogastric tube, for an unconscious child with severe acute malnutrition and hypoglycaemia.",
+          "reference": {
+            "label": "World Health Organization. e-Library of Evidence for Nutrition Actions (eLENA): Treatment of hypoglycaemia in children with severe acute malnutrition",
+            "url": "https://www.who.int/tools/elena/interventions/hypoglycaemia-sam"
+          },
+          "moduleId": "paediatric-emergencies-essentials"
+        },
+        {
+          "id": "2027-01-04-5",
+          "stem": "A 25-year-old man spills boiling water on his forearm. A small area of skin is red and blistered. His airway is normal. Which first aid is recommended?",
+          "options": [
+            "Apply ice directly to the burn until the pain stops",
+            "Cover the burn with toothpaste or butter",
+            "Cool the burn promptly with cool running water and cover it with a clean, non-adherent dressing",
+            "Break all the blisters and pull away any clothing stuck to the wound"
+          ],
+          "answerIndex": 2,
+          "explanation": "WHO recommends prompt cooling of thermal burns with cool running water while avoiding ice, household substances, and pulling away clothing stuck to the wound.",
+          "reference": {
+            "label": "World Health Organization. Burns fact sheet. 21 October 2026",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/burns"
+          },
+          "moduleId": "trauma-burns-environmental"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Daily Quiz: 3 January 2027",
+      "questions": [
+        {
+          "id": "2027-01-03-1",
+          "stem": "An adult remains comatose 24 hours after return of spontaneous circulation following cardiac arrest. Sedatives and neuromuscular blockers have been stopped, but their effects may persist. When should a neurological prognosis assessment be considered in patients who remain unconscious?",
+          "options": [
+            "Immediately, based on a single neurological examination",
+            "At 12 hours after ROSC, if the patient is still receiving sedatives",
+            "At 72 hours or later after ROSC, after excluding confounders",
+            "Only after 30 days, with no neurological assessment before then"
+          ],
+          "answerIndex": 2,
+          "explanation": "Resuscitation Council UK 2025 advises considering neurological prognostication at 72 hours or later after ROSC once confounding factors have been considered and excluded.",
+          "reference": {
+            "label": "Resuscitation Council UK. 2025 Resuscitation Guidelines: Post-resuscitation care (adapted from ERC-ESICM 2025)",
+            "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines"
+          },
+          "moduleId": "cardiac-arrest-post-rosc"
+        },
+        {
+          "id": "2027-01-03-2",
+          "stem": "A 52-year-old man with cirrhosis presents with haematemesis. Variceal bleeding is suspected, and resuscitation is underway while endoscopy is being arranged. When should a vasoactive drug such as terlipressin or octreotide be started?",
+          "options": [
+            "As soon as possible, before endoscopy confirms the bleeding source",
+            "Only after endoscopy confirms active bleeding from oesophageal varices",
+            "Only if the haemoglobin falls below 5 g/dL",
+            "After 48 hours of observation if bleeding continues"
+          ],
+          "answerIndex": 0,
+          "explanation": "Baveno VII recommends starting vasoactive drugs as soon as possible when variceal bleeding is suspected and continuing them for 2–5 days.",
+          "reference": {
+            "label": "de Franchis R, Bosch J, Garcia-Tsao G, et al. Baveno VII - Renewing consensus in portal hypertension. J Hepatol 2022;76:959-74",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+          },
+          "moduleId": "gi-bleeding-abdominal-emergencies"
+        },
+        {
+          "id": "2027-01-03-3",
+          "stem": "A patient with suspected Nipah virus infection is deteriorating and needs tracheal intubation. Which additional respiratory precautions does WHO advise for the team performing this aerosol-generating procedure?",
+          "options": [
+            "No mask or eye protection, to allow faster intubation",
+            "A surgical mask alone, with the patient in an open ward",
+            "Removing all protective equipment except examination gloves",
+            "An airborne-infection isolation room and a fit-tested filtering facepiece respirator"
+          ],
+          "answerIndex": 3,
+          "explanation": "For Nipah virus, WHO advises contact and droplet precautions, and airborne precautions during aerosol-generating procedures, including an airborne-infection isolation room and a fit-tested respirator.",
+          "reference": {
+            "label": "World Health Organization. Nipah virus fact sheet. 29 January 2026",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus"
+          },
+          "moduleId": "tropical-monsoon-fevers"
+        },
+        {
+          "id": "2027-01-03-4",
+          "stem": "A recovering patient is waiting to be transferred from ICU to the ward. The urinary catheter is no longer needed to monitor hourly urine output, and the patient has no urinary retention. A colleague suggests keeping the catheter because the patient is incontinent of urine. What is the best advice?",
+          "options": [
+            "Keep the catheter until hospital discharge to make nursing easier",
+            "Remove the catheter and use alternatives to manage incontinence",
+            "Replace the catheter with a new one each day while incontinence persists",
+            "Keep the catheter and start prophylactic antibiotics"
+          ],
+          "answerIndex": 1,
+          "explanation": "CDC recommends avoiding urinary catheters for the management of incontinence and using alternatives such as external catheters when appropriate.",
+          "reference": {
+            "label": "Centers for Disease Control and Prevention. Prevention of Catheter-Associated Urinary Tract Infections: Summary of Recommendations",
+            "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html"
+          },
+          "moduleId": "icu-care-bundles-infection-prevention"
+        },
+        {
+          "id": "2027-01-03-5",
+          "stem": "A 35-year-old woman swallowed a strong alkaline drain cleaner 30 minutes ago. Her airway is currently patent, and there is no stridor or breathing difficulty. Her relative asks whether she should be made to vomit or given lemon juice to neutralise the chemical. What is the most appropriate response?",
+          "options": [
+            "Do not induce vomiting or attempt neutralisation; keep her nil by mouth and seek specialist advice",
+            "Induce vomiting immediately to remove the remaining chemical",
+            "Give an acidic drink to neutralise the alkali in the stomach",
+            "Give activated charcoal and perform gastric lavage"
+          ],
+          "answerIndex": 0,
+          "explanation": "After caustic ingestion, do not induce vomiting, give activated charcoal or make the patient drink; urgent assessment is needed for airway obstruction and perforation.",
+          "reference": {
+            "label": "Walter T, Gosselin S, Deniau B. Ten tips for managing caustic ingestion in adult patients. Intensive Care Med 2025;51:1164–1167",
+            "url": "https://link.springer.com/content/pdf/10.1007/s00134-025-07920-2.pdf"
+          },
+          "moduleId": "agrochemical-household-poisons"
+        }
+      ]
+    },
+    {
       "date": "2027-01-02",
       "title": "Daily Quiz: 2 January 2027",
       "questions": [
